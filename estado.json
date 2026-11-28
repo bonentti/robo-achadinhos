@@ -1759,6 +1759,10 @@
   "shopee:58259932638": {
    "preco": 139.89,
    "em": "2026-11-28T18:30"
+  },
+  "mercadolivre:MLB4671096551": {
+   "preco": 120.9,
+   "em": "2026-11-28T19:26"
   }
  },
  "ultimo_post": "2026-11-28T19:17:50",
@@ -2297,9 +2301,10 @@
   "gelhidratantelarochepo": "2026-11-28T17:51",
   "fonejbltune530btblueto": "2026-11-28T17:51",
   "refilgeldelimpezalaroc": "2026-11-28T17:51",
-  "cobertorcasalbuddemeye": "2026-11-28T18:30"
+  "cobertorcasalbuddemeye": "2026-11-28T18:30",
+  "srumkrastasegenesisant": "2026-11-28T19:26"
  },
- "seq_posts": 315,
+ "seq_posts": 316,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -6080,6 +6085,18 @@
    "de": 74.9,
    "cupom": "",
    "asin": "B0B3SGCCY5"
+  },
+  "316": {
+   "em": "2026-11-28T19:26:57",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Kérastase Genesis Antiqueda 30ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 120.9,
+   "de": 199.0,
+   "cupom": "",
+   "asin": ""
   }
  },
  "agenda_feitos": [
