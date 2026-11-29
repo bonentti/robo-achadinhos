@@ -2408,7 +2408,7 @@
   "shampoowellaprofession": "2026-11-29T13:55",
   "fonebluetoothphilipstw": "2026-11-29T14:34"
  },
- "seq_posts": 329,
+ "seq_posts": 330,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -6357,6 +6357,18 @@
    "de": 144.0,
    "cupom": "",
    "asin": "B0DVMQVVDY"
+  },
+  "330": {
+   "em": "2026-11-29T15:17:20",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Dupla Amend Sem Frizz (máscara pH + leave-in)",
+   "marca": "Amend",
+   "categoria": "cabelo",
+   "preco": 61.15,
+   "de": null,
+   "cupom": "",
+   "asin": "B0DJMP5Z6Z"
   }
  },
  "agenda_feitos": [
