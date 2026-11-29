@@ -1775,6 +1775,10 @@
   "shopee:49056575002": {
    "preco": 35.96,
    "em": "2026-11-28T21:26"
+  },
+  "amazon:B0FDX5NC1G": {
+   "preco": 759.0,
+   "em": "2026-11-28T22:32"
   }
  },
  "ultimo_post": "2026-11-28T21:26:07",
@@ -2316,9 +2320,10 @@
   "cobertorcasalbuddemeye": "2026-11-28T18:30",
   "srumkrastasegenesisant": "2026-11-28T19:26",
   "calaballoonemcrepecomd": "2026-11-28T20:39",
-  "kit3cremesdentaisclare": "2026-11-28T21:26"
+  "kit3cremesdentaisclare": "2026-11-28T21:26",
+  "samsunggalaxywatch840m": "2026-11-28T22:32"
  },
- "seq_posts": 316,
+ "seq_posts": 317,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -6111,6 +6116,18 @@
    "de": 199.0,
    "cupom": "",
    "asin": ""
+  },
+  "317": {
+   "em": "2026-11-28T22:32:25",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Samsung Galaxy Watch8 40mm BT Galaxy AI (grafite)",
+   "marca": "Samsung",
+   "categoria": "eletronicos",
+   "preco": 759.0,
+   "de": 2399.0,
+   "cupom": "",
+   "asin": "B0FDX5NC1G"
   }
  },
  "agenda_feitos": [
