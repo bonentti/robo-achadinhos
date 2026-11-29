@@ -1851,9 +1851,13 @@
   "shopee:12536406638": {
    "preco": 40.53,
    "em": "2026-11-29T15:48"
+  },
+  "shopee:58213495017": {
+   "preco": 79.99,
+   "em": "2026-11-29T18:23"
   }
  },
- "ultimo_post": "2026-11-29T17:33:22",
+ "ultimo_post": "2026-11-29T18:23:13",
  "ultima_vez_loja": {
   "shopee": "2026-11-16T16:14:40",
   "renner": "2026-11-29T14:58:54",
@@ -1869,14 +1873,14 @@
   "shopee-Health": "2026-11-29T15:48:24",
   "shopee-Watches": "2026-11-22T08:42:47",
   "shopee-Fashion Accessories": "2026-11-26T08:57:51",
-  "shopee-Women Bags": "2026-11-29T09:39:54"
+  "shopee-Women Bags": "2026-11-29T18:23:13"
  },
  "vigiados": {
   "https://www.kaisan.com.br/top-triangulo-slim-alquimia-ref-k5340-f-k5340-f": {
    "maior_preco": 59.94,
    "menor_preco": 54.95,
    "ultimo_preco": 54.95,
-   "visto_em": "2026-11-29T17:33",
+   "visto_em": "2026-11-29T18:23",
    "referencia": 54.95,
    "ultimo_postado": 54.95
   },
@@ -1884,7 +1888,7 @@
    "maior_preco": 71.92,
    "menor_preco": 65.94,
    "ultimo_preco": 65.94,
-   "visto_em": "2026-11-29T17:33",
+   "visto_em": "2026-11-29T18:23",
    "referencia": 65.94,
    "ultimo_postado": 65.94
   },
@@ -1892,7 +1896,7 @@
    "maior_preco": 104.93,
    "menor_preco": 90.94,
    "ultimo_preco": 90.94,
-   "visto_em": "2026-11-29T17:33",
+   "visto_em": "2026-11-29T18:23",
    "referencia": 90.94,
    "ultimo_postado": 90.94
   },
@@ -1900,7 +1904,7 @@
    "maior_preco": 164.93,
    "menor_preco": 142.94,
    "ultimo_preco": 142.94,
-   "visto_em": "2026-11-29T17:33",
+   "visto_em": "2026-11-29T18:23",
    "referencia": 142.94,
    "ultimo_postado": 142.94
   },
@@ -1908,7 +1912,7 @@
    "maior_preco": 97.43,
    "menor_preco": 97.43,
    "ultimo_preco": 97.43,
-   "visto_em": "2026-11-29T17:33",
+   "visto_em": "2026-11-29T18:23",
    "referencia": 97.43,
    "ultimo_postado": 97.43
   },
@@ -1916,7 +1920,7 @@
    "maior_preco": 112.43,
    "menor_preco": 97.44,
    "ultimo_preco": 97.44,
-   "visto_em": "2026-11-29T17:33",
+   "visto_em": "2026-11-29T18:23",
    "referencia": 97.44,
    "ultimo_postado": 97.44
   },
@@ -1924,7 +1928,7 @@
    "maior_preco": 97.43,
    "menor_preco": 97.43,
    "ultimo_preco": 97.43,
-   "visto_em": "2026-11-29T17:33",
+   "visto_em": "2026-11-29T18:23",
    "referencia": 97.43,
    "ultimo_postado": 97.43
   },
@@ -1932,7 +1936,7 @@
    "maior_preco": 97.43,
    "menor_preco": 97.43,
    "ultimo_preco": 97.43,
-   "visto_em": "2026-11-29T17:33",
+   "visto_em": "2026-11-29T18:23",
    "referencia": 97.43,
    "ultimo_postado": 97.43
   },
@@ -1940,13 +1944,13 @@
    "maior_preco": 134.93,
    "menor_preco": 116.94,
    "ultimo_preco": 116.94,
-   "visto_em": "2026-11-29T17:33",
+   "visto_em": "2026-11-29T18:23",
    "referencia": 116.94,
    "ultimo_postado": 125.93
   }
  },
  "ultima_rodada": {
-  "em": "2026-11-29T17:33",
+  "em": "2026-11-29T18:23",
   "ofertas_por_loja": {
    "shopee": 552,
    "renner": 31,
@@ -2410,7 +2414,8 @@
   "perfumelancmeidlenecta": "2026-11-29T13:10",
   "protetorfacialnivealum": "2026-11-29T13:11",
   "shampoowellaprofession": "2026-11-29T13:55",
-  "fonebluetoothphilipstw": "2026-11-29T14:34"
+  "fonebluetoothphilipstw": "2026-11-29T14:34",
+  "bolsapetitejoliefervoc": "2026-11-29T18:23"
  },
  "seq_posts": 330,
  "posts_rastreados": {
