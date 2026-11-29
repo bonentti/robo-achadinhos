@@ -1867,6 +1867,10 @@
   "amazon:B0BF9HQQNF": {
    "preco": 50.53,
    "em": "2026-11-29T18:26"
+  },
+  "amazon:B0GPRVY4X9": {
+   "preco": 28.99,
+   "em": "2026-11-29T20:55"
   }
  },
  "ultimo_post": "2026-11-29T20:07:43",
@@ -2431,9 +2435,10 @@
   "perfumelancmelanuittrs": "2026-11-29T18:26",
   "wheyintegralmedicanutr": "2026-11-29T18:26",
   "basemaybellinefitmefre": "2026-11-29T18:26",
-  "protetorfacialniveasun": "2026-11-29T18:27"
+  "protetorfacialniveasun": "2026-11-29T18:27",
+  "dovesabonetesrumlquido": "2026-11-29T20:55"
  },
- "seq_posts": 335,
+ "seq_posts": 336,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -6454,6 +6459,18 @@
    "de": 50.9,
    "cupom": "",
    "asin": "B0BD6755LC"
+  },
+  "336": {
+   "em": "2026-11-29T20:55:09",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Dove Sabonete Sérum Líquido Acne Control 547ml",
+   "marca": "Dove",
+   "categoria": "beleza",
+   "preco": 28.99,
+   "de": 64.99,
+   "cupom": "",
+   "asin": "B0GPRVY4X9"
   }
  },
  "agenda_feitos": [
