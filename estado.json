@@ -1843,6 +1843,10 @@
   "amazon:B06Y1YBBMV": {
    "preco": 119.91,
    "em": "2026-11-29T13:55"
+  },
+  "amazon:B0DVMQVVDY": {
+   "preco": 89.0,
+   "em": "2026-11-29T14:34"
   }
  },
  "ultimo_post": "2026-11-29T14:09:58",
@@ -2401,9 +2405,10 @@
   "perfumecoachwomanedp30": "2026-11-29T13:10",
   "perfumelancmeidlenecta": "2026-11-29T13:10",
   "protetorfacialnivealum": "2026-11-29T13:11",
-  "shampoowellaprofession": "2026-11-29T13:55"
+  "shampoowellaprofession": "2026-11-29T13:55",
+  "fonebluetoothphilipstw": "2026-11-29T14:34"
  },
- "seq_posts": 328,
+ "seq_posts": 329,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -6340,6 +6345,18 @@
    "de": 261.36,
    "cupom": "",
    "asin": "B06Y1YBBMV"
+  },
+  "329": {
+   "em": "2026-11-29T14:34:19",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Fone Bluetooth Philips TWS TAT1109 com microfone (preto)",
+   "marca": "Philips",
+   "categoria": "eletronicos",
+   "preco": 89.0,
+   "de": 144.0,
+   "cupom": "",
+   "asin": "B0DVMQVVDY"
   }
  },
  "agenda_feitos": [
