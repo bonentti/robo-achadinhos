@@ -685,8 +685,8 @@
    "em": "2026-11-23T12:56"
   },
   "amazon:B0918FHY6P": {
-   "preco": 77.93,
-   "em": "2026-11-27T14:15"
+   "preco": 129.9,
+   "em": "2026-11-29T18:26"
   },
   "hardyn:1392": {
    "preco": 21.67,
@@ -1190,7 +1190,7 @@
   },
   "amazon:B0BD6755LC": {
    "preco": 24.9,
-   "em": "2026-11-26T18:22"
+   "em": "2026-11-29T18:27"
   },
   "amazon:B08NVML21R": {
    "preco": 38.45,
@@ -1855,6 +1855,18 @@
   "shopee:58213495017": {
    "preco": 79.99,
    "em": "2026-11-29T18:23"
+  },
+  "amazon:B01B897EKA": {
+   "preco": 679.99,
+   "em": "2026-11-29T18:26"
+  },
+  "amazon:B0GZX265S5": {
+   "preco": 89.29,
+   "em": "2026-11-29T18:26"
+  },
+  "amazon:B0BF9HQQNF": {
+   "preco": 50.53,
+   "em": "2026-11-29T18:26"
   }
  },
  "ultimo_post": "2026-11-29T18:23:13",
@@ -2354,7 +2366,7 @@
   "toptringuloslimalquimi": "2026-11-27T10:09",
   "kitcom2camisetasfemini": "2026-11-27T11:28",
   "kitdehigienebucalparav": "2026-11-27T13:36",
-  "leoloralprofessionnel1": "2026-11-27T14:15",
+  "leoloralprofessionnel1": "2026-11-29T18:26",
   "saboneteembarratododia": "2026-11-27T14:31",
   "shortsaiaempoliamidame": "2026-11-27T15:18",
   "kitcadiveuhairremedyre": "2026-11-27T16:16",
@@ -2415,9 +2427,13 @@
   "protetorfacialnivealum": "2026-11-29T13:11",
   "shampoowellaprofession": "2026-11-29T13:55",
   "fonebluetoothphilipstw": "2026-11-29T14:34",
-  "bolsapetitejoliefervoc": "2026-11-29T18:23"
+  "bolsapetitejoliefervoc": "2026-11-29T18:23",
+  "perfumelancmelanuittrs": "2026-11-29T18:26",
+  "wheyintegralmedicanutr": "2026-11-29T18:26",
+  "basemaybellinefitmefre": "2026-11-29T18:26",
+  "protetorfacialniveasun": "2026-11-29T18:27"
  },
- "seq_posts": 330,
+ "seq_posts": 335,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -6378,6 +6394,66 @@
    "de": null,
    "cupom": "",
    "asin": "B0DJMP5Z6Z"
+  },
+  "331": {
+   "em": "2026-11-29T18:26:25",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Perfume Lancôme La Nuit Trésor EDP 100ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 679.99,
+   "de": 1299.0,
+   "cupom": "",
+   "asin": "B01B897EKA"
+  },
+  "332": {
+   "em": "2026-11-29T18:26:37",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Whey Integralmedica NutriWhey Morango 2,4kg",
+   "marca": "",
+   "categoria": "suplemento",
+   "preco": 89.29,
+   "de": 239.0,
+   "cupom": "",
+   "asin": "B0GZX265S5"
+  },
+  "333": {
+   "em": "2026-11-29T18:26:49",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Óleo L'Oréal Professionnel 10 em 1 Absolut Repair 90ml",
+   "marca": "L'Oréal",
+   "categoria": "cabelo",
+   "preco": 129.9,
+   "de": 247.9,
+   "cupom": "",
+   "asin": "B0918FHY6P"
+  },
+  "334": {
+   "em": "2026-11-29T18:26:59",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Base Maybelline Fit Me Fresh Tint FPS 50 Cor 02 30ml",
+   "marca": "Maybelline",
+   "categoria": "maquiagem",
+   "preco": 50.53,
+   "de": 111.29,
+   "cupom": "",
+   "asin": "B0BF9HQQNF"
+  },
+  "335": {
+   "em": "2026-11-29T18:27:11",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Protetor Facial Nivea Sun Toque Seco Antissinais FPS 70 40ml",
+   "marca": "Nivea",
+   "categoria": "beleza",
+   "preco": 24.9,
+   "de": 50.9,
+   "cupom": "",
+   "asin": "B0BD6755LC"
   }
  },
  "agenda_feitos": [
