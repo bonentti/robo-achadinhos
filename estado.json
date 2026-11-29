@@ -1815,9 +1815,13 @@
   "amazon:B0FDXC3Q9M": {
    "preco": 1259.1,
    "em": "2026-11-29T12:12"
+  },
+  "shopee:58251092110": {
+   "preco": 58.39,
+   "em": "2026-11-29T12:28"
   }
  },
- "ultimo_post": "2026-11-29T11:46:33",
+ "ultimo_post": "2026-11-29T12:28:08",
  "ultima_vez_loja": {
   "shopee": "2026-11-16T16:14:40",
   "renner": "2026-11-28T20:39:41",
@@ -1827,7 +1831,7 @@
   "shopee-Beauty": "2026-11-29T11:46:33",
   "shopee-Women Shoes": "2026-11-19T20:01:25",
   "shopee-Sports & Outdoors": "2026-11-29T08:47:31",
-  "shopee-Home & Living": "2026-11-28T18:30:15",
+  "shopee-Home & Living": "2026-11-29T12:28:08",
   "shopee-Home Appliances": "2026-11-19T11:23:53",
   "shopee-Women Clothes": "2026-11-28T19:59:06",
   "shopee-Health": "2026-11-28T21:26:07",
@@ -1840,7 +1844,7 @@
    "maior_preco": 59.94,
    "menor_preco": 54.95,
    "ultimo_preco": 54.95,
-   "visto_em": "2026-11-29T11:46",
+   "visto_em": "2026-11-29T12:27",
    "referencia": 54.95,
    "ultimo_postado": 54.95
   },
@@ -1848,7 +1852,7 @@
    "maior_preco": 71.92,
    "menor_preco": 65.94,
    "ultimo_preco": 65.94,
-   "visto_em": "2026-11-29T11:46",
+   "visto_em": "2026-11-29T12:27",
    "referencia": 65.94,
    "ultimo_postado": 65.94
   },
@@ -1856,7 +1860,7 @@
    "maior_preco": 104.93,
    "menor_preco": 90.94,
    "ultimo_preco": 90.94,
-   "visto_em": "2026-11-29T11:46",
+   "visto_em": "2026-11-29T12:27",
    "referencia": 90.94,
    "ultimo_postado": 90.94
   },
@@ -1864,7 +1868,7 @@
    "maior_preco": 164.93,
    "menor_preco": 142.94,
    "ultimo_preco": 142.94,
-   "visto_em": "2026-11-29T11:46",
+   "visto_em": "2026-11-29T12:27",
    "referencia": 142.94,
    "ultimo_postado": 142.94
   },
@@ -1872,7 +1876,7 @@
    "maior_preco": 97.43,
    "menor_preco": 97.43,
    "ultimo_preco": 97.43,
-   "visto_em": "2026-11-29T11:46",
+   "visto_em": "2026-11-29T12:27",
    "referencia": 97.43,
    "ultimo_postado": 97.43
   },
@@ -1880,7 +1884,7 @@
    "maior_preco": 112.43,
    "menor_preco": 97.44,
    "ultimo_preco": 97.44,
-   "visto_em": "2026-11-29T11:46",
+   "visto_em": "2026-11-29T12:28",
    "referencia": 97.44,
    "ultimo_postado": 104.93
   },
@@ -1888,7 +1892,7 @@
    "maior_preco": 97.43,
    "menor_preco": 97.43,
    "ultimo_preco": 97.43,
-   "visto_em": "2026-11-29T11:46",
+   "visto_em": "2026-11-29T12:28",
    "referencia": 97.43,
    "ultimo_postado": 97.43
   },
@@ -1896,7 +1900,7 @@
    "maior_preco": 97.43,
    "menor_preco": 97.43,
    "ultimo_preco": 97.43,
-   "visto_em": "2026-11-29T11:46",
+   "visto_em": "2026-11-29T12:28",
    "referencia": 97.43,
    "ultimo_postado": 97.43
   },
@@ -1904,16 +1908,16 @@
    "maior_preco": 134.93,
    "menor_preco": 116.94,
    "ultimo_preco": 116.94,
-   "visto_em": "2026-11-29T11:46",
+   "visto_em": "2026-11-29T12:28",
    "referencia": 116.94,
    "ultimo_postado": 125.93
   }
  },
  "ultima_rodada": {
-  "em": "2026-11-29T11:46",
+  "em": "2026-11-29T12:28",
   "ofertas_por_loja": {
    "shopee": 552,
-   "renner": 34,
+   "renner": 33,
    "hardyn": 20,
    "kaisan": 2
   }
@@ -2366,7 +2370,8 @@
   "smartwatchsamsunggalax": "2026-11-29T12:12",
   "creatinavitaformonohid": "2026-11-29T12:12",
   "srumhidratanteneutroge": "2026-11-29T12:12",
-  "samsunggalaxywatch844m": "2026-11-29T12:12"
+  "samsunggalaxywatch844m": "2026-11-29T12:12",
+  "tigelabowltupperwarema": "2026-11-29T12:28"
  },
  "seq_posts": 322,
  "posts_rastreados": {
