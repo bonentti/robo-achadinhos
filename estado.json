@@ -1795,6 +1795,26 @@
   "hardyn:2468": {
    "preco": 49.95,
    "em": "2026-11-29T10:53"
+  },
+  "amazon:B07MR3H8NY": {
+   "preco": 401.84,
+   "em": "2026-11-29T12:12"
+  },
+  "amazon:B0CVCLGV1W": {
+   "preco": 169.9,
+   "em": "2026-11-29T12:12"
+  },
+  "amazon:B07LCTTF8V": {
+   "preco": 53.0,
+   "em": "2026-11-29T12:12"
+  },
+  "amazon:B0B5DW8VNV": {
+   "preco": 70.04,
+   "em": "2026-11-29T12:12"
+  },
+  "amazon:B0FDXC3Q9M": {
+   "preco": 1259.1,
+   "em": "2026-11-29T12:12"
   }
  },
  "ultimo_post": "2026-11-29T11:46:33",
@@ -2341,9 +2361,14 @@
   "gelhidratantefacialcom": "2026-11-28T22:51",
   "shortleggingfemininolu": "2026-11-29T08:47",
   "minibaghavaianassimpso": "2026-11-29T09:39",
-  "topseamlesspoliamidalo": "2026-11-29T10:53"
+  "topseamlesspoliamidalo": "2026-11-29T10:53",
+  "perfumelancmeidleedp50": "2026-11-29T12:12",
+  "smartwatchsamsunggalax": "2026-11-29T12:12",
+  "creatinavitaformonohid": "2026-11-29T12:12",
+  "srumhidratanteneutroge": "2026-11-29T12:12",
+  "samsunggalaxywatch844m": "2026-11-29T12:12"
  },
- "seq_posts": 317,
+ "seq_posts": 322,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -6148,6 +6173,66 @@
    "de": 2399.0,
    "cupom": "",
    "asin": "B0FDX5NC1G"
+  },
+  "318": {
+   "em": "2026-11-29T12:12:02",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Perfume Lancôme Idôle EDP 50ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 401.84,
+   "de": 779.0,
+   "cupom": "",
+   "asin": "B07MR3H8NY"
+  },
+  "319": {
+   "em": "2026-11-29T12:12:12",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Smartwatch Samsung Galaxy Fit3 (grafite)",
+   "marca": "Samsung",
+   "categoria": "eletronicos",
+   "preco": 169.9,
+   "de": 549.0,
+   "cupom": "",
+   "asin": "B0CVCLGV1W"
+  },
+  "320": {
+   "em": "2026-11-29T12:12:23",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Creatina Vitafor Monohidratada 300g",
+   "marca": "",
+   "categoria": "suplementos",
+   "preco": 53.0,
+   "de": 120.64,
+   "cupom": "",
+   "asin": "B07LCTTF8V"
+  },
+  "321": {
+   "em": "2026-11-29T12:12:33",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Sérum Hidratante Neutrogena Hydro Boost 30ml",
+   "marca": "Neutrogena",
+   "categoria": "beleza",
+   "preco": 70.04,
+   "de": 137.99,
+   "cupom": "",
+   "asin": "B0B5DW8VNV"
+  },
+  "322": {
+   "em": "2026-11-29T12:12:41",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Samsung Galaxy Watch8 44mm BT Galaxy AI (grafite)",
+   "marca": "Samsung",
+   "categoria": "eletronicos",
+   "preco": 1259.1,
+   "de": 3199.0,
+   "cupom": "",
+   "asin": "B0FDXC3Q9M"
   }
  },
  "agenda_feitos": [
