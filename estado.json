@@ -2581,7 +2581,7 @@
   "calajeansfemininamomci": "2026-11-30T18:25",
   "kit2geldentalclareador": "2026-11-30T19:40"
  },
- "seq_posts": 357,
+ "seq_posts": 358,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -6866,6 +6866,18 @@
    "de": 109.9,
    "cupom": "",
    "asin": "B0FHMK9XBT"
+  },
+  "358": {
+   "em": "2026-11-30T20:27:11",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Shampoo Wella Invigo Nutri-Enrich 1L",
+   "marca": "Wella",
+   "categoria": "cabelo",
+   "preco": 103.5,
+   "de": null,
+   "cupom": "AGORAVAI00AF",
+   "asin": ""
   }
  },
  "agenda_feitos": [
