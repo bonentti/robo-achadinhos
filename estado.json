@@ -1947,6 +1947,10 @@
   "shopee:23194356045": {
    "preco": 149.99,
    "em": "2026-11-30T14:46"
+  },
+  "mercadolivre:MLB68593122": {
+   "preco": 225.09,
+   "em": "2026-11-30T15:36"
   }
  },
  "ultimo_post": "2026-11-30T14:46:56",
@@ -2530,9 +2534,10 @@
   "mscarakrastasenutritiv": "2026-11-30T12:29",
   "combobrumafacialfixado": "2026-11-30T12:47",
   "meiasapatilhapilateslu": "2026-11-30T13:42",
-  "bolsaesportivaunissexp": "2026-11-30T14:46"
+  "bolsaesportivaunissexp": "2026-11-30T14:46",
+  "kitwellaprofessionalsf": "2026-11-30T15:36"
  },
- "seq_posts": 352,
+ "seq_posts": 353,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -6756,6 +6761,18 @@
    "preco": 255.35,
    "de": 399.9,
    "cupom": "",
+   "asin": ""
+  },
+  "353": {
+   "em": "2026-11-30T15:36:07",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Kit Wella Professionals Fusion Duo Salão (2 x 1L)",
+   "marca": "Wella",
+   "categoria": "cabelo",
+   "preco": 225.09,
+   "de": 535.0,
+   "cupom": "7HCMELI",
    "asin": ""
   }
  },
