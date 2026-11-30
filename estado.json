@@ -493,8 +493,8 @@
    "em": "2026-11-19T12:02"
   },
   "amazon:B0DSJV84BR": {
-   "preco": 54.9,
-   "em": "2026-11-19T12:02"
+   "preco": 48.99,
+   "em": "2026-11-30T12:28"
   },
   "amazon:B08YLQNL4W": {
    "preco": 64.88,
@@ -1915,6 +1915,26 @@
   "mercadolivre:MLB5468526664": {
    "preco": 118.72,
    "em": "2026-11-30T10:57"
+  },
+  "amazon:B0B18W8269": {
+   "preco": 299.0,
+   "em": "2026-11-30T12:28"
+  },
+  "amazon:B0CJ1BCFYS": {
+   "preco": 358.74,
+   "em": "2026-11-30T12:28"
+  },
+  "amazon:B08F9ZQ52X": {
+   "preco": 589.0,
+   "em": "2026-11-30T12:28"
+  },
+  "amazon:B09XFLHJ1S": {
+   "preco": 26.83,
+   "em": "2026-11-30T12:29"
+  },
+  "mercadolivre:MLB26377245": {
+   "preco": 255.35,
+   "em": "2026-11-30T12:29"
   }
  },
  "ultimo_post": "2026-11-30T11:39:04",
@@ -2489,9 +2509,15 @@
   "cadiveublondelockleave": "2026-11-30T09:45",
   "mscaradevaheaveninhair": "2026-11-30T09:45",
   "batomnaturafacesmattel": "2026-11-30T09:45",
-  "niveasabonetelquidonti": "2026-11-30T10:10"
+  "niveasabonetelquidonti": "2026-11-30T10:10",
+  "perfumeiwantchooforeve": "2026-11-30T12:28",
+  "perfumecoachloveedp50m": "2026-11-30T12:28",
+  "perfumelancmeidleedp10": "2026-11-30T12:28",
+  "geldelimpezaeucerinder": "2026-11-30T12:28",
+  "mscaralolacosmeticsdan": "2026-11-30T12:29",
+  "mscarakrastasenutritiv": "2026-11-30T12:29"
  },
- "seq_posts": 346,
+ "seq_posts": 352,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -6642,6 +6668,78 @@
    "categoria": "cabelo",
    "preco": 118.72,
    "de": 251.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "347": {
+   "em": "2026-11-30T12:28:23",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Perfume I Want Choo Forever Jimmy Choo EDP 40ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 299.0,
+   "de": 549.0,
+   "cupom": "",
+   "asin": "B0B18W8269"
+  },
+  "348": {
+   "em": "2026-11-30T12:28:34",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Perfume Coach Love EDP 50ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 358.74,
+   "de": 664.0,
+   "cupom": "",
+   "asin": "B0CJ1BCFYS"
+  },
+  "349": {
+   "em": "2026-11-30T12:28:44",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Perfume Lancôme Idôle EDP 100ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 589.0,
+   "de": 1069.0,
+   "cupom": "",
+   "asin": "B08F9ZQ52X"
+  },
+  "350": {
+   "em": "2026-11-30T12:28:53",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Gel de Limpeza Eucerin Dermopure Clinical 400ml",
+   "marca": "Eucerin",
+   "categoria": "dermocosmético",
+   "preco": 48.99,
+   "de": 109.9,
+   "cupom": "",
+   "asin": "B0DSJV84BR"
+  },
+  "351": {
+   "em": "2026-11-30T12:29:03",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Máscara Lola Cosmetics Danos Vorazes 450g",
+   "marca": "Lola Cosmetics",
+   "categoria": "cabelo",
+   "preco": 26.83,
+   "de": 64.9,
+   "cupom": "",
+   "asin": "B09XFLHJ1S"
+  },
+  "352": {
+   "em": "2026-11-30T12:29:14",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Kérastase Nutritive Masquintense Riche 200ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 255.35,
+   "de": 399.9,
    "cupom": "",
    "asin": ""
   }
