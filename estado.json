@@ -1943,9 +1943,13 @@
   "shopee:18197686619": {
    "preco": 34.9,
    "em": "2026-11-30T13:42"
+  },
+  "shopee:23194356045": {
+   "preco": 149.99,
+   "em": "2026-11-30T14:46"
   }
  },
- "ultimo_post": "2026-11-30T13:42:13",
+ "ultimo_post": "2026-11-30T14:46:56",
  "ultima_vez_loja": {
   "shopee": "2026-11-16T16:14:40",
   "renner": "2026-11-30T11:39:04",
@@ -1961,14 +1965,14 @@
   "shopee-Health": "2026-11-30T10:10:35",
   "shopee-Watches": "2026-11-22T08:42:47",
   "shopee-Fashion Accessories": "2026-11-26T08:57:51",
-  "shopee-Women Bags": "2026-11-29T18:23:13"
+  "shopee-Women Bags": "2026-11-30T14:46:56"
  },
  "vigiados": {
   "https://www.kaisan.com.br/top-triangulo-slim-alquimia-ref-k5340-f-k5340-f": {
    "maior_preco": 59.94,
    "menor_preco": 54.95,
    "ultimo_preco": 54.95,
-   "visto_em": "2026-11-30T13:42",
+   "visto_em": "2026-11-30T14:46",
    "referencia": 54.95,
    "ultimo_postado": 54.95
   },
@@ -1976,7 +1980,7 @@
    "maior_preco": 71.92,
    "menor_preco": 65.94,
    "ultimo_preco": 65.94,
-   "visto_em": "2026-11-30T13:42",
+   "visto_em": "2026-11-30T14:46",
    "referencia": 65.94,
    "ultimo_postado": 65.94
   },
@@ -1984,7 +1988,7 @@
    "maior_preco": 104.93,
    "menor_preco": 90.94,
    "ultimo_preco": 90.94,
-   "visto_em": "2026-11-30T13:42",
+   "visto_em": "2026-11-30T14:46",
    "referencia": 90.94,
    "ultimo_postado": 90.94
   },
@@ -1992,7 +1996,7 @@
    "maior_preco": 164.93,
    "menor_preco": 142.94,
    "ultimo_preco": 142.94,
-   "visto_em": "2026-11-30T13:42",
+   "visto_em": "2026-11-30T14:46",
    "referencia": 142.94,
    "ultimo_postado": 142.94
   },
@@ -2000,7 +2004,7 @@
    "maior_preco": 97.43,
    "menor_preco": 97.43,
    "ultimo_preco": 97.43,
-   "visto_em": "2026-11-30T13:42",
+   "visto_em": "2026-11-30T14:46",
    "referencia": 97.43,
    "ultimo_postado": 97.43
   },
@@ -2008,7 +2012,7 @@
    "maior_preco": 112.43,
    "menor_preco": 97.44,
    "ultimo_preco": 97.44,
-   "visto_em": "2026-11-30T13:42",
+   "visto_em": "2026-11-30T14:46",
    "referencia": 97.44,
    "ultimo_postado": 97.44
   },
@@ -2016,7 +2020,7 @@
    "maior_preco": 97.43,
    "menor_preco": 97.43,
    "ultimo_preco": 97.43,
-   "visto_em": "2026-11-30T13:42",
+   "visto_em": "2026-11-30T14:46",
    "referencia": 97.43,
    "ultimo_postado": 97.43
   },
@@ -2024,7 +2028,7 @@
    "maior_preco": 97.43,
    "menor_preco": 97.43,
    "ultimo_preco": 97.43,
-   "visto_em": "2026-11-30T13:42",
+   "visto_em": "2026-11-30T14:46",
    "referencia": 97.43,
    "ultimo_postado": 97.43
   },
@@ -2032,13 +2036,13 @@
    "maior_preco": 134.93,
    "menor_preco": 116.94,
    "ultimo_preco": 116.94,
-   "visto_em": "2026-11-30T13:42",
+   "visto_em": "2026-11-30T14:46",
    "referencia": 116.94,
    "ultimo_postado": 116.94
   }
  },
  "ultima_rodada": {
-  "em": "2026-11-30T13:42",
+  "em": "2026-11-30T14:46",
   "ofertas_por_loja": {
    "shopee": 533,
    "renner": 32,
@@ -2525,7 +2529,8 @@
   "mscaralolacosmeticsdan": "2026-11-30T12:29",
   "mscarakrastasenutritiv": "2026-11-30T12:29",
   "combobrumafacialfixado": "2026-11-30T12:47",
-  "meiasapatilhapilateslu": "2026-11-30T13:42"
+  "meiasapatilhapilateslu": "2026-11-30T13:42",
+  "bolsaesportivaunissexp": "2026-11-30T14:46"
  },
  "seq_posts": 352,
  "posts_rastreados": {
