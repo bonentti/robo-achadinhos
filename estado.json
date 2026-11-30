@@ -1963,6 +1963,22 @@
   "shopee:18798116656": {
    "preco": 23.99,
    "em": "2026-11-30T17:30"
+  },
+  "amazon:B0CTR4FL63": {
+   "preco": 28.58,
+   "em": "2026-11-30T18:22"
+  },
+  "amazon:B0CQ28Z6CW": {
+   "preco": 138.1,
+   "em": "2026-11-30T18:22"
+  },
+  "amazon:B01F2LB4NS": {
+   "preco": 147.73,
+   "em": "2026-11-30T18:22"
+  },
+  "amazon:B0FHMK9XBT": {
+   "preco": 65.9,
+   "em": "2026-11-30T18:22"
   }
  },
  "ultimo_post": "2026-11-30T17:30:20",
@@ -2441,7 +2457,7 @@
   "toplupolsportseamlessa": "2026-11-26T16:19",
   "tapeteparacasa50x80cmb": "2026-11-26T17:20",
   "saiamidifloralemcrepem": "2026-11-26T18:12",
-  "protetorsolarlarochepo": "2026-11-26T18:23",
+  "protetorsolarlarochepo": "2026-11-30T18:22",
   "escovadentalcolgatesli": "2026-11-26T19:11",
   "topseamlesspoliamidapr": "2026-11-26T21:11",
   "kit6henpelciafortepouc": "2026-11-26T22:38",
@@ -2550,9 +2566,12 @@
   "kitwellaprofessionalsf": "2026-11-30T15:36",
   "shortseamlesspoliamida": "2026-11-30T15:43",
   "kit6henpelciamorenades": "2026-11-30T16:50",
-  "tapetebanheiroantiderr": "2026-11-30T17:30"
+  "tapetebanheiroantiderr": "2026-11-30T17:30",
+  "protetorsolarprincipia": "2026-11-30T18:22",
+  "perfumelacostepourfemm": "2026-11-30T18:22",
+  "perfumecacharelanasana": "2026-11-30T18:22"
  },
- "seq_posts": 353,
+ "seq_posts": 357,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -6789,6 +6808,54 @@
    "de": 535.0,
    "cupom": "7HCMELI",
    "asin": ""
+  },
+  "354": {
+   "em": "2026-11-30T18:22:06",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Protetor Solar Principia PS-01 FPS 60 com Niacinamida 40ml",
+   "marca": "Principia",
+   "categoria": "dermocosmético",
+   "preco": 28.58,
+   "de": 49.0,
+   "cupom": "",
+   "asin": "B0CTR4FL63"
+  },
+  "355": {
+   "em": "2026-11-30T18:22:15",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Perfume Lacoste Pour Femme EDP 30ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 138.1,
+   "de": 249.0,
+   "cupom": "",
+   "asin": "B0CQ28Z6CW"
+  },
+  "356": {
+   "em": "2026-11-30T18:22:24",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Perfume Cacharel Anaïs Anaïs EDT 100ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 147.73,
+   "de": 249.0,
+   "cupom": "",
+   "asin": "B01F2LB4NS"
+  },
+  "357": {
+   "em": "2026-11-30T18:22:32",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Protetor Solar La Roche-Posay Anthelios com Cor FPS 60 (textura sérum)",
+   "marca": "La Roche-Posay",
+   "categoria": "dermocosmético",
+   "preco": 65.9,
+   "de": 109.9,
+   "cupom": "",
+   "asin": "B0FHMK9XBT"
   }
  },
  "agenda_feitos": [
