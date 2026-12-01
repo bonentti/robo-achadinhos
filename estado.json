@@ -2007,9 +2007,13 @@
   "amazon:B0F8PLBHYQ": {
    "preco": 58.99,
    "em": "2026-12-01T08:11"
+  },
+  "shopee:21297622059": {
+   "preco": 29.99,
+   "em": "2026-12-01T10:11"
   }
  },
- "ultimo_post": "2026-11-30T21:47:07",
+ "ultimo_post": "2026-12-01T10:11:15",
  "ultima_vez_loja": {
   "shopee": "2026-11-16T16:14:40",
   "renner": "2026-11-30T20:41:41",
@@ -2024,89 +2028,83 @@
   "shopee-Women Clothes": "2026-11-30T18:25:01",
   "shopee-Health": "2026-11-30T19:40:03",
   "shopee-Watches": "2026-11-22T08:42:47",
-  "shopee-Fashion Accessories": "2026-11-26T08:57:51",
+  "shopee-Fashion Accessories": "2026-12-01T10:11:15",
   "shopee-Women Bags": "2026-11-30T14:46:56"
  },
  "vigiados": {
   "https://www.kaisan.com.br/top-triangulo-slim-alquimia-ref-k5340-f-k5340-f": {
-   "maior_preco": 59.94,
+   "maior_preco": 89.91,
    "menor_preco": 54.95,
-   "ultimo_preco": 54.95,
-   "visto_em": "2026-11-30T23:55",
-   "referencia": 54.95,
-   "ultimo_postado": 54.95
+   "ultimo_preco": 89.91,
+   "visto_em": "2026-12-01T10:10",
+   "referencia": 89.91
   },
   "https://www.kaisan.com.br/top-com-decote-reto-e-alcas-duplas-preto-ref-k5309-a-k5309-a": {
-   "maior_preco": 71.92,
+   "maior_preco": 82.43,
    "menor_preco": 65.94,
-   "ultimo_preco": 65.94,
-   "visto_em": "2026-11-30T23:55",
-   "referencia": 65.94,
-   "ultimo_postado": 65.94
+   "ultimo_preco": 82.43,
+   "visto_em": "2026-12-01T10:10",
+   "referencia": 82.43
   },
   "https://www.kaisan.com.br/wide-leg-com-cos-dobrado-ambar-ref-k5533-i-k5533-i": {
-   "maior_preco": 104.93,
+   "maior_preco": 118.92,
    "menor_preco": 90.94,
-   "ultimo_preco": 90.94,
-   "visto_em": "2026-11-30T23:55",
-   "referencia": 90.94,
-   "ultimo_postado": 90.94
+   "ultimo_preco": 118.92,
+   "visto_em": "2026-12-01T10:10",
+   "referencia": 118.92
   },
   "https://www.kaisan.com.br/macacao-com-bolsos-e-abertura-nas-costas-imperial-ref-k5444-a-k5444-a": {
    "maior_preco": 164.93,
    "menor_preco": 142.94,
-   "ultimo_preco": 142.94,
-   "visto_em": "2026-11-30T23:55",
-   "referencia": 142.94,
-   "ultimo_postado": 142.94
+   "ultimo_preco": 164.93,
+   "visto_em": "2026-12-01T10:11",
+   "referencia": 164.93
   },
   "https://www.kaisan.com.br/wide-leg-sem-gancho-frente-avela-ref-k5536-g-k5536-g": {
-   "maior_preco": 97.43,
+   "maior_preco": 116.91,
    "menor_preco": 97.43,
-   "ultimo_preco": 97.43,
-   "visto_em": "2026-11-30T23:55",
-   "referencia": 97.43,
-   "ultimo_postado": 97.43
+   "ultimo_preco": 116.91,
+   "visto_em": "2026-12-01T10:11",
+   "referencia": 116.91
   },
   "https://www.kaisan.com.br/calca-legging-com-cos-em-v-e-bolso-nas-costas-militar-ref-k5313-b-k5313-b": {
-   "maior_preco": 112.43,
+   "maior_preco": 134.91,
    "menor_preco": 97.44,
-   "ultimo_preco": 97.44,
-   "visto_em": "2026-11-30T23:55",
-   "referencia": 97.44,
-   "ultimo_postado": 97.44
+   "ultimo_preco": 134.91,
+   "visto_em": "2026-12-01T10:11",
+   "referencia": 134.91
   },
   "https://www.kaisan.com.br/macaquinho-sem-gancho-com-alcas-cruzadas-marrom-off-white-ref-k4701-d-k4701-d": {
-   "maior_preco": 97.43,
+   "maior_preco": 110.42,
    "menor_preco": 97.43,
-   "ultimo_preco": 97.43,
-   "visto_em": "2026-11-30T23:55",
-   "referencia": 97.43,
+   "ultimo_preco": 110.42,
+   "visto_em": "2026-12-01T10:11",
+   "referencia": 110.42,
    "ultimo_postado": 97.43
   },
   "https://www.kaisan.com.br/calca-legging-com-bolsos-no-cos-off-white-ref-k5421-a-k5421-a": {
-   "maior_preco": 97.43,
+   "maior_preco": 110.42,
    "menor_preco": 97.43,
-   "ultimo_preco": 97.43,
-   "visto_em": "2026-11-30T23:55",
-   "referencia": 97.43,
+   "ultimo_preco": 110.42,
+   "visto_em": "2026-12-01T10:11",
+   "referencia": 110.42,
    "ultimo_postado": 97.43
   },
   "https://www.kaisan.com.br/calca-flare-sem-cos-aparente-marrom-ref-k5438-c-k5438-c": {
    "maior_preco": 134.93,
    "menor_preco": 116.94,
-   "ultimo_preco": 116.94,
-   "visto_em": "2026-11-30T23:55",
-   "referencia": 116.94,
-   "ultimo_postado": 116.94
+   "ultimo_preco": 134.93,
+   "visto_em": "2026-12-01T10:11",
+   "referencia": 134.93
   }
  },
  "ultima_rodada": {
-  "em": "2026-11-30T23:55",
+  "em": "2026-12-01T10:11",
   "ofertas_por_loja": {
-   "shopee": 533,
-   "renner": 34,
-   "hardyn": 20
+   "shopee": 474,
+   "renner": 31,
+   "hardyn": 14,
+   "kaisan": 3
   }
  },
  "resumo_enviado_em": "2026-11-19",
@@ -2604,7 +2602,8 @@
   "perfumerabannefameparf": "2026-12-01T08:10",
   "srumneutrogenaretinolb": "2026-12-01T08:10",
   "blushlquidomaybellines": "2026-12-01T08:10",
-  "protetorsolareucerinhy": "2026-12-01T08:11"
+  "protetorsolareucerinhy": "2026-12-01T08:11",
+  "cintofemininosintticoc": "2026-12-01T10:11"
  },
  "seq_posts": 362,
  "posts_rastreados": {
