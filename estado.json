@@ -2631,7 +2631,7 @@
   "perfumealienmugleredp3": "2026-12-01T17:05",
   "mantacasalcobertormicr": "2026-12-01T21:38"
  },
- "seq_posts": 366,
+ "seq_posts": 367,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7024,6 +7024,18 @@
    "de": 729.0,
    "cupom": "",
    "asin": "B08ZXY1B7H"
+  },
+  "367": {
+   "em": "2026-12-01T22:17:15",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Kit Color Wow Dream Smooth Anti-Frizz (shampoo + condicionador + spray)",
+   "marca": "",
+   "categoria": "cabelo",
+   "preco": 167.15,
+   "de": 299.9,
+   "cupom": "R$30 na página",
+   "asin": "B0BP2XFR8H"
   }
  },
  "agenda_feitos": [
