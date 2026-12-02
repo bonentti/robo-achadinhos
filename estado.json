@@ -2031,6 +2031,26 @@
   "shopee:22793704792": {
    "preco": 47.99,
    "em": "2026-12-01T21:38"
+  },
+  "amazon:B0FP8T2RDC": {
+   "preco": 173.4,
+   "em": "2026-12-02T07:05"
+  },
+  "amazon:B0FSGL8YCN": {
+   "preco": 557.1,
+   "em": "2026-12-02T07:05"
+  },
+  "amazon:B0CGS1CWYD": {
+   "preco": 45.99,
+   "em": "2026-12-02T07:06"
+  },
+  "amazon:B0B435BWK4": {
+   "preco": 27.9,
+   "em": "2026-12-02T07:06"
+  },
+  "amazon:B07774XR8W": {
+   "preco": 70.63,
+   "em": "2026-12-02T07:06"
   }
  },
  "ultimo_post": "2026-12-01T21:38:54",
@@ -2629,9 +2649,14 @@
   "mscararedkenallsofthea": "2026-12-01T17:05",
   "esfolianteenzimticosal": "2026-12-01T17:05",
   "perfumealienmugleredp3": "2026-12-01T17:05",
-  "mantacasalcobertormicr": "2026-12-01T21:38"
+  "mantacasalcobertormicr": "2026-12-01T21:38",
+  "fonesamsunggalaxybudsc": "2026-12-02T07:05",
+  "fonesamsunggalaxybuds3": "2026-12-02T07:05",
+  "protetorsolaravneclean": "2026-12-02T07:06",
+  "geldelimpezaavnecleana": "2026-12-02T07:06",
+  "creatinaoptimumnutriti": "2026-12-02T07:06"
  },
- "seq_posts": 368,
+ "seq_posts": 373,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7048,6 +7073,66 @@
    "de": 199.0,
    "cupom": "R$30 na página",
    "asin": "B073CWSQ51"
+  },
+  "369": {
+   "em": "2026-12-02T07:05:48",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Fone Samsung Galaxy Buds Core com cancelamento de ruído",
+   "marca": "Samsung",
+   "categoria": "eletronicos",
+   "preco": 173.4,
+   "de": 399.0,
+   "cupom": "",
+   "asin": "B0FP8T2RDC"
+  },
+  "370": {
+   "em": "2026-12-02T07:05:57",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Fone Samsung Galaxy Buds3 FE (preto)",
+   "marca": "Samsung",
+   "categoria": "eletronicos",
+   "preco": 557.1,
+   "de": 1099.0,
+   "cupom": "",
+   "asin": "B0FSGL8YCN"
+  },
+  "371": {
+   "em": "2026-12-02T07:06:06",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Protetor Solar Avène Cleanance UV com Cor FPS 70 40g (tom médio)",
+   "marca": "Avène",
+   "categoria": "beleza",
+   "preco": 45.99,
+   "de": 92.99,
+   "cupom": "",
+   "asin": "B0CGS1CWYD"
+  },
+  "372": {
+   "em": "2026-12-02T07:06:18",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Gel de Limpeza Avène Cleanance Intense 150g",
+   "marca": "Avène",
+   "categoria": "beleza",
+   "preco": 27.9,
+   "de": 61.99,
+   "cupom": "",
+   "asin": "B0B435BWK4"
+  },
+  "373": {
+   "em": "2026-12-02T07:06:27",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Creatina Optimum Nutrition Monohidratada 300g",
+   "marca": "",
+   "categoria": "suplementos",
+   "preco": 70.63,
+   "de": null,
+   "cupom": "",
+   "asin": "B07774XR8W"
   }
  },
  "agenda_feitos": [
