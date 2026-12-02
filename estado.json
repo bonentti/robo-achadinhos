@@ -465,8 +465,8 @@
    "em": "2026-11-19T11:59"
   },
   "amazon:B0DBW2Y9VH": {
-   "preco": 308.69,
-   "em": "2026-11-28T17:51"
+   "preco": 325.83,
+   "em": "2026-12-02T17:10"
   },
   "amazon:B0F22PGY7K": {
    "preco": 297.33,
@@ -497,8 +497,8 @@
    "em": "2026-11-30T12:28"
   },
   "amazon:B08YLQNL4W": {
-   "preco": 64.88,
-   "em": "2026-11-28T12:16"
+   "preco": 64.99,
+   "em": "2026-12-02T17:10"
   },
   "amazon:B07LFLRQXP": {
    "preco": 11.58,
@@ -2265,7 +2265,7 @@
   "miniprocessadordealime": "2026-11-19T11:23",
   "echodot5geraocomalexap": "2026-11-19T11:59",
   "fonedeouvidosemfiojblw": "2026-11-19T11:59",
-  "perfumelancmelavieestb": "2026-11-28T17:51",
+  "perfumelancmelavieestb": "2026-12-02T17:10",
   "perfumegabrielasabatin": "2026-12-01T17:05",
   "mscararedkenextremepar": "2026-11-19T12:01",
   "loralpariselsevebondre": "2026-11-19T12:01",
@@ -2500,7 +2500,7 @@
   "cintofemininotexturiza": "2026-11-26T08:57",
   "applewatchseries11gpsc": "2026-11-26T09:11",
   "iphone18promax256gbpre": "2026-11-26T09:26",
-  "srumnivealuminous630an": "2026-11-28T12:16",
+  "srumnivealuminous630an": "2026-12-02T17:10",
   "mscaradeclioslancmehyp": "2026-11-26T09:59",
   "srumantimanchaslaroche": "2026-11-26T09:59",
   "srumvichyliftactivcolg": "2026-11-26T09:59",
@@ -2675,7 +2675,7 @@
   "condicionadorcadiveure": "2026-12-02T12:04",
   "leofinalizadorleoextra": "2026-12-02T16:16"
  },
- "seq_posts": 375,
+ "seq_posts": 377,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7176,6 +7176,30 @@
    "de": null,
    "cupom": "",
    "asin": ""
+  },
+  "376": {
+   "em": "2026-12-02T17:10:08",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Perfume Lancôme La Vie Est Belle Elixir 30ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 325.83,
+   "de": 599.0,
+   "cupom": "",
+   "asin": "B0DBW2Y9VH"
+  },
+  "377": {
+   "em": "2026-12-02T17:10:18",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Sérum NIVEA Luminous 630 Antimarcas 30ml",
+   "marca": "Nivea",
+   "categoria": "beleza",
+   "preco": 64.99,
+   "de": 129.9,
+   "cupom": "",
+   "asin": "B08YLQNL4W"
   }
  },
  "agenda_feitos": [
