@@ -2631,7 +2631,7 @@
   "perfumealienmugleredp3": "2026-12-01T17:05",
   "mantacasalcobertormicr": "2026-12-01T21:38"
  },
- "seq_posts": 367,
+ "seq_posts": 368,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7036,6 +7036,18 @@
    "de": 299.9,
    "cupom": "R$30 na página",
    "asin": "B0BP2XFR8H"
+  },
+  "368": {
+   "em": "2026-12-01T22:19:06",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Spray Color Wow Dream Coat Supernatural 200ml",
+   "marca": "",
+   "categoria": "cabelo",
+   "preco": 144.11,
+   "de": 199.0,
+   "cupom": "R$30 na página",
+   "asin": "B073CWSQ51"
   }
  },
  "agenda_feitos": [
