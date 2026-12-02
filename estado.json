@@ -2055,6 +2055,10 @@
   "mercadolivre:MLB25933233": {
    "preco": 197.41,
    "em": "2026-12-02T07:26"
+  },
+  "shopee:58205728058": {
+   "preco": 49.9,
+   "em": "2026-12-02T12:04"
   }
  },
  "ultimo_post": "2026-12-02T10:03:33",
@@ -2659,9 +2663,10 @@
   "protetorsolaravneclean": "2026-12-02T07:06",
   "geldelimpezaavnecleana": "2026-12-02T07:06",
   "creatinaoptimumnutriti": "2026-12-02T07:06",
-  "condicionadorkrastasen": "2026-12-02T07:26"
+  "condicionadorkrastasen": "2026-12-02T07:26",
+  "condicionadorcadiveure": "2026-12-02T12:04"
  },
- "seq_posts": 374,
+ "seq_posts": 375,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7148,6 +7153,18 @@
    "categoria": "beleza",
    "preco": 197.41,
    "de": 304.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "375": {
+   "em": "2026-12-02T12:04:01",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Condicionador Cadiveu Repair Solution 980ml",
+   "marca": "Cadiveu",
+   "categoria": "beleza",
+   "preco": 49.9,
+   "de": null,
    "cupom": "",
    "asin": ""
   }
