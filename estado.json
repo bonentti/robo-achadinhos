@@ -1834,7 +1834,7 @@
   },
   "amazon:B0B5XFFPYN": {
    "preco": 292.99,
-   "em": "2026-11-29T13:10"
+   "em": "2026-12-03T09:44"
   },
   "amazon:B08YMPX9K5": {
    "preco": 56.73,
@@ -2071,6 +2071,14 @@
   "hardyn:2488": {
    "preco": 79.45,
    "em": "2026-12-02T22:01"
+  },
+  "amazon:B00SNYC5V2": {
+   "preco": 549.09,
+   "em": "2026-12-03T09:44"
+  },
+  "amazon:B07N1W36GB": {
+   "preco": 99.9,
+   "em": "2026-12-03T09:44"
   }
  },
  "ultimo_post": "2026-12-02T22:01:42",
@@ -2622,12 +2630,12 @@
   "mscararedkenacidicbond": "2026-11-29T13:10",
   "shampoowellainvigonutr": "2026-11-29T13:10",
   "perfumecoachwomanedp30": "2026-11-29T13:10",
-  "perfumelancmeidlenecta": "2026-11-29T13:10",
+  "perfumelancmeidlenecta": "2026-12-03T09:44",
   "protetorfacialnivealum": "2026-11-29T13:11",
   "shampoowellaprofession": "2026-11-29T13:55",
   "fonebluetoothphilipstw": "2026-11-29T14:34",
   "bolsapetitejoliefervoc": "2026-11-29T18:23",
-  "perfumelancmelanuittrs": "2026-11-29T18:26",
+  "perfumelancmelanuittrs": "2026-12-03T09:44",
   "wheyintegralmedicanutr": "2026-11-29T18:26",
   "basemaybellinefitmefre": "2026-11-29T18:26",
   "protetorfacialniveasun": "2026-11-29T18:27",
@@ -2679,9 +2687,10 @@
   "condicionadorkrastasen": "2026-12-02T07:26",
   "condicionadorcadiveure": "2026-12-02T12:04",
   "leofinalizadorleoextra": "2026-12-02T16:16",
-  "leggingseamlesspoliami": "2026-12-02T22:01"
+  "leggingseamlesspoliami": "2026-12-02T22:01",
+  "geldelimpezabiodermase": "2026-12-03T09:44"
  },
- "seq_posts": 377,
+ "seq_posts": 380,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7206,6 +7215,42 @@
    "de": 129.9,
    "cupom": "",
    "asin": "B08YLQNL4W"
+  },
+  "378": {
+   "em": "2026-12-03T09:44:44",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Perfume Lancôme La Nuit Trésor EDP 50ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 549.09,
+   "de": 999.0,
+   "cupom": "",
+   "asin": "B00SNYC5V2"
+  },
+  "379": {
+   "em": "2026-12-03T09:44:50",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Gel de Limpeza Bioderma Sensibio Gel Moussant 525g",
+   "marca": "Bioderma",
+   "categoria": "skincare",
+   "preco": 99.9,
+   "de": 157.4,
+   "cupom": "",
+   "asin": "B07N1W36GB"
+  },
+  "380": {
+   "em": "2026-12-03T09:44:56",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Perfume Lancôme Idôle Nectar EDP 25ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 292.99,
+   "de": 549.0,
+   "cupom": "",
+   "asin": "B0B5XFFPYN"
   }
  },
  "agenda_feitos": [
