@@ -2083,6 +2083,26 @@
   "shopee:58270173841": {
    "preco": 134.99,
    "em": "2026-12-03T14:45"
+  },
+  "mercadolivre:MLB6271498": {
+   "preco": 321.03,
+   "em": "2026-12-03T18:40"
+  },
+  "amazon:B0DBRFG94P": {
+   "preco": 559.65,
+   "em": "2026-12-03T18:40"
+  },
+  "amazon:B0DCBCKQGX": {
+   "preco": 698.56,
+   "em": "2026-12-03T18:40"
+  },
+  "amazon:B0CZPN5RDG": {
+   "preco": 1090.51,
+   "em": "2026-12-03T18:40"
+  },
+  "amazon:B0C22PGBGC": {
+   "preco": 139.99,
+   "em": "2026-12-03T18:40"
   }
  },
  "ultimo_post": "2026-12-03T18:29:06",
@@ -2564,7 +2584,7 @@
   "packyoprobebidalcteaco": "2026-11-26T22:51",
   "kitniveasabonetelquido": "2026-11-27T00:19",
   "batommattemacmacximalc": "2026-11-27T00:26",
-  "perfumecarolinaherrera": "2026-11-27T00:44",
+  "perfumecarolinaherrera": "2026-12-03T18:40",
   "papabolinhasrecarregve": "2026-11-27T08:55",
   "srumfacialeucerinhyalu": "2026-11-27T08:57",
   "krastasebainglossabsol": "2026-11-27T08:57",
@@ -2693,9 +2713,13 @@
   "leofinalizadorleoextra": "2026-12-02T16:16",
   "leggingseamlesspoliami": "2026-12-02T22:01",
   "geldelimpezabiodermase": "2026-12-03T09:44",
-  "vestidocurtoalasfinase": "2026-12-03T14:45"
+  "vestidocurtoalasfinase": "2026-12-03T14:45",
+  "perfumearmanimywaynect": "2026-12-03T18:40",
+  "perfumearmanispassione": "2026-12-03T18:40",
+  "fonebeatssolo4semfiopr": "2026-12-03T18:40",
+  "cremedeolhoseucerinant": "2026-12-03T18:40"
  },
- "seq_posts": 380,
+ "seq_posts": 385,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7256,6 +7280,66 @@
    "de": 549.0,
    "cupom": "",
    "asin": "B0B5XFFPYN"
+  },
+  "381": {
+   "em": "2026-12-03T18:40:13",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Carolina Herrera Good Girl EDP 30ml",
+   "marca": "Carolina Herrera",
+   "categoria": "perfume",
+   "preco": 321.03,
+   "de": 526.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "382": {
+   "em": "2026-12-03T18:40:22",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Perfume Armani My Way Nectar EDP 90ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 559.65,
+   "de": 1069.0,
+   "cupom": "",
+   "asin": "B0DBRFG94P"
+  },
+  "383": {
+   "em": "2026-12-03T18:40:31",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Perfume Armani Sì Passione Intense EDP 100ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 698.56,
+   "de": 1229.0,
+   "cupom": "",
+   "asin": "B0DCBCKQGX"
+  },
+  "384": {
+   "em": "2026-12-03T18:40:40",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Fone Beats Solo 4 sem fio (preto fosco)",
+   "marca": "",
+   "categoria": "eletronicos",
+   "preco": 1090.51,
+   "de": 1949.0,
+   "cupom": "",
+   "asin": "B0CZPN5RDG"
+  },
+  "385": {
+   "em": "2026-12-03T18:40:49",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Creme de Olhos Eucerin Anti-Pigment Clareador de Olheiras 15ml",
+   "marca": "Eucerin",
+   "categoria": "beleza",
+   "preco": 139.99,
+   "de": 249.9,
+   "cupom": "",
+   "asin": "B0C22PGBGC"
   }
  },
  "agenda_feitos": [
