@@ -1861,8 +1861,8 @@
    "em": "2026-11-29T18:26"
   },
   "amazon:B0GZX265S5": {
-   "preco": 89.29,
-   "em": "2026-11-29T18:26"
+   "preco": 84.15,
+   "em": "2026-12-04T17:07"
   },
   "amazon:B0BF9HQQNF": {
    "preco": 50.53,
@@ -2151,6 +2151,14 @@
   "shopee:23897907070": {
    "preco": 39.99,
    "em": "2026-12-04T14:44"
+  },
+  "amazon:B0GWMVMZKR": {
+   "preco": 206.11,
+   "em": "2026-12-04T17:07"
+  },
+  "mercadolivre:MLB19687003": {
+   "preco": 303.98,
+   "em": "2026-12-04T17:07"
   }
  },
  "ultimo_post": "2026-12-04T16:53:02",
@@ -2708,7 +2716,7 @@
   "fonebluetoothphilipstw": "2026-11-29T14:34",
   "bolsapetitejoliefervoc": "2026-11-29T18:23",
   "perfumelancmelanuittrs": "2026-12-03T09:44",
-  "wheyintegralmedicanutr": "2026-11-29T18:26",
+  "wheyintegralmedicanutr": "2026-12-04T17:07",
   "basemaybellinefitmefre": "2026-11-29T18:26",
   "protetorfacialniveasun": "2026-11-29T18:27",
   "dovesabonetesrumlquido": "2026-11-29T20:55",
@@ -2775,9 +2783,11 @@
   "blushlquidoocaneglossy": "2026-12-04T12:22",
   "amendessencialmscaradu": "2026-12-04T12:39",
   "jogo6coposdevidroparag": "2026-12-04T13:42",
-  "calcinhacinturaaltasem": "2026-12-04T14:44"
+  "calcinhacinturaaltasem": "2026-12-04T14:44",
+  "larocheposaymelab3doub": "2026-12-04T17:07",
+  "krastasechromaabsoluac": "2026-12-04T17:07"
  },
- "seq_posts": 392,
+ "seq_posts": 395,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7482,6 +7492,42 @@
    "de": 65.89,
    "cupom": "",
    "asin": "B0FWCXCQM5"
+  },
+  "393": {
+   "em": "2026-12-04T17:07:03",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "La Roche-Posay Mela B3 Double Dose Gel-Creme Antimanchas 40ml",
+   "marca": "La Roche-Posay",
+   "categoria": "skincare",
+   "preco": 206.11,
+   "de": 319.9,
+   "cupom": "",
+   "asin": "B0GWMVMZKR"
+  },
+  "394": {
+   "em": "2026-12-04T17:07:12",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Kérastase Chroma Absolu Acide Gloss 210ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 303.98,
+   "de": 399.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "395": {
+   "em": "2026-12-04T17:07:22",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Whey Integralmedica NutriWhey Morango 2,4kg",
+   "marca": "",
+   "categoria": "suplementos",
+   "preco": 84.15,
+   "de": 239.0,
+   "cupom": "",
+   "asin": "B0GZX265S5"
   }
  },
  "agenda_feitos": [
