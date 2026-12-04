@@ -2119,6 +2119,10 @@
   "amazon:B0D67D3GX5": {
    "preco": 47.59,
    "em": "2026-12-04T07:10"
+  },
+  "amazon:6584956245": {
+   "preco": 13.57,
+   "em": "2026-12-04T08:45"
   }
  },
  "ultimo_post": "2026-12-03T22:26:01",
@@ -2735,9 +2739,10 @@
   "cremedeolhoseucerinant": "2026-12-03T18:40",
   "mscarafacialcomguadero": "2026-12-03T20:14",
   "condicionadorkrastasep": "2026-12-04T07:10",
-  "secadortaiffblackion20": "2026-12-04T07:10"
+  "secadortaiffblackion20": "2026-12-04T07:10",
+  "livroopequenoprncipeed": "2026-12-04T08:45"
  },
- "seq_posts": 388,
+ "seq_posts": 389,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7394,6 +7399,18 @@
    "de": 96.99,
    "cupom": "",
    "asin": "B0D67D3GX5"
+  },
+  "389": {
+   "em": "2026-12-04T08:45:20",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Livro O Pequeno Príncipe - Edição de Luxo Almofadada",
+   "marca": "",
+   "categoria": "livro",
+   "preco": 13.57,
+   "de": 59.9,
+   "cupom": "",
+   "asin": "6584956245"
   }
  },
  "agenda_feitos": [
