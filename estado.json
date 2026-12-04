@@ -2107,6 +2107,18 @@
   "shopee:20397295519": {
    "preco": 29.9,
    "em": "2026-12-03T20:14"
+  },
+  "amazon:B0CPF52FT8": {
+   "preco": 210.9,
+   "em": "2026-12-04T07:10"
+  },
+  "amazon:B07VKQKHVK": {
+   "preco": 197.01,
+   "em": "2026-12-04T07:10"
+  },
+  "amazon:B0D67D3GX5": {
+   "preco": 47.59,
+   "em": "2026-12-04T07:10"
   }
  },
  "ultimo_post": "2026-12-03T22:26:01",
@@ -2489,7 +2501,7 @@
   "mscarakrastasersistanc": "2026-11-23T22:09",
   "pochetextremomicron3xt": "2026-11-24T08:57",
   "protetorsolarfacialniv": "2026-11-26T18:23",
-  "protetorsolarfacialneu": "2026-11-24T09:03",
+  "protetorsolarfacialneu": "2026-12-04T07:10",
   "protetorsolarfacialmin": "2026-11-24T09:03",
   "protetorsolarfacialsal": "2026-11-24T09:04",
   "topesportivocaneladose": "2026-11-24T10:11",
@@ -2721,9 +2733,11 @@
   "perfumearmanispassione": "2026-12-03T18:40",
   "fonebeatssolo4semfiopr": "2026-12-03T18:40",
   "cremedeolhoseucerinant": "2026-12-03T18:40",
-  "mscarafacialcomguadero": "2026-12-03T20:14"
+  "mscarafacialcomguadero": "2026-12-03T20:14",
+  "condicionadorkrastasep": "2026-12-04T07:10",
+  "secadortaiffblackion20": "2026-12-04T07:10"
  },
- "seq_posts": 385,
+ "seq_posts": 388,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7344,6 +7358,42 @@
    "de": 249.9,
    "cupom": "",
    "asin": "B0C22PGBGC"
+  },
+  "386": {
+   "em": "2026-12-04T07:10:04",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Condicionador Kérastase Première Fondant Fluidité Réparateur 200ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 210.9,
+   "de": 319.0,
+   "cupom": "",
+   "asin": "B0CPF52FT8"
+  },
+  "387": {
+   "em": "2026-12-04T07:10:14",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Secador Taiff Black Ion 2000W 127V (preto)",
+   "marca": "Taiff",
+   "categoria": "cabelo",
+   "preco": 197.01,
+   "de": 394.9,
+   "cupom": "",
+   "asin": "B07VKQKHVK"
+  },
+  "388": {
+   "em": "2026-12-04T07:10:22",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Protetor Solar Facial Neutrogena Sun Fresh Hydro Boost FPS 50 40ml",
+   "marca": "Neutrogena",
+   "categoria": "skincare",
+   "preco": 47.59,
+   "de": 96.99,
+   "cupom": "",
+   "asin": "B0D67D3GX5"
   }
  },
  "agenda_feitos": [
