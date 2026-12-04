@@ -2123,6 +2123,10 @@
   "amazon:6584956245": {
    "preco": 13.57,
    "em": "2026-12-04T08:45"
+  },
+  "shopee:22098156412": {
+   "preco": 151.91,
+   "em": "2026-12-04T09:47"
   }
  },
  "ultimo_post": "2026-12-04T09:00:41",
@@ -2741,9 +2745,10 @@
   "mscarafacialcomguadero": "2026-12-03T20:14",
   "condicionadorkrastasep": "2026-12-04T07:10",
   "secadortaiffblackion20": "2026-12-04T07:10",
-  "livroopequenoprncipeed": "2026-12-04T08:45"
+  "livroopequenoprncipeed": "2026-12-04T08:45",
+  "kitjoicoblondelifesmar": "2026-12-04T09:47"
  },
- "seq_posts": 389,
+ "seq_posts": 390,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7412,6 +7417,18 @@
    "de": 59.9,
    "cupom": "",
    "asin": "6584956245"
+  },
+  "390": {
+   "em": "2026-12-04T09:47:56",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Kit Joico Blonde Life Smart Release Shampoo 300ml + Máscara 150ml",
+   "marca": "Joico",
+   "categoria": "cabelo",
+   "preco": 151.91,
+   "de": null,
+   "cupom": "",
+   "asin": ""
   }
  },
  "agenda_feitos": [
