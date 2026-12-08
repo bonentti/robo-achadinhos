@@ -2303,6 +2303,10 @@
   "shopee:58209674396": {
    "preco": 92.95,
    "em": "2026-12-08T17:38"
+  },
+  "mercadolivre:MLBU4322516317": {
+   "preco": 99.99,
+   "em": "2026-12-08T18:27"
   }
  },
  "ultimo_post": "2026-12-08T17:38:00",
@@ -2773,7 +2777,7 @@
   "camisaemviscolinhocomg": "2026-11-26T15:15",
   "blusacompalaassimtrica": "2026-11-26T15:17",
   "shortrunneresportivoco": "2026-11-26T15:19",
-  "cadeiradeescritrioergo": "2026-11-26T15:26",
+  "cadeiradeescritrioergo": "2026-12-08T18:27",
   "toplupolsportseamlessa": "2026-11-26T16:19",
   "tapeteparacasa50x80cmb": "2026-11-26T17:20",
   "saiamidifloralemcrepem": "2026-11-26T18:12",
@@ -2959,7 +2963,7 @@
   "cremelarocheposayhyalu": "2026-12-08T17:10",
   "deocolnialunafeminino7": "2026-12-08T17:38"
  },
- "seq_posts": 399,
+ "seq_posts": 400,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7746,6 +7750,18 @@
    "categoria": "cabelo",
    "preco": 186.82,
    "de": 300.56,
+   "cupom": "",
+   "asin": ""
+  },
+  "400": {
+   "em": "2026-12-08T18:27:16",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Cadeira de Escritório Ergonômica Giratória Begonia Mesh Preta",
+   "marca": "",
+   "categoria": "casa",
+   "preco": 99.99,
+   "de": 299.9,
    "cupom": "",
    "asin": ""
   }
