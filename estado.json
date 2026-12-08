@@ -2283,6 +2283,22 @@
   "renner:930986013": {
    "preco": 69.9,
    "em": "2026-12-08T16:51"
+  },
+  "mercadolivre:MLB18965803": {
+   "preco": 425.88,
+   "em": "2026-12-08T17:10"
+  },
+  "mercadolivre:MLB36574973": {
+   "preco": 645.12,
+   "em": "2026-12-08T17:10"
+  },
+  "mercadolivre:MLB65261296": {
+   "preco": 143.43,
+   "em": "2026-12-08T17:10"
+  },
+  "mercadolivre:MLB19733586": {
+   "preco": 186.82,
+   "em": "2026-12-08T17:11"
   }
  },
  "ultimo_post": "2026-12-08T16:51:36",
@@ -2764,7 +2780,7 @@
   "packyoprobebidalcteaco": "2026-11-26T22:51",
   "kitniveasabonetelquido": "2026-11-27T00:19",
   "batommattemacmacximalc": "2026-11-27T00:26",
-  "perfumecarolinaherrera": "2026-12-03T18:40",
+  "perfumecarolinaherrera": "2026-12-08T17:10",
   "papabolinhasrecarregve": "2026-12-05T15:48",
   "srumfacialeucerinhyalu": "2026-11-27T08:57",
   "krastasebainglossabsol": "2026-11-27T08:57",
@@ -2794,7 +2810,7 @@
   "mscarawellainvigonutri": "2026-11-30T10:57",
   "mscarawellaultimatelux": "2026-11-27T22:18",
   "portafonedeouvidohavai": "2026-11-28T08:47",
-  "mscarawellaprofessiona": "2026-11-28T09:16",
+  "mscarawellaprofessiona": "2026-12-08T17:11",
   "perfumemywaygiorgioarm": "2026-11-28T09:16",
   "cremeantifrizzkrastase": "2026-11-28T09:16",
   "batomcliniquealmostlip": "2026-11-28T09:17",
@@ -2895,7 +2911,7 @@
   "geldelimpezabiodermase": "2026-12-03T09:44",
   "vestidocurtoalasfinase": "2026-12-03T14:45",
   "perfumearmanimywaynect": "2026-12-03T18:40",
-  "perfumearmanispassione": "2026-12-03T18:40",
+  "perfumearmanispassione": "2026-12-08T17:10",
   "fonebeatssolo4semfiopr": "2026-12-03T18:40",
   "cremedeolhoseucerinant": "2026-12-03T18:40",
   "mscarafacialcomguadero": "2026-12-03T20:14",
@@ -2935,9 +2951,10 @@
   "cadiveuprofessionalnut": "2026-12-08T11:33",
   "tapeteparacasabuddemey": "2026-12-08T12:36",
   "kitcom5cremesdentaisco": "2026-12-08T15:38",
-  "camisamangalongacomgol": "2026-12-08T16:51"
+  "camisamangalongacomgol": "2026-12-08T16:51",
+  "cremelarocheposayhyalu": "2026-12-08T17:10"
  },
- "seq_posts": 395,
+ "seq_posts": 399,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7678,6 +7695,54 @@
    "de": 239.0,
    "cupom": "",
    "asin": "B0GZX265S5"
+  },
+  "396": {
+   "em": "2026-12-08T17:10:38",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Armani Sì Passione EDP 50ml",
+   "marca": "",
+   "categoria": "perfumes",
+   "preco": 425.88,
+   "de": 909.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "397": {
+   "em": "2026-12-08T17:10:46",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Carolina Herrera Good Girl Blush EDP 150ml",
+   "marca": "Carolina Herrera",
+   "categoria": "perfumes",
+   "preco": 645.12,
+   "de": 1209.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "398": {
+   "em": "2026-12-08T17:10:55",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Creme La Roche-Posay Hyalu B5 Refil 50g",
+   "marca": "La Roche-Posay",
+   "categoria": "skincare",
+   "preco": 143.43,
+   "de": 257.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "399": {
+   "em": "2026-12-08T17:11:03",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Wella Professionals Fusion 500ml",
+   "marca": "Wella",
+   "categoria": "cabelo",
+   "preco": 186.82,
+   "de": 300.56,
+   "cupom": "",
+   "asin": ""
   }
  },
  "agenda_feitos": [
