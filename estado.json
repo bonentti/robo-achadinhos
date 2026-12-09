@@ -2323,6 +2323,18 @@
   "shopee:23697146053": {
    "preco": 94.5,
    "em": "2026-12-09T11:25"
+  },
+  "mercadolivre:MLB19462412": {
+   "preco": 249.9,
+   "em": "2026-12-09T17:12"
+  },
+  "mercadolivre:MLB39028863": {
+   "preco": 319.75,
+   "em": "2026-12-09T17:12"
+  },
+  "mercadolivre:MLB26194700": {
+   "preco": 79.65,
+   "em": "2026-12-09T17:12"
   }
  },
  "ultimo_post": "2026-12-09T16:55:02",
@@ -2522,7 +2534,7 @@
   "miniprocessadordealime": "2026-11-19T11:23",
   "echodot5geraocomalexap": "2026-11-19T11:59",
   "fonedeouvidosemfiojblw": "2026-11-19T11:59",
-  "perfumelancmelavieestb": "2026-12-02T17:10",
+  "perfumelancmelavieestb": "2026-12-09T17:12",
   "perfumegabrielasabatin": "2026-12-01T17:05",
   "mscararedkenextremepar": "2026-11-19T12:01",
   "loralpariselsevebondre": "2026-11-19T12:01",
@@ -2703,7 +2715,7 @@
   "appleiphone17promax512": "2026-11-23T20:15",
   "cremedentalcolgatenatu": "2026-11-23T21:02",
   "lpisparaolhospratashin": "2026-11-23T22:00",
-  "mscarakrastasersistanc": "2026-11-23T22:09",
+  "mscarakrastasersistanc": "2026-12-09T17:12",
   "pochetextremomicron3xt": "2026-12-04T09:00",
   "protetorsolarfacialniv": "2026-11-26T18:23",
   "protetorsolarfacialneu": "2026-12-04T07:10",
@@ -2980,9 +2992,10 @@
   "deocolnialunafeminino7": "2026-12-08T17:38",
   "amendessencialprotenac": "2026-12-08T19:41",
   "geldelimpezalarochepos": "2026-12-09T07:11",
-  "minibaghavaianassuperg": "2026-12-09T11:25"
+  "minibaghavaianassuperg": "2026-12-09T11:25",
+  "geldelimpezaceravepele": "2026-12-09T17:12"
  },
- "seq_posts": 403,
+ "seq_posts": 406,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7817,6 +7830,42 @@
    "categoria": "skincare",
    "preco": 82.81,
    "de": 133.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "404": {
+   "em": "2026-12-09T17:12:03",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Kérastase Résistance Thérapiste 200ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 249.9,
+   "de": 399.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "405": {
+   "em": "2026-12-09T17:12:12",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Lancôme La Vie Est Belle Rose Extraordinaire EDP 30ml",
+   "marca": "Lancôme",
+   "categoria": "perfumes",
+   "preco": 319.75,
+   "de": 539.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "406": {
+   "em": "2026-12-09T17:12:21",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Gel de Limpeza CeraVe Pele Oleosa 454g",
+   "marca": "CeraVe",
+   "categoria": "skincare",
+   "preco": 79.65,
+   "de": 126.9,
    "cupom": "",
    "asin": ""
   }
