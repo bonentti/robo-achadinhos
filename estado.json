@@ -2993,9 +2993,10 @@
   "amendessencialprotenac": "2026-12-08T19:41",
   "geldelimpezalarochepos": "2026-12-09T07:11",
   "minibaghavaianassuperg": "2026-12-09T11:25",
-  "geldelimpezaceravepele": "2026-12-09T17:12"
+  "geldelimpezaceravepele": "2026-12-09T17:12",
+  "bicicletamountainbikea": "2026-12-09T17:45"
  },
- "seq_posts": 406,
+ "seq_posts": 407,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7866,6 +7867,18 @@
    "categoria": "skincare",
    "preco": 79.65,
    "de": 126.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "407": {
+   "em": "2026-12-09T17:45:51",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Bicicleta Mountain Bike Aro 29 Absolute Hera Alumínio 24 Marchas",
+   "marca": "",
+   "categoria": "esporte",
+   "preco": 96.68,
+   "de": null,
    "cupom": "",
    "asin": ""
   }
