@@ -2343,6 +2343,22 @@
   "shopee:22393485945": {
    "preco": 109.99,
    "em": "2026-12-09T21:37"
+  },
+  "mercadolivre:MLBU5177324326": {
+   "preco": 62.9,
+   "em": "2026-12-10T07:13"
+  },
+  "mercadolivre:MLB19153854": {
+   "preco": 202.37,
+   "em": "2026-12-10T07:13"
+  },
+  "shopee:58255728825": {
+   "preco": 69.9,
+   "em": "2026-12-10T07:13"
+  },
+  "mercadolivre:MLB26762074": {
+   "preco": 70.39,
+   "em": "2026-12-10T07:13"
   }
  },
  "ultimo_post": "2026-12-09T21:37:43",
@@ -2946,7 +2962,7 @@
   "fonesamsunggalaxybudsc": "2026-12-02T07:05",
   "fonesamsunggalaxybuds3": "2026-12-02T07:05",
   "protetorsolaravneclean": "2026-12-02T07:06",
-  "geldelimpezaavnecleana": "2026-12-02T07:06",
+  "geldelimpezaavnecleana": "2026-12-10T07:13",
   "creatinaoptimumnutriti": "2026-12-02T07:06",
   "condicionadorkrastasen": "2026-12-02T07:26",
   "condicionadorcadiveure": "2026-12-02T12:04",
@@ -3004,9 +3020,12 @@
   "geldelimpezaceravepele": "2026-12-09T17:12",
   "bicicletamountainbikea": "2026-12-09T17:45",
   "srumhidratantecorporal": "2026-12-09T19:16",
-  "vestidocurtoemviscoseh": "2026-12-09T21:37"
+  "vestidocurtoemviscoseh": "2026-12-09T21:37",
+  "creatinagrowthmonohidr": "2026-12-10T07:13",
+  "srumkrastasersistancet": "2026-12-10T07:13",
+  "mscaracadiveurepairsol": "2026-12-10T07:13"
  },
- "seq_posts": 407,
+ "seq_posts": 411,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7889,6 +7908,54 @@
    "categoria": "esporte",
    "preco": 96.68,
    "de": null,
+   "cupom": "",
+   "asin": ""
+  },
+  "408": {
+   "em": "2026-12-10T07:13:08",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Creatina Growth Monohidratada 500g",
+   "marca": "",
+   "categoria": "suplementos",
+   "preco": 62.9,
+   "de": 139.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "409": {
+   "em": "2026-12-10T07:13:18",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Kérastase Résistance Thérapiste 30ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 202.37,
+   "de": 407.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "410": {
+   "em": "2026-12-10T07:13:26",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Máscara Cadiveu Repair Solution 980ml",
+   "marca": "Cadiveu",
+   "categoria": "cabelo",
+   "preco": 69.9,
+   "de": null,
+   "cupom": "",
+   "asin": ""
+  },
+  "411": {
+   "em": "2026-12-10T07:13:35",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Gel de Limpeza Avène Cleanance Intense 400g",
+   "marca": "Avène",
+   "categoria": "skincare",
+   "preco": 70.39,
+   "de": 122.99,
    "cupom": "",
    "asin": ""
   }
