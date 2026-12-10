@@ -2391,6 +2391,22 @@
   "hardyn:2487": {
    "preco": 79.45,
    "em": "2026-12-10T17:43"
+  },
+  "mercadolivre:MLB38718453": {
+   "preco": 343.38,
+   "em": "2026-12-10T18:30"
+  },
+  "mercadolivre:MLB46208280": {
+   "preco": 170.46,
+   "em": "2026-12-10T18:30"
+  },
+  "mercadolivre:MLB19686187": {
+   "preco": 98.18,
+   "em": "2026-12-10T18:30"
+  },
+  "shopee:58263546778": {
+   "preco": 64.0,
+   "em": "2026-12-10T18:31"
   }
  },
  "ultimo_post": "2026-12-10T17:43:11",
@@ -3060,9 +3076,13 @@
   "refilescovaeltricaphil": "2026-12-10T11:30",
   "mscarakrastasedensifiq": "2026-12-10T17:14",
   "kiteucerinantipigmentd": "2026-12-10T17:14",
-  "kitcadiveuquartzoshine": "2026-12-10T17:14"
+  "kitcadiveuquartzoshine": "2026-12-10T17:14",
+  "leocapilarkrastaseelix": "2026-12-10T18:30",
+  "srumeucerinantipigment": "2026-12-10T18:30",
+  "wheyblendmaxtitaniumre": "2026-12-10T18:30",
+  "leocapilarwellaoilrefl": "2026-12-10T18:31"
  },
- "seq_posts": 416,
+ "seq_posts": 420,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8053,6 +8073,54 @@
    "categoria": "cabelo",
    "preco": 78.76,
    "de": null,
+   "cupom": "",
+   "asin": ""
+  },
+  "417": {
+   "em": "2026-12-10T18:30:37",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Óleo Capilar Kérastase Elixir Ultime L'Huile Originale 75ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 343.38,
+   "de": 524.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "418": {
+   "em": "2026-12-10T18:30:47",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Eucerin Anti-Pigment Ultraleve Antimanchas 30ml",
+   "marca": "Eucerin",
+   "categoria": "skincare",
+   "preco": 170.46,
+   "de": 299.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "419": {
+   "em": "2026-12-10T18:30:56",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Whey Blend Max Titanium Refil 900g Morango",
+   "marca": "",
+   "categoria": "suplementos",
+   "preco": 98.18,
+   "de": 188.82,
+   "cupom": "",
+   "asin": ""
+  },
+  "420": {
+   "em": "2026-12-10T18:31:06",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Óleo Capilar Wella Oil Reflections 30ml",
+   "marca": "Wella",
+   "categoria": "cabelo",
+   "preco": 64.0,
+   "de": 97.9,
    "cupom": "",
    "asin": ""
   }
