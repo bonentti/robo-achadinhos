@@ -2359,9 +2359,13 @@
   "mercadolivre:MLB26762074": {
    "preco": 70.39,
    "em": "2026-12-10T07:13"
+  },
+  "shopee:23697493842": {
+   "preco": 121.38,
+   "em": "2026-12-10T11:30"
   }
  },
- "ultimo_post": "2026-12-10T09:32:44",
+ "ultimo_post": "2026-12-10T11:30:50",
  "ultima_vez_loja": {
   "shopee": "2026-11-16T16:14:40",
   "renner": "2026-12-09T15:44:38",
@@ -2374,7 +2378,7 @@
   "shopee-Home & Living": "2026-12-09T20:24:55",
   "shopee-Home Appliances": "2026-11-19T11:23:53",
   "shopee-Women Clothes": "2026-12-09T21:37:43",
-  "shopee-Health": "2026-12-09T14:47:35",
+  "shopee-Health": "2026-12-10T11:30:50",
   "shopee-Watches": "2026-11-22T08:42:47",
   "shopee-Fashion Accessories": "2026-12-09T09:34:42",
   "shopee-Women Bags": "2026-12-10T09:32:44"
@@ -2384,14 +2388,14 @@
    "maior_preco": 89.91,
    "menor_preco": 54.95,
    "ultimo_preco": 89.91,
-   "visto_em": "2026-12-10T09:32",
+   "visto_em": "2026-12-10T11:30",
    "referencia": 89.91
   },
   "https://www.kaisan.com.br/top-com-decote-reto-e-alcas-duplas-preto-ref-k5309-a-k5309-a": {
    "maior_preco": 82.43,
    "menor_preco": 65.94,
    "ultimo_preco": 82.43,
-   "visto_em": "2026-12-10T09:32",
+   "visto_em": "2026-12-10T11:30",
    "referencia": 82.43,
    "ultimo_postado": 82.43
   },
@@ -2399,14 +2403,14 @@
    "maior_preco": 118.92,
    "menor_preco": 90.94,
    "ultimo_preco": 118.92,
-   "visto_em": "2026-12-10T09:32",
+   "visto_em": "2026-12-10T11:30",
    "referencia": 118.92
   },
   "https://www.kaisan.com.br/macacao-com-bolsos-e-abertura-nas-costas-imperial-ref-k5444-a-k5444-a": {
    "maior_preco": 164.93,
    "menor_preco": 142.94,
    "ultimo_preco": 164.93,
-   "visto_em": "2026-12-10T09:32",
+   "visto_em": "2026-12-10T11:30",
    "referencia": 164.93,
    "ultimo_postado": 164.93
   },
@@ -2414,21 +2418,21 @@
    "maior_preco": 116.91,
    "menor_preco": 97.43,
    "ultimo_preco": 116.91,
-   "visto_em": "2026-12-10T09:32",
+   "visto_em": "2026-12-10T11:30",
    "referencia": 116.91
   },
   "https://www.kaisan.com.br/calca-legging-com-cos-em-v-e-bolso-nas-costas-militar-ref-k5313-b-k5313-b": {
    "maior_preco": 134.91,
    "menor_preco": 97.44,
    "ultimo_preco": 134.91,
-   "visto_em": "2026-12-10T09:32",
+   "visto_em": "2026-12-10T11:30",
    "referencia": 134.91
   },
   "https://www.kaisan.com.br/macaquinho-sem-gancho-com-alcas-cruzadas-marrom-off-white-ref-k4701-d-k4701-d": {
    "maior_preco": 110.42,
    "menor_preco": 97.43,
    "ultimo_preco": 110.42,
-   "visto_em": "2026-12-10T09:32",
+   "visto_em": "2026-12-10T11:30",
    "referencia": 110.42,
    "ultimo_postado": 97.43
   },
@@ -2436,7 +2440,7 @@
    "maior_preco": 110.42,
    "menor_preco": 97.43,
    "ultimo_preco": 110.42,
-   "visto_em": "2026-12-10T09:32",
+   "visto_em": "2026-12-10T11:30",
    "referencia": 110.42,
    "ultimo_postado": 97.43
   },
@@ -2444,17 +2448,17 @@
    "maior_preco": 134.93,
    "menor_preco": 116.94,
    "ultimo_preco": 134.93,
-   "visto_em": "2026-12-10T09:32",
+   "visto_em": "2026-12-10T11:30",
    "referencia": 134.93,
    "ultimo_postado": 134.93
   }
  },
  "ultima_rodada": {
-  "em": "2026-12-10T09:32",
+  "em": "2026-12-10T11:30",
   "ofertas_por_loja": {
    "shopee": 411,
    "renner": 31,
-   "hardyn": 12
+   "hardyn": 14
   }
  },
  "resumo_enviado_em": "2026-11-19",
@@ -3023,7 +3027,8 @@
   "vestidocurtoemviscoseh": "2026-12-09T21:37",
   "creatinagrowthmonohidr": "2026-12-10T07:13",
   "srumkrastasersistancet": "2026-12-10T07:13",
-  "mscaracadiveurepairsol": "2026-12-10T07:13"
+  "mscaracadiveurepairsol": "2026-12-10T07:13",
+  "refilescovaeltricaphil": "2026-12-10T11:30"
  },
  "seq_posts": 411,
  "posts_rastreados": {
