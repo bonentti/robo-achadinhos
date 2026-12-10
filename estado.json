@@ -2367,6 +2367,26 @@
   "shopee:58259714025": {
    "preco": 39.9,
    "em": "2026-12-10T16:19"
+  },
+  "mercadolivre:MLB43277539": {
+   "preco": 458.67,
+   "em": "2026-12-10T17:13"
+  },
+  "mercadolivre:MLB6140723": {
+   "preco": 630.99,
+   "em": "2026-12-10T17:13"
+  },
+  "mercadolivre:MLB19769630": {
+   "preco": 265.62,
+   "em": "2026-12-10T17:14"
+  },
+  "mercadolivre:MLBU5145365068": {
+   "preco": 219.88,
+   "em": "2026-12-10T17:14"
+  },
+  "shopee:23299656008": {
+   "preco": 78.76,
+   "em": "2026-12-10T17:14"
   }
  },
  "ultimo_post": "2026-12-10T16:19:20",
@@ -2567,7 +2587,7 @@
   "miniprocessadordealime": "2026-11-19T11:23",
   "echodot5geraocomalexap": "2026-11-19T11:59",
   "fonedeouvidosemfiojblw": "2026-11-19T11:59",
-  "perfumelancmelavieestb": "2026-12-09T17:12",
+  "perfumelancmelavieestb": "2026-12-10T17:13",
   "perfumegabrielasabatin": "2026-12-01T17:05",
   "mscararedkenextremepar": "2026-11-19T12:01",
   "loralpariselsevebondre": "2026-11-19T12:01",
@@ -3033,9 +3053,12 @@
   "creatinagrowthmonohidr": "2026-12-10T07:13",
   "srumkrastasersistancet": "2026-12-10T07:13",
   "mscaracadiveurepairsol": "2026-12-10T07:13",
-  "refilescovaeltricaphil": "2026-12-10T11:30"
+  "refilescovaeltricaphil": "2026-12-10T11:30",
+  "mscarakrastasedensifiq": "2026-12-10T17:14",
+  "kiteucerinantipigmentd": "2026-12-10T17:14",
+  "kitcadiveuquartzoshine": "2026-12-10T17:14"
  },
- "seq_posts": 411,
+ "seq_posts": 416,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -7966,6 +7989,66 @@
    "categoria": "skincare",
    "preco": 70.39,
    "de": 122.99,
+   "cupom": "",
+   "asin": ""
+  },
+  "412": {
+   "em": "2026-12-10T17:13:42",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Lancôme La Vie Est Belle L'Elixir EDP 50ml",
+   "marca": "Lancôme",
+   "categoria": "perfumes",
+   "preco": 458.67,
+   "de": 969.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "413": {
+   "em": "2026-12-10T17:13:51",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Lancôme La Vie Est Belle EDP 100ml",
+   "marca": "Lancôme",
+   "categoria": "perfumes",
+   "preco": 630.99,
+   "de": 1129.0,
+   "cupom": "5% OFF (aplique na página)",
+   "asin": ""
+  },
+  "414": {
+   "em": "2026-12-10T17:14:00",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Kérastase Densifique Densité 200ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 265.62,
+   "de": 429.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "415": {
+   "em": "2026-12-10T17:14:09",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Kit Eucerin Anti-Pigment Dual Sérum + Gel de Limpeza Esfoliante",
+   "marca": "Eucerin",
+   "categoria": "skincare",
+   "preco": 219.88,
+   "de": 339.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "416": {
+   "em": "2026-12-10T17:14:18",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Kit Cadiveu Quartzo Shine Shampoo + Condicionador + Máscara",
+   "marca": "Cadiveu",
+   "categoria": "cabelo",
+   "preco": 78.76,
+   "de": null,
    "cupom": "",
    "asin": ""
   }
