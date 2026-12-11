@@ -1405,8 +1405,8 @@
    "em": "2026-11-26T10:01"
   },
   "mercadolivre:MLB26017649": {
-   "preco": 281.32,
-   "em": "2026-11-26T10:06"
+   "preco": 344.69,
+   "em": "2026-12-11T18:09"
   },
   "mercadolivre:MLB1046215784": {
    "preco": 3098.76,
@@ -2057,8 +2057,8 @@
    "em": "2026-12-02T07:26"
   },
   "shopee:58205728058": {
-   "preco": 49.9,
-   "em": "2026-12-02T12:04"
+   "preco": 44.9,
+   "em": "2026-12-11T18:09"
   },
   "shopee:12536406657": {
    "preco": 23.51,
@@ -2411,6 +2411,10 @@
   "shopee:47667333697": {
    "preco": 64.91,
    "em": "2026-12-10T19:00"
+  },
+  "mercadolivre:MLB27075749": {
+   "preco": 538.78,
+   "em": "2026-12-11T18:09"
   }
  },
  "ultimo_post": "2026-12-11T18:04:30",
@@ -2565,7 +2569,7 @@
   "giorgioarmanimywayeaud": "2026-11-18T16:13",
   "lancmeidleeaudeparfum2": "2026-11-18T17:12",
   "leaveinkrastasenutriti": "2026-11-18T17:28",
-  "srumkrastasenutritive8": "2026-11-18T17:31",
+  "srumkrastasenutritive8": "2026-12-11T18:09",
   "topbsicocomalasregulve": "2026-11-18T17:39",
   "macaquinhocomtirascruz": "2026-11-18T17:39",
   "blusaraglanmangalongae": "2026-11-18T17:39",
@@ -3018,7 +3022,7 @@
   "geldelimpezaavnecleana": "2026-12-10T07:13",
   "creatinaoptimumnutriti": "2026-12-02T07:06",
   "condicionadorkrastasen": "2026-12-02T07:26",
-  "condicionadorcadiveure": "2026-12-02T12:04",
+  "condicionadorcadiveure": "2026-12-11T18:09",
   "leofinalizadorleoextra": "2026-12-02T16:16",
   "leggingseamlesspoliami": "2026-12-10T17:43",
   "geldelimpezabiodermase": "2026-12-03T09:44",
@@ -3085,9 +3089,10 @@
   "srumeucerinantipigment": "2026-12-10T18:30",
   "wheyblendmaxtitaniumre": "2026-12-10T18:30",
   "leocapilarwellaoilrefl": "2026-12-10T18:31",
-  "cadiveuhydraupkitdelim": "2026-12-10T19:00"
+  "cadiveuhydraupkitdelim": "2026-12-10T19:00",
+  "perfumerabanneladymill": "2026-12-11T18:09"
  },
- "seq_posts": 420,
+ "seq_posts": 423,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8126,6 +8131,42 @@
    "categoria": "cabelo",
    "preco": 64.0,
    "de": 97.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "421": {
+   "em": "2026-12-11T18:09:24",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Condicionador Cadiveu Repair Solution 980ml",
+   "marca": "Cadiveu",
+   "categoria": "cabelo",
+   "preco": 44.9,
+   "de": 314.88,
+   "cupom": "",
+   "asin": ""
+  },
+  "422": {
+   "em": "2026-12-11T18:09:33",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Kérastase Nutritive 8h Magic Night 90ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 344.69,
+   "de": 484.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "423": {
+   "em": "2026-12-11T18:09:43",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Rabanne Lady Million Royal EDP 80ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 538.78,
+   "de": 869.0,
    "cupom": "",
    "asin": ""
   }
