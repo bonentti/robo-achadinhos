@@ -2415,6 +2415,10 @@
   "mercadolivre:MLB27075749": {
    "preco": 538.78,
    "em": "2026-12-11T18:09"
+  },
+  "mercadolivre:MLB20306137": {
+   "preco": 17.94,
+   "em": "2026-12-11T18:50"
   }
  },
  "ultimo_post": "2026-12-11T18:04:30",
@@ -3090,9 +3094,10 @@
   "wheyblendmaxtitaniumre": "2026-12-10T18:30",
   "leocapilarwellaoilrefl": "2026-12-10T18:31",
   "cadiveuhydraupkitdelim": "2026-12-10T19:00",
-  "perfumerabanneladymill": "2026-12-11T18:09"
+  "perfumerabanneladymill": "2026-12-11T18:09",
+  "mixereltricoporttil2em": "2026-12-11T18:50"
  },
- "seq_posts": 423,
+ "seq_posts": 424,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8167,6 +8172,18 @@
    "categoria": "perfume",
    "preco": 538.78,
    "de": 869.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "424": {
+   "em": "2026-12-11T18:50:19",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Mixer Elétrico Portátil 2 em 1 Recarregável Woosh",
+   "marca": "",
+   "categoria": "casa",
+   "preco": 17.94,
+   "de": 78.9,
    "cupom": "",
    "asin": ""
   }
