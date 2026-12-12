@@ -2459,15 +2459,19 @@
   "shopee:22898945526": {
    "preco": 39.9,
    "em": "2026-12-12T13:29"
+  },
+  "shopee:58219972030": {
+   "preco": 69.9,
+   "em": "2026-12-12T13:46"
   }
  },
- "ultimo_post": "2026-12-12T12:43:46",
+ "ultimo_post": "2026-12-12T13:46:21",
  "ultima_vez_loja": {
   "shopee": "2026-11-16T16:14:40",
   "renner": "2026-12-12T12:43:46",
   "kaisan": "2026-12-12T11:38:35",
   "hardyn": "2026-12-11T17:00:37",
-  "favoritas": "2026-12-11T15:35:54",
+  "favoritas": "2026-12-12T13:46:21",
   "shopee-Beauty": "2026-12-11T18:04:30",
   "shopee-Women Shoes": "2026-11-19T20:01:25",
   "shopee-Sports & Outdoors": "2026-12-11T21:16:00",
@@ -2484,14 +2488,14 @@
    "maior_preco": 89.91,
    "menor_preco": 54.95,
    "ultimo_preco": 84.92,
-   "visto_em": "2026-12-12T12:43",
+   "visto_em": "2026-12-12T13:46",
    "referencia": 84.92
   },
   "https://www.kaisan.com.br/top-com-decote-reto-e-alcas-duplas-preto-ref-k5309-a-k5309-a": {
    "maior_preco": 82.43,
    "menor_preco": 65.94,
    "ultimo_preco": 76.93,
-   "visto_em": "2026-12-12T12:43",
+   "visto_em": "2026-12-12T13:46",
    "referencia": 76.93,
    "ultimo_postado": 76.93
   },
@@ -2499,14 +2503,14 @@
    "maior_preco": 118.92,
    "menor_preco": 90.94,
    "ultimo_preco": 111.92,
-   "visto_em": "2026-12-12T12:43",
+   "visto_em": "2026-12-12T13:46",
    "referencia": 111.92
   },
   "https://www.kaisan.com.br/macacao-com-bolsos-e-abertura-nas-costas-imperial-ref-k5444-a-k5444-a": {
    "maior_preco": 164.93,
    "menor_preco": 142.94,
    "ultimo_preco": 153.93,
-   "visto_em": "2026-12-12T12:43",
+   "visto_em": "2026-12-12T13:46",
    "referencia": 153.93,
    "ultimo_postado": 153.93
   },
@@ -2514,21 +2518,21 @@
    "maior_preco": 116.91,
    "menor_preco": 97.43,
    "ultimo_preco": 110.42,
-   "visto_em": "2026-12-12T12:43",
+   "visto_em": "2026-12-12T13:46",
    "referencia": 110.42
   },
   "https://www.kaisan.com.br/calca-legging-com-cos-em-v-e-bolso-nas-costas-militar-ref-k5313-b-k5313-b": {
    "maior_preco": 134.91,
    "menor_preco": 97.44,
    "ultimo_preco": 127.42,
-   "visto_em": "2026-12-12T12:43",
+   "visto_em": "2026-12-12T13:46",
    "referencia": 127.42
   },
   "https://www.kaisan.com.br/macaquinho-sem-gancho-com-alcas-cruzadas-marrom-off-white-ref-k4701-d-k4701-d": {
    "maior_preco": 110.42,
    "menor_preco": 97.43,
    "ultimo_preco": 103.92,
-   "visto_em": "2026-12-12T12:43",
+   "visto_em": "2026-12-12T13:46",
    "referencia": 103.92,
    "ultimo_postado": 97.43
   },
@@ -2536,7 +2540,7 @@
    "maior_preco": 110.42,
    "menor_preco": 90.93,
    "ultimo_preco": 90.93,
-   "visto_em": "2026-12-12T12:43",
+   "visto_em": "2026-12-12T13:46",
    "referencia": 90.93,
    "ultimo_postado": 90.93
   },
@@ -2544,17 +2548,17 @@
    "maior_preco": 134.93,
    "menor_preco": 116.94,
    "ultimo_preco": 125.93,
-   "visto_em": "2026-12-12T12:43",
+   "visto_em": "2026-12-12T13:46",
    "referencia": 125.93,
    "ultimo_postado": 134.93
   }
  },
  "ultima_rodada": {
-  "em": "2026-12-12T12:43",
+  "em": "2026-12-12T13:46",
   "ofertas_por_loja": {
    "shopee": 409,
    "renner": 30,
-   "hardyn": 13,
+   "hardyn": 12,
    "kaisan": 2
   }
  },
@@ -3140,7 +3144,8 @@
   "srumnivealuminous630sk": "2026-12-12T07:18",
   "presilhadecabelohavaia": "2026-12-12T09:03",
   "iphone18promax256gbbor": "2026-12-12T11:36",
-  "panettonelindtgotasdec": "2026-12-12T13:29"
+  "panettonelindtgotasdec": "2026-12-12T13:29",
+  "kit2leosextraordinrioe": "2026-12-12T13:46"
  },
  "seq_posts": 432,
  "posts_rastreados": {
