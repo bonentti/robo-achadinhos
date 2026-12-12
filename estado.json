@@ -2451,6 +2451,10 @@
   "mercadolivre:MLB28263665": {
    "preco": 223.15,
    "em": "2026-12-12T10:58"
+  },
+  "mercadolivre:MLB1077855480": {
+   "preco": 10900.44,
+   "em": "2026-12-12T11:36"
   }
  },
  "ultimo_post": "2026-12-12T10:13:19",
@@ -3130,9 +3134,10 @@
   "mixereltricoporttil2em": "2026-12-11T18:50",
   "loohidratantecetaphilp": "2026-12-12T07:18",
   "srumnivealuminous630sk": "2026-12-12T07:18",
-  "presilhadecabelohavaia": "2026-12-12T09:03"
+  "presilhadecabelohavaia": "2026-12-12T09:03",
+  "iphone18promax256gbbor": "2026-12-12T11:36"
  },
- "seq_posts": 430,
+ "seq_posts": 431,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8292,6 +8297,18 @@
    "preco": 223.15,
    "de": 485.0,
    "cupom": "OFFAQUIHOJE",
+   "asin": ""
+  },
+  "431": {
+   "em": "2026-12-12T11:36:46",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "iPhone 18 Pro Max 256GB Bordô",
+   "marca": "",
+   "categoria": "eletronicos",
+   "preco": 10900.44,
+   "de": 12999.0,
+   "cupom": "",
    "asin": ""
   }
  },
