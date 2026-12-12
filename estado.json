@@ -2539,6 +2539,30 @@
   "kaisan:K4818-K": {
    "preco": 69.93,
    "em": "2026-12-12T19:51"
+  },
+  "kaisan:k4574-c": {
+   "preco": 97.93,
+   "em": "2026-12-12T19:54"
+  },
+  "kaisan:k5443-a": {
+   "preco": 118.93,
+   "em": "2026-12-12T19:54"
+  },
+  "kaisan:k4815-f": {
+   "preco": 97.93,
+   "em": "2026-12-12T19:54"
+  },
+  "kaisan:k4895-a": {
+   "preco": 153.93,
+   "em": "2026-12-12T19:55"
+  },
+  "kaisan:k5244-a": {
+   "preco": 97.93,
+   "em": "2026-12-12T19:55"
+  },
+  "kaisan:k4514-c": {
+   "preco": 69.93,
+   "em": "2026-12-12T19:55"
   }
  },
  "ultimo_post": "2026-12-12T19:06:56",
@@ -3240,9 +3264,15 @@
   "macaquinhocaneladocomd": "2026-12-12T19:51",
   "calaflarecomcstranspas": "2026-12-12T19:51",
   "topcomvivosealasduplas": "2026-12-12T19:51",
-  "calaleggingbsicakaisan": "2026-12-12T19:51"
+  "calaleggingbsicakaisan": "2026-12-12T19:51",
+  "macaquinhocommangajapo": "2026-12-12T19:54",
+  "macaquinhocombolsoseab": "2026-12-12T19:54",
+  "macaquinhocomdecoteret": "2026-12-12T19:54",
+  "casacoslimcomrecortese": "2026-12-12T19:55",
+  "macaquinhoassimtricoco": "2026-12-12T19:55",
+  "topcomalaslargaseabert": "2026-12-12T19:55"
  },
- "seq_posts": 452,
+ "seq_posts": 458,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8661,6 +8691,78 @@
    "canal": "whatsapp",
    "loja": "kaisan",
    "nome": "Calça Legging Básica Kaisan (Glacial)",
+   "marca": "",
+   "categoria": "moda",
+   "preco": 69.93,
+   "de": 99.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "453": {
+   "em": "2026-12-12T19:54:44",
+   "canal": "whatsapp",
+   "loja": "kaisan",
+   "nome": "Macaquinho com Manga Japonesa e Tiras Cruzadas Kaisan (Trufa)",
+   "marca": "",
+   "categoria": "moda",
+   "preco": 97.93,
+   "de": 139.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "454": {
+   "em": "2026-12-12T19:54:52",
+   "canal": "whatsapp",
+   "loja": "kaisan",
+   "nome": "Macaquinho com Bolsos e Abertura nas Costas Kaisan (Marrom)",
+   "marca": "",
+   "categoria": "moda",
+   "preco": 118.93,
+   "de": 169.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "455": {
+   "em": "2026-12-12T19:54:59",
+   "canal": "whatsapp",
+   "loja": "kaisan",
+   "nome": "Macaquinho com Decote Reto e Abertura nas Costas Kaisan (Azul Céu)",
+   "marca": "",
+   "categoria": "moda",
+   "preco": 97.93,
+   "de": 139.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "456": {
+   "em": "2026-12-12T19:55:06",
+   "canal": "whatsapp",
+   "loja": "kaisan",
+   "nome": "Casaco Slim com Recortes e Abertura para Dedo Kaisan (Rum)",
+   "marca": "",
+   "categoria": "moda",
+   "preco": 153.93,
+   "de": 219.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "457": {
+   "em": "2026-12-12T19:55:12",
+   "canal": "whatsapp",
+   "loja": "kaisan",
+   "nome": "Macaquinho Assimétrico com Decote Alto Kaisan (Off-White)",
+   "marca": "",
+   "categoria": "moda",
+   "preco": 97.93,
+   "de": 139.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "458": {
+   "em": "2026-12-12T19:55:20",
+   "canal": "whatsapp",
+   "loja": "kaisan",
+   "nome": "Top com Alças Largas e Abertura nas Costas Kaisan (Imperial / Off-White)",
    "marca": "",
    "categoria": "moda",
    "preco": 69.93,
