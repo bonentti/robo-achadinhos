@@ -2443,6 +2443,10 @@
   "shopee:22598937550": {
    "preco": 26.39,
    "em": "2026-12-12T09:03"
+  },
+  "shopee:19798994371": {
+   "preco": 114.0,
+   "em": "2026-12-12T09:59"
   }
  },
  "ultimo_post": "2026-12-12T09:03:06",
@@ -2955,7 +2959,7 @@
   "mscarawellainvigonutri": "2026-11-30T10:57",
   "mscarawellaultimatelux": "2026-11-27T22:18",
   "portafonedeouvidohavai": "2026-11-28T08:47",
-  "mscarawellaprofessiona": "2026-12-08T17:11",
+  "mscarawellaprofessiona": "2026-12-12T09:59",
   "perfumemywaygiorgioarm": "2026-11-28T09:16",
   "cremeantifrizzkrastase": "2026-11-28T09:16",
   "batomcliniquealmostlip": "2026-11-28T09:17",
@@ -3124,7 +3128,7 @@
   "srumnivealuminous630sk": "2026-12-12T07:18",
   "presilhadecabelohavaia": "2026-12-12T09:03"
  },
- "seq_posts": 428,
+ "seq_posts": 429,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8259,6 +8263,18 @@
    "categoria": "beleza",
    "preco": 53.91,
    "de": 85.49,
+   "cupom": "",
+   "asin": ""
+  },
+  "429": {
+   "em": "2026-12-12T09:59:47",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Máscara Wella Professionals Invigo Nutri-Enrich 500ml",
+   "marca": "Wella",
+   "categoria": "beleza",
+   "preco": 114.0,
+   "de": null,
    "cupom": "",
    "asin": ""
   }
