@@ -2475,6 +2475,18 @@
   "mercadolivre:MLB41197524": {
    "preco": 125.51,
    "em": "2026-12-12T14:01"
+  },
+  "shopee:58216689260": {
+   "preco": 80.75,
+   "em": "2026-12-12T14:05"
+  },
+  "shopee:58266186263": {
+   "preco": 77.9,
+   "em": "2026-12-12T14:05"
+  },
+  "shopee:58266186389": {
+   "preco": 79.99,
+   "em": "2026-12-12T14:06"
   }
  },
  "ultimo_post": "2026-12-12T13:46:21",
@@ -3160,9 +3172,12 @@
   "kit2leosextraordinrioe": "2026-12-12T13:46",
   "cremereparadoravnecica": "2026-12-12T14:01",
   "shampooanticaspadarrow": "2026-12-12T14:01",
-  "cremecorporalantimanch": "2026-12-12T14:01"
+  "cremecorporalantimanch": "2026-12-12T14:01",
+  "loohidratantecorporalc": "2026-12-12T14:05",
+  "loohidratantefacialcer": "2026-12-12T14:05",
+  "hidratantefacialcerave": "2026-12-12T14:06"
  },
- "seq_posts": 437,
+ "seq_posts": 440,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8406,6 +8421,42 @@
    "preco": 91.71,
    "de": 205.9,
    "cupom": "NATALCETAPHIL",
+   "asin": ""
+  },
+  "438": {
+   "em": "2026-12-12T14:05:52",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Loção Hidratante Corporal CeraVe 473ml",
+   "marca": "CeraVe",
+   "categoria": "beleza",
+   "preco": 80.75,
+   "de": null,
+   "cupom": "",
+   "asin": ""
+  },
+  "439": {
+   "em": "2026-12-12T14:05:59",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Loção Hidratante Facial CeraVe 52ml",
+   "marca": "CeraVe",
+   "categoria": "beleza",
+   "preco": 77.9,
+   "de": null,
+   "cupom": "",
+   "asin": ""
+  },
+  "440": {
+   "em": "2026-12-12T14:06:07",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Hidratante Facial CeraVe HA Water Gel 85g",
+   "marca": "CeraVe",
+   "categoria": "beleza",
+   "preco": 79.99,
+   "de": 99.9,
+   "cupom": "",
    "asin": ""
   }
  },
