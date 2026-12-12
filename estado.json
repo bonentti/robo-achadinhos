@@ -2491,6 +2491,18 @@
   "mercadolivre:MLBU787597946": {
    "preco": 191.25,
    "em": "2026-12-12T15:52"
+  },
+  "mercadolivre:MLBU755585454": {
+   "preco": 113.68,
+   "em": "2026-12-12T17:16"
+  },
+  "shopee:58221221900": {
+   "preco": 99.9,
+   "em": "2026-12-12T17:16"
+  },
+  "mercadolivre:MLB47809248": {
+   "preco": 544.49,
+   "em": "2026-12-12T17:16"
   }
  },
  "ultimo_post": "2026-12-12T17:01:25",
@@ -3180,9 +3192,12 @@
   "loohidratantecorporalc": "2026-12-12T14:05",
   "loohidratantefacialcer": "2026-12-12T14:05",
   "hidratantefacialcerave": "2026-12-12T14:06",
-  "2batonscliniquealmostl": "2026-12-12T15:52"
+  "2batonscliniquealmostl": "2026-12-12T15:52",
+  "kit5camisetasfemininas": "2026-12-12T17:16",
+  "kitdarklabwheyone900gc": "2026-12-12T17:16",
+  "caixadesomjblflip7pret": "2026-12-12T17:16"
  },
- "seq_posts": 441,
+ "seq_posts": 444,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8473,6 +8488,42 @@
    "categoria": "beleza",
    "preco": 191.25,
    "de": null,
+   "cupom": "",
+   "asin": ""
+  },
+  "442": {
+   "em": "2026-12-12T17:16:18",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Kit 5 Camisetas Femininas Básicas Hering (preto, branco e cinza)",
+   "marca": "Hering",
+   "categoria": "moda",
+   "preco": 113.68,
+   "de": 249.99,
+   "cupom": "",
+   "asin": ""
+  },
+  "443": {
+   "em": "2026-12-12T17:16:35",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Kit Dark Lab Whey One 900g + Creatina 300g + Coqueteleira",
+   "marca": "",
+   "categoria": "suplementos",
+   "preco": 99.9,
+   "de": 179.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "444": {
+   "em": "2026-12-12T17:16:47",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Caixa de Som JBL Flip 7 Preta",
+   "marca": "JBL",
+   "categoria": "eletronicos",
+   "preco": 544.49,
+   "de": 899.0,
    "cupom": "",
    "asin": ""
   }
