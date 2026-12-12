@@ -2507,6 +2507,10 @@
   "shopee:58267547933": {
    "preco": 71.9,
    "em": "2026-12-12T17:58"
+  },
+  "amazon:wella-oil-light-100": {
+   "preco": 105.29,
+   "em": "2026-12-12T17:59"
   }
  },
  "ultimo_post": "2026-12-12T17:58:47",
@@ -3200,9 +3204,10 @@
   "kit5camisetasfemininas": "2026-12-12T17:16",
   "kitdarklabwheyone900gc": "2026-12-12T17:16",
   "caixadesomjblflip7pret": "2026-12-12T17:16",
-  "camisacroppedfemininam": "2026-12-12T17:58"
+  "camisacroppedfemininam": "2026-12-12T17:58",
+  "leocapilarwellaprofess": "2026-12-12T17:59"
  },
- "seq_posts": 444,
+ "seq_posts": 445,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8529,6 +8534,18 @@
    "categoria": "eletronicos",
    "preco": 544.49,
    "de": 899.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "445": {
+   "em": "2026-12-12T17:59:19",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Óleo Capilar Wella Professionals Oil Reflections Light 100ml",
+   "marca": "Wella",
+   "categoria": "beleza",
+   "preco": 105.29,
+   "de": 209.0,
    "cupom": "",
    "asin": ""
   }
