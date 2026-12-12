@@ -23,7 +23,9 @@ usar_chamadas = true
 [filtros]
 # Ofertas com estas palavras no nome nunca são postadas
 palavras_bloqueadas = ["erótic", "erotic", "sexy", "sensual", "fetiche", "sex shop", "sexshop",
-                       "vibrador", "bodystocking", "fantasia sensual", "réplica", "replica", "1:1"]
+                       "vibrador", "bodystocking", "fantasia sensual", "réplica", "replica", "1:1",
+                       # 12/12: "Não quero mais nada da Havaianas"
+                       "havaianas"]
 # Desconto acima disso costuma ser preço antigo inflado (promoção falsa)
 desconto_maximo = 80
 
@@ -94,7 +96,7 @@ desconto_minimo_marcas = 20   # marca conhecida dá desconto real menor que loja
 curtidas_minimas_marcas = 30
 nota_minima_marcas = 4.6
 # Lojas "oficiais" de produtos genéricos/imitações que não queremos indicar (pode acrescentar)
-lojas_bloqueadas = ["beiermei", "ana 1108", "maimeite"]
+lojas_bloqueadas = ["beiermei", "ana 1108", "maimeite", "havaianas"]
 
 # Enquanto a API não é liberada: feed "Shopee Oficial BR" do painel de afiliados
 # (só lojas oficiais). Criativo > Feed de produto > Ver Link > Copiar. Atualiza 1x por dia.
@@ -175,8 +177,6 @@ evitar_combinacoes = [
   # 23/11: "não gostei da lapiseira prata" (lápis de olho prata da Shopee)
   { pecas = ["lápis", "lapis", "lapiseira", "delineador", "sombra"], cores = ["prata", "silver", "prateado", "prateada"] },
   { pecas = ["legging", "leggin", "legue", "calça", "calca", "short", "shortinho", "bermuda"], cores = ["rosa", "pink", "lilás", "lilas", "neon", "laranja", "amarel", "limão", "limao", "fúcsia", "fucsia", "pitaya", "coral", "turquesa"] },
-  # 09/12: "bag da Havaianas eu não gosto, pode bloquear. Chinelo tudo bem, bag não"
-  { pecas = ["bag", "bolsa", "sacola", "tote", "mochila", "pochete"], cores = ["havaianas"] },
 ]
 
 # Cupom do programa Favoritos Renner (e-mails da Awin "Semana Pré-Black" e
@@ -410,7 +410,7 @@ casa = [
   "Pyrex", "Marinex", "Duralex", "Panasonic", "Santista",
 ]
 moda = [
-  "Havaianas", "Ipanema", "Melissa", "Grendene", "Arezzo", "Schutz", "Vizzano", "Moleca", "Beira Rio",
+  "Ipanema", "Melissa", "Grendene", "Arezzo", "Schutz", "Vizzano", "Moleca", "Beira Rio",
   "Modare", "Usaflex", "Piccadilly", "Azaleia", "Olympikus", "Adidas", "Nike", "Puma", "Fila", "Mizuno",
   "Asics", "New Balance", "Vans", "Converse", "Hering", "Malwee", "Lupo", "Trifil", "Selene", "Puket",
   "Valisere", "Colcci", "Levi's", "Petite Jolie", "Santa Lolla", "Capodarte", "Dakota", "Kipling",
