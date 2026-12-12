@@ -2423,6 +2423,22 @@
   "shopee:20173993487": {
    "preco": 24.57,
    "em": "2026-12-11T22:57"
+  },
+  "mercadolivre:MLB55232692": {
+   "preco": 101.9,
+   "em": "2026-12-12T07:18"
+  },
+  "shopee:10414777496": {
+   "preco": 136.21,
+   "em": "2026-12-12T07:18"
+  },
+  "mercadolivre:MLB63094050": {
+   "preco": 90.1,
+   "em": "2026-12-12T07:18"
+  },
+  "mercadolivre:MLB56648761": {
+   "preco": 53.91,
+   "em": "2026-12-12T07:18"
   }
  },
  "ultimo_post": "2026-12-11T22:57:42",
@@ -2898,7 +2914,7 @@
   "toplupolsportseamlessa": "2026-12-11T09:23",
   "tapeteparacasa50x80cmb": "2026-11-26T17:20",
   "saiamidifloralemcrepem": "2026-11-26T18:12",
-  "protetorsolarlarochepo": "2026-11-30T18:22",
+  "protetorsolarlarochepo": "2026-12-12T07:18",
   "escovadentalcolgatesli": "2026-12-05T18:21",
   "topseamlesspoliamidapr": "2026-12-11T17:00",
   "kit6henpelciafortepouc": "2026-11-26T22:38",
@@ -2973,7 +2989,7 @@
   "samsunggalaxywatch844m": "2026-11-29T12:12",
   "tigelabowltupperwarema": "2026-11-29T12:28",
   "mscararedkenacidicbond": "2026-11-29T13:10",
-  "shampoowellainvigonutr": "2026-11-29T13:10",
+  "shampoowellainvigonutr": "2026-12-12T07:18",
   "perfumecoachwomanedp30": "2026-11-29T13:10",
   "perfumelancmeidlenecta": "2026-12-03T09:44",
   "protetorfacialnivealum": "2026-11-29T13:11",
@@ -3099,9 +3115,11 @@
   "leocapilarwellaoilrefl": "2026-12-10T18:31",
   "cadiveuhydraupkitdelim": "2026-12-10T19:00",
   "perfumerabanneladymill": "2026-12-11T18:09",
-  "mixereltricoporttil2em": "2026-12-11T18:50"
+  "mixereltricoporttil2em": "2026-12-11T18:50",
+  "loohidratantecetaphilp": "2026-12-12T07:18",
+  "srumnivealuminous630sk": "2026-12-12T07:18"
  },
- "seq_posts": 424,
+ "seq_posts": 428,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8188,6 +8206,54 @@
    "categoria": "casa",
    "preco": 17.94,
    "de": 78.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "425": {
+   "em": "2026-12-12T07:18:09",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Loção Hidratante Cetaphil Pele Sensível 1L",
+   "marca": "",
+   "categoria": "beleza",
+   "preco": 101.9,
+   "de": 205.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "426": {
+   "em": "2026-12-12T07:18:19",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Shampoo Wella Invigo Nutri-Enrich 1L",
+   "marca": "Wella",
+   "categoria": "cabelo",
+   "preco": 136.21,
+   "de": 359.63,
+   "cupom": "",
+   "asin": ""
+  },
+  "427": {
+   "em": "2026-12-12T07:18:28",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Protetor Solar La Roche-Posay Anthelios UVMune 400 Airlicium com Cor 40ml",
+   "marca": "La Roche-Posay",
+   "categoria": "beleza",
+   "preco": 90.1,
+   "de": 134.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "428": {
+   "em": "2026-12-12T07:18:37",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Nivea Luminous630 Skin Glow 30ml",
+   "marca": "Nivea",
+   "categoria": "beleza",
+   "preco": 53.91,
+   "de": 85.49,
    "cupom": "",
    "asin": ""
   }
