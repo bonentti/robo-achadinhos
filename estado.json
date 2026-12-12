@@ -1573,8 +1573,8 @@
    "em": "2026-12-05T15:48"
   },
   "mercadolivre:MLB22074888": {
-   "preco": 66.32,
-   "em": "2026-11-27T08:57"
+   "preco": 92.34,
+   "em": "2026-12-12T14:01"
   },
   "mercadolivre:MLB50123845": {
    "preco": 146.4,
@@ -2425,8 +2425,8 @@
    "em": "2026-12-11T22:57"
   },
   "mercadolivre:MLB55232692": {
-   "preco": 101.9,
-   "em": "2026-12-12T07:18"
+   "preco": 91.71,
+   "em": "2026-12-12T14:01"
   },
   "shopee:10414777496": {
    "preco": 136.21,
@@ -2463,6 +2463,18 @@
   "shopee:58219972030": {
    "preco": 69.9,
    "em": "2026-12-12T13:46"
+  },
+  "mercadolivre:MLB24432654": {
+   "preco": 76.75,
+   "em": "2026-12-12T14:01"
+  },
+  "mercadolivre:MLB19506184": {
+   "preco": 66.28,
+   "em": "2026-12-12T14:01"
+  },
+  "mercadolivre:MLB41197524": {
+   "preco": 125.51,
+   "em": "2026-12-12T14:01"
   }
  },
  "ultimo_post": "2026-12-12T13:46:21",
@@ -2947,7 +2959,7 @@
   "batommattemacmacximalc": "2026-11-27T00:26",
   "perfumecarolinaherrera": "2026-12-08T17:10",
   "papabolinhasrecarregve": "2026-12-05T15:48",
-  "srumfacialeucerinhyalu": "2026-11-27T08:57",
+  "srumfacialeucerinhyalu": "2026-12-12T14:01",
   "krastasebainglossabsol": "2026-11-27T08:57",
   "blushmultifuncionaltoo": "2026-11-27T08:58",
   "escovarotativamondialc": "2026-11-27T08:58",
@@ -3140,14 +3152,17 @@
   "cadiveuhydraupkitdelim": "2026-12-10T19:00",
   "perfumerabanneladymill": "2026-12-11T18:09",
   "mixereltricoporttil2em": "2026-12-11T18:50",
-  "loohidratantecetaphilp": "2026-12-12T07:18",
+  "loohidratantecetaphilp": "2026-12-12T14:01",
   "srumnivealuminous630sk": "2026-12-12T07:18",
   "presilhadecabelohavaia": "2026-12-12T09:03",
   "iphone18promax256gbbor": "2026-12-12T11:36",
   "panettonelindtgotasdec": "2026-12-12T13:29",
-  "kit2leosextraordinrioe": "2026-12-12T13:46"
+  "kit2leosextraordinrioe": "2026-12-12T13:46",
+  "cremereparadoravnecica": "2026-12-12T14:01",
+  "shampooanticaspadarrow": "2026-12-12T14:01",
+  "cremecorporalantimanch": "2026-12-12T14:01"
  },
- "seq_posts": 432,
+ "seq_posts": 437,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8331,6 +8346,66 @@
    "preco": 39.9,
    "de": 89.9,
    "cupom": "L1NDTPANETT0N310OFF",
+   "asin": ""
+  },
+  "433": {
+   "em": "2026-12-12T14:01:29",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Creme Reparador Avène Cicalfate+ Pele Sensível 100ml",
+   "marca": "Avène",
+   "categoria": "beleza",
+   "preco": 76.75,
+   "de": 132.99,
+   "cupom": "20AVENE",
+   "asin": ""
+  },
+  "434": {
+   "em": "2026-12-12T14:01:35",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Shampoo Anticaspa Darrow Doctar Plus 240ml",
+   "marca": "Darrow",
+   "categoria": "beleza",
+   "preco": 66.28,
+   "de": 122.99,
+   "cupom": "DARROW20",
+   "asin": ""
+  },
+  "435": {
+   "em": "2026-12-12T14:01:41",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Creme Corporal Antimanchas Eucerin Anti-Pigment 200ml",
+   "marca": "Eucerin",
+   "categoria": "beleza",
+   "preco": 125.51,
+   "de": 209.9,
+   "cupom": "EUCERINVIP10",
+   "asin": ""
+  },
+  "436": {
+   "em": "2026-12-12T14:01:47",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Facial Eucerin Hyaluron-Filler Daily Booster 30ml",
+   "marca": "Eucerin",
+   "categoria": "beleza",
+   "preco": 92.34,
+   "de": 159.9,
+   "cupom": "EUCERINVIP10",
+   "asin": ""
+  },
+  "437": {
+   "em": "2026-12-12T14:01:52",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Loção Hidratante Cetaphil Pele Sensível 1L",
+   "marca": "",
+   "categoria": "beleza",
+   "preco": 91.71,
+   "de": 205.9,
+   "cupom": "NATALCETAPHIL",
    "asin": ""
   }
  },
