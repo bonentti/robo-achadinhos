@@ -2455,6 +2455,10 @@
   "mercadolivre:MLB1077855480": {
    "preco": 10900.44,
    "em": "2026-12-12T11:36"
+  },
+  "shopee:22898945526": {
+   "preco": 39.9,
+   "em": "2026-12-12T13:29"
   }
  },
  "ultimo_post": "2026-12-12T12:43:46",
@@ -3135,9 +3139,10 @@
   "loohidratantecetaphilp": "2026-12-12T07:18",
   "srumnivealuminous630sk": "2026-12-12T07:18",
   "presilhadecabelohavaia": "2026-12-12T09:03",
-  "iphone18promax256gbbor": "2026-12-12T11:36"
+  "iphone18promax256gbbor": "2026-12-12T11:36",
+  "panettonelindtgotasdec": "2026-12-12T13:29"
  },
- "seq_posts": 431,
+ "seq_posts": 432,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8309,6 +8314,18 @@
    "preco": 10900.44,
    "de": 12999.0,
    "cupom": "",
+   "asin": ""
+  },
+  "432": {
+   "em": "2026-12-12T13:29:06",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Panettone Lindt Gotas de Chocolate 400g",
+   "marca": "",
+   "categoria": "alimentos",
+   "preco": 39.9,
+   "de": 89.9,
+   "cupom": "L1NDTPANETT0N310OFF",
    "asin": ""
   }
  },
