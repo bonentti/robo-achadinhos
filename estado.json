@@ -2595,6 +2595,18 @@
   "amazon:cicaplast-baume-b5-40": {
    "preco": 47.39,
    "em": "2026-12-14T17:04"
+  },
+  "mercadolivre:MLB69621282": {
+   "preco": 617.3,
+   "em": "2026-12-14T17:08"
+  },
+  "mercadolivre:MLB43444252": {
+   "preco": 85.0,
+   "em": "2026-12-14T17:09"
+  },
+  "mercadolivre:MLB19828355": {
+   "preco": 71.91,
+   "em": "2026-12-14T17:09"
   }
  },
  "ultimo_post": "2026-12-14T16:23:15",
@@ -3310,9 +3322,12 @@
   "leocadiveuhairremedy65": "2026-12-14T08:08",
   "tnisolympikusdelta": "2026-12-14T09:39",
   "escovadentalcolgategen": "2026-12-14T14:59",
-  "larocheposaycicaplastb": "2026-12-14T17:04"
+  "larocheposaycicaplastb": "2026-12-14T17:04",
+  "coffretarmanimywayedp9": "2026-12-14T17:08",
+  "kitprincipiaprimeiraro": "2026-12-14T17:09",
+  "protetorsolareucerinpi": "2026-12-14T17:09"
  },
- "seq_posts": 462,
+ "seq_posts": 465,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8855,6 +8870,42 @@
    "categoria": "beleza",
    "preco": 47.39,
    "de": 89.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "463": {
+   "em": "2026-12-14T17:08:57",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Coffret Armani My Way EDP 90ml + Gel de Banho 50ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 617.3,
+   "de": 1129.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "464": {
+   "em": "2026-12-14T17:09:07",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Kit Principia Primeira Rotina (GL-02 + AH-2 + PS-01 FPS 60)",
+   "marca": "Principia",
+   "categoria": "beleza",
+   "preco": 85.0,
+   "de": 162.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "465": {
+   "em": "2026-12-14T17:09:16",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Protetor Solar Eucerin Pigment Control Antimanchas Cor Clara FPS 70 50ml",
+   "marca": "Eucerin",
+   "categoria": "beleza",
+   "preco": 71.91,
+   "de": 129.9,
    "cupom": "",
    "asin": ""
   }
