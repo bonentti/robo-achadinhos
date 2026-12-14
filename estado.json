@@ -2611,6 +2611,10 @@
   "amazon:skin1004-centella-ampoule-100": {
    "preco": 133.0,
    "em": "2026-12-14T19:13"
+  },
+  "amazon:wella-oil-reflections-100": {
+   "preco": 80.24,
+   "em": "2026-12-14T20:43"
   }
  },
  "ultimo_post": "2026-12-14T19:57:09",
@@ -3305,7 +3309,7 @@
   "kitdarklabwheyone900gc": "2026-12-12T17:16",
   "caixadesomjblflip7pret": "2026-12-12T17:16",
   "camisacroppedfemininam": "2026-12-12T17:58",
-  "leocapilarwellaprofess": "2026-12-12T17:59",
+  "leocapilarwellaprofess": "2026-12-14T20:43",
   "blushemcrememacglowpla": "2026-12-12T18:01",
   "macacocomcostasdrapead": "2026-12-12T19:51",
   "macaquinhocomdecotealt": "2026-12-12T19:51",
@@ -3332,7 +3336,7 @@
   "protetorsolareucerinpi": "2026-12-14T17:09",
   "srumskin1004madagascar": "2026-12-14T19:13"
  },
- "seq_posts": 466,
+ "seq_posts": 467,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8923,6 +8927,18 @@
    "categoria": "beleza",
    "preco": 133.0,
    "de": null,
+   "cupom": "",
+   "asin": ""
+  },
+  "467": {
+   "em": "2026-12-14T20:43:49",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Óleo Capilar Wella Professionals Oil Reflections 100ml",
+   "marca": "Wella",
+   "categoria": "beleza",
+   "preco": 80.24,
+   "de": 209.0,
    "cupom": "",
    "asin": ""
   }
