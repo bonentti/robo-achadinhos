@@ -2591,6 +2591,10 @@
   "shopee:12549512417": {
    "preco": 53.3,
    "em": "2026-12-14T14:59"
+  },
+  "amazon:cicaplast-baume-b5-40": {
+   "preco": 47.39,
+   "em": "2026-12-14T17:04"
   }
  },
  "ultimo_post": "2026-12-14T16:23:15",
@@ -3305,9 +3309,10 @@
   "kit2cremedetratamenton": "2026-12-13T20:57",
   "leocadiveuhairremedy65": "2026-12-14T08:08",
   "tnisolympikusdelta": "2026-12-14T09:39",
-  "escovadentalcolgategen": "2026-12-14T14:59"
+  "escovadentalcolgategen": "2026-12-14T14:59",
+  "larocheposaycicaplastb": "2026-12-14T17:04"
  },
- "seq_posts": 461,
+ "seq_posts": 462,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8838,6 +8843,18 @@
    "categoria": "suplementos",
    "preco": 78.9,
    "de": 159.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "462": {
+   "em": "2026-12-14T17:04:19",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "La Roche-Posay Cicaplast Baume B5+ 40ml",
+   "marca": "La Roche-Posay",
+   "categoria": "beleza",
+   "preco": 47.39,
+   "de": 89.9,
    "cupom": "",
    "asin": ""
   }
