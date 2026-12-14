@@ -2607,6 +2607,10 @@
   "mercadolivre:MLB19828355": {
    "preco": 71.91,
    "em": "2026-12-14T17:09"
+  },
+  "amazon:skin1004-centella-ampoule-100": {
+   "preco": 133.0,
+   "em": "2026-12-14T19:13"
   }
  },
  "ultimo_post": "2026-12-14T18:47:14",
@@ -3325,9 +3329,10 @@
   "larocheposaycicaplastb": "2026-12-14T17:04",
   "coffretarmanimywayedp9": "2026-12-14T17:08",
   "kitprincipiaprimeiraro": "2026-12-14T17:09",
-  "protetorsolareucerinpi": "2026-12-14T17:09"
+  "protetorsolareucerinpi": "2026-12-14T17:09",
+  "srumskin1004madagascar": "2026-12-14T19:13"
  },
- "seq_posts": 465,
+ "seq_posts": 466,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8906,6 +8911,18 @@
    "categoria": "beleza",
    "preco": 71.91,
    "de": 129.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "466": {
+   "em": "2026-12-14T19:13:16",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Sérum SKIN1004 Madagascar Centella Ampoule 100ml",
+   "marca": "",
+   "categoria": "beleza",
+   "preco": 133.0,
+   "de": null,
    "cupom": "",
    "asin": ""
   }
