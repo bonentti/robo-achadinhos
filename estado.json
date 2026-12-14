@@ -925,8 +925,8 @@
    "em": "2026-11-29T16:39"
   },
   "mercadolivre:MLB25929487": {
-   "preco": 78.92,
-   "em": "2026-11-22T14:29"
+   "preco": 78.9,
+   "em": "2026-12-14T08:08"
   },
   "mercadolivre:MLB5431989998": {
    "preco": 229.5,
@@ -2297,8 +2297,8 @@
    "em": "2026-12-08T17:10"
   },
   "mercadolivre:MLB19733586": {
-   "preco": 186.82,
-   "em": "2026-12-08T17:11"
+   "preco": 165.91,
+   "em": "2026-12-14T08:08"
   },
   "shopee:58209674396": {
    "preco": 92.95,
@@ -2579,6 +2579,10 @@
   "shopee:47011513844": {
    "preco": 28.99,
    "em": "2026-12-13T20:57"
+  },
+  "shopee:58261958007": {
+   "preco": 30.9,
+   "em": "2026-12-14T08:08"
   }
  },
  "ultimo_post": "2026-12-13T22:30:11",
@@ -2893,7 +2897,7 @@
   "coletefemininocroppede": "2026-11-22T12:58",
   "kit2cremedentalcolgate": "2026-11-22T13:43",
   "iluminadorrosajustglow": "2026-11-29T16:39",
-  "creatinamonohidratadad": "2026-11-22T14:29",
+  "creatinamonohidratadad": "2026-12-14T08:08",
   "anelpandorachevrondese": "2026-11-22T14:33",
   "kitloralelsevebondrepa": "2026-11-22T14:51",
   "shortempoliamidacanela": "2026-12-13T20:00",
@@ -3091,7 +3095,7 @@
   "mscarawellainvigonutri": "2026-11-30T10:57",
   "mscarawellaultimatelux": "2026-11-27T22:18",
   "portafonedeouvidohavai": "2026-11-28T08:47",
-  "mscarawellaprofessiona": "2026-12-12T09:59",
+  "mscarawellaprofessiona": "2026-12-14T08:08",
   "perfumemywaygiorgioarm": "2026-11-28T09:16",
   "cremeantifrizzkrastase": "2026-11-28T09:16",
   "batomcliniquealmostlip": "2026-11-28T09:17",
@@ -3290,9 +3294,10 @@
   "refilparaescovaeltrica": "2026-12-12T20:03",
   "principiakitcompletope": "2026-12-13T10:14",
   "amendessencialdefesaso": "2026-12-13T12:42",
-  "kit2cremedetratamenton": "2026-12-13T20:57"
+  "kit2cremedetratamenton": "2026-12-13T20:57",
+  "leocadiveuhairremedy65": "2026-12-14T08:08"
  },
- "seq_posts": 458,
+ "seq_posts": 461,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8787,6 +8792,42 @@
    "categoria": "moda",
    "preco": 69.93,
    "de": 99.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "459": {
+   "em": "2026-12-14T08:08:24",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Wella Professionals Fusion 500ml",
+   "marca": "Wella",
+   "categoria": "beleza",
+   "preco": 165.91,
+   "de": 300.56,
+   "cupom": "",
+   "asin": ""
+  },
+  "460": {
+   "em": "2026-12-14T08:08:34",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Óleo Cadiveu Hair Remedy 65ml",
+   "marca": "Cadiveu",
+   "categoria": "beleza",
+   "preco": 30.9,
+   "de": 79.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "461": {
+   "em": "2026-12-14T08:08:43",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Creatina Monohidratada Dark Lab 1kg",
+   "marca": "",
+   "categoria": "suplementos",
+   "preco": 78.9,
+   "de": 159.9,
    "cupom": "",
    "asin": ""
   }
