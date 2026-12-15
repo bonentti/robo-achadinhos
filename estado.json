@@ -2631,6 +2631,10 @@
   "shopee:49765013162": {
    "preco": 79.9,
    "em": "2026-12-15T09:27"
+  },
+  "mercadolivre:MLB4271383125": {
+   "preco": 91.0,
+   "em": "2026-12-15T11:37"
   }
  },
  "ultimo_post": "2026-12-15T11:22:40",
@@ -3352,9 +3356,10 @@
   "protetorsolareucerinpi": "2026-12-14T17:09",
   "srumskin1004madagascar": "2026-12-14T19:13",
   "calafemininaskinnyemsa": "2026-12-14T22:40",
-  "spraydebrilhocadiveufi": "2026-12-15T07:11"
+  "spraydebrilhocadiveufi": "2026-12-15T07:11",
+  "mscarakeunesopureresto": "2026-12-15T11:37"
  },
- "seq_posts": 470,
+ "seq_posts": 471,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8993,6 +8998,18 @@
    "categoria": "beleza",
    "preco": 27.9,
    "de": 110.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "471": {
+   "em": "2026-12-15T11:37:42",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Keune So Pure Restore Nutrição Intensa 300ml",
+   "marca": "",
+   "categoria": "beleza",
+   "preco": 91.0,
+   "de": 326.51,
    "cupom": "",
    "asin": ""
   }
