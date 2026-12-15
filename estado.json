@@ -2647,6 +2647,18 @@
   "shopee:58255531005": {
    "preco": 41.73,
    "em": "2026-12-15T17:03"
+  },
+  "mercadolivre:MLB19754991": {
+   "preco": 175.5,
+   "em": "2026-12-15T17:08"
+  },
+  "mercadolivre:MLB68405556": {
+   "preco": 206.11,
+   "em": "2026-12-15T17:08"
+  },
+  "mercadolivre:MLB66591477": {
+   "preco": 250.0,
+   "em": "2026-12-15T17:08"
   }
  },
  "ultimo_post": "2026-12-15T17:03:04",
@@ -3372,9 +3384,12 @@
   "mscarakeunesopureresto": "2026-12-15T11:37",
   "srumfaciallarocheposay": "2026-12-15T11:38",
   "niveasabonetelquidoleo": "2026-12-15T14:29",
-  "cadiveuprofessionaless": "2026-12-15T17:03"
+  "cadiveuprofessionaless": "2026-12-15T17:03",
+  "srumeucerinhyaluronfil": "2026-12-15T17:08",
+  "gelcremelarocheposayme": "2026-12-15T17:08",
+  "leaveinkrastaseglossab": "2026-12-15T17:08"
  },
- "seq_posts": 472,
+ "seq_posts": 475,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9037,6 +9052,42 @@
    "categoria": "beleza",
    "preco": 68.77,
    "de": 119.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "473": {
+   "em": "2026-12-15T17:08:17",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Eucerin Hyaluron-Filler + Elasticity 3D 30ml",
+   "marca": "Eucerin",
+   "categoria": "beleza",
+   "preco": 175.5,
+   "de": 339.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "474": {
+   "em": "2026-12-15T17:08:26",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Gel-Creme La Roche-Posay Mela B3 Double Dose 40ml",
+   "marca": "La Roche-Posay",
+   "categoria": "beleza",
+   "preco": 206.11,
+   "de": 351.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "475": {
+   "em": "2026-12-15T17:08:34",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Leave-in Kérastase Gloss Absolu Frizz Glaze Cream 240ml",
+   "marca": "Kérastase",
+   "categoria": "beleza",
+   "preco": 250.0,
+   "de": 399.9,
    "cupom": "",
    "asin": ""
   }
