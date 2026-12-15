@@ -781,8 +781,8 @@
    "em": "2026-11-21T08:43"
   },
   "shopee:58205880986": {
-   "preco": 29.9,
-   "em": "2026-12-11T18:04"
+   "preco": 27.9,
+   "em": "2026-12-15T07:11"
   },
   "shopee:20899869429": {
    "preco": 119.99,
@@ -2325,8 +2325,8 @@
    "em": "2026-12-09T11:25"
   },
   "mercadolivre:MLB19462412": {
-   "preco": 249.9,
-   "em": "2026-12-09T17:12"
+   "preco": 239.9,
+   "em": "2026-12-15T07:11"
   },
   "mercadolivre:MLB39028863": {
    "preco": 319.75,
@@ -2623,6 +2623,10 @@
   "shopee:58219755874": {
    "preco": 99.99,
    "em": "2026-12-14T22:40"
+  },
+  "mercadolivre:MLB16202531": {
+   "preco": 613.79,
+   "em": "2026-12-15T07:11"
   }
  },
  "ultimo_post": "2026-12-14T22:40:12",
@@ -3004,7 +3008,7 @@
   "appleiphone17promax512": "2026-11-23T20:15",
   "cremedentalcolgatenatu": "2026-11-23T21:02",
   "lpisparaolhospratashin": "2026-11-23T22:00",
-  "mscarakrastasersistanc": "2026-12-09T17:12",
+  "mscarakrastasersistanc": "2026-12-15T07:11",
   "pochetextremomicron3xt": "2026-12-12T10:13",
   "protetorsolarfacialniv": "2026-11-26T18:23",
   "protetorsolarfacialneu": "2026-12-04T07:10",
@@ -3197,7 +3201,7 @@
   "niveasabonetelquidonti": "2026-11-30T10:10",
   "perfumeiwantchooforeve": "2026-11-30T12:28",
   "perfumecoachloveedp50m": "2026-11-30T12:28",
-  "perfumelancmeidleedp10": "2026-11-30T12:28",
+  "perfumelancmeidleedp10": "2026-12-15T07:11",
   "geldelimpezaeucerinder": "2026-11-30T12:28",
   "mscaralolacosmeticsdan": "2026-11-30T12:29",
   "mscarakrastasenutritiv": "2026-12-09T07:11",
@@ -3343,9 +3347,10 @@
   "kitprincipiaprimeiraro": "2026-12-14T17:09",
   "protetorsolareucerinpi": "2026-12-14T17:09",
   "srumskin1004madagascar": "2026-12-14T19:13",
-  "calafemininaskinnyemsa": "2026-12-14T22:40"
+  "calafemininaskinnyemsa": "2026-12-14T22:40",
+  "spraydebrilhocadiveufi": "2026-12-15T07:11"
  },
- "seq_posts": 467,
+ "seq_posts": 470,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -8948,6 +8953,42 @@
    "categoria": "beleza",
    "preco": 80.24,
    "de": 209.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "468": {
+   "em": "2026-12-15T07:11:06",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Lancôme Idôle EDP 100ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 613.79,
+   "de": 1099.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "469": {
+   "em": "2026-12-15T07:11:16",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Kérastase Résistance Masque Thérapiste 200ml",
+   "marca": "Kérastase",
+   "categoria": "beleza",
+   "preco": 239.9,
+   "de": 399.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "470": {
+   "em": "2026-12-15T07:11:26",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Spray de Brilho Cadiveu Final Style 150ml",
+   "marca": "Cadiveu",
+   "categoria": "beleza",
+   "preco": 27.9,
+   "de": 110.0,
    "cupom": "",
    "asin": ""
   }
