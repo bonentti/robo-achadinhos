@@ -2663,6 +2663,18 @@
   "renner:930616856": {
    "preco": 59.9,
    "em": "2026-12-15T21:37"
+  },
+  "mercadolivre:MLB24745227": {
+   "preco": 733.31,
+   "em": "2026-12-16T07:11"
+  },
+  "mercadolivre:MLB36971508": {
+   "preco": 605.99,
+   "em": "2026-12-16T07:11"
+  },
+  "mercadolivre:MLB17413393": {
+   "preco": 38.59,
+   "em": "2026-12-16T07:11"
   }
  },
  "ultimo_post": "2026-12-15T22:44:20",
@@ -2863,7 +2875,7 @@
   "miniprocessadordealime": "2026-11-19T11:23",
   "echodot5geraocomalexap": "2026-11-19T11:59",
   "fonedeouvidosemfiojblw": "2026-11-19T11:59",
-  "perfumelancmelavieestb": "2026-12-10T17:13",
+  "perfumelancmelavieestb": "2026-12-16T07:11",
   "perfumegabrielasabatin": "2026-12-01T17:05",
   "mscararedkenextremepar": "2026-11-19T12:01",
   "loralpariselsevebondre": "2026-11-19T12:01",
@@ -3047,7 +3059,7 @@
   "mscarakrastasersistanc": "2026-12-15T07:11",
   "pochetextremomicron3xt": "2026-12-12T10:13",
   "protetorsolarfacialniv": "2026-11-26T18:23",
-  "protetorsolarfacialneu": "2026-12-04T07:10",
+  "protetorsolarfacialneu": "2026-12-16T07:11",
   "protetorsolarfacialmin": "2026-11-24T09:03",
   "protetorsolarfacialsal": "2026-11-24T09:04",
   "topesportivocaneladose": "2026-12-12T19:06",
@@ -3392,9 +3404,10 @@
   "srumeucerinhyaluronfil": "2026-12-15T17:08",
   "gelcremelarocheposayme": "2026-12-15T17:08",
   "leaveinkrastaseglossab": "2026-12-15T17:08",
-  "macaquinhoshortsaiaemv": "2026-12-15T21:37"
+  "macaquinhoshortsaiaemv": "2026-12-15T21:37",
+  "perfumejeanpaulgaultie": "2026-12-16T07:11"
  },
- "seq_posts": 475,
+ "seq_posts": 478,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9093,6 +9106,42 @@
    "categoria": "beleza",
    "preco": 250.0,
    "de": 399.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "476": {
+   "em": "2026-12-16T07:11:20",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Lancôme La Vie Est Belle EDP 150ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 733.31,
+   "de": 1429.0,
+   "cupom": "Ative o cupom na página",
+   "asin": ""
+  },
+  "477": {
+   "em": "2026-12-16T07:11:30",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Jean Paul Gaultier Scandal Absolu Parfum Concentré 80ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 605.99,
+   "de": 1088.85,
+   "cupom": "",
+   "asin": ""
+  },
+  "478": {
+   "em": "2026-12-16T07:11:38",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Protetor Solar Facial Neutrogena Sun Fresh Derm Care FPS 70 40g",
+   "marca": "Neutrogena",
+   "categoria": "beleza",
+   "preco": 38.59,
+   "de": 83.99,
    "cupom": "",
    "asin": ""
   }
