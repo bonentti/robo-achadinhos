@@ -2679,6 +2679,18 @@
   "mercadolivre:MLB7217603280": {
    "preco": 139.0,
    "em": "2026-12-16T09:36"
+  },
+  "mercadolivre:MLB26673879": {
+   "preco": 65.55,
+   "em": "2026-12-16T17:08"
+  },
+  "mercadolivre:MLB39321766": {
+   "preco": 19.46,
+   "em": "2026-12-16T17:08"
+  },
+  "shopee:22194877307": {
+   "preco": 68.59,
+   "em": "2026-12-16T17:08"
   }
  },
  "ultimo_post": "2026-12-16T08:42:21",
@@ -3410,9 +3422,12 @@
   "leaveinkrastaseglossab": "2026-12-15T17:08",
   "macaquinhoshortsaiaemv": "2026-12-15T21:37",
   "perfumejeanpaulgaultie": "2026-12-16T07:11",
-  "tintalabialmaclustregl": "2026-12-16T09:36"
+  "tintalabialmaclustregl": "2026-12-16T09:36",
+  "kitcadiveuhairremedysh": "2026-12-16T17:08",
+  "srumcorporaldoveniacin": "2026-12-16T17:08",
+  "leodetratamentocadiveu": "2026-12-16T17:08"
  },
- "seq_posts": 479,
+ "seq_posts": 482,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9160,6 +9175,42 @@
    "preco": 139.0,
    "de": 159.0,
    "cupom": "JMELIL18",
+   "asin": ""
+  },
+  "480": {
+   "em": "2026-12-16T17:08:29",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Kit Cadiveu Hair Remedy Shampoo 250ml + Condicionador 250ml + Máscara 200ml",
+   "marca": "Cadiveu",
+   "categoria": "cabelo",
+   "preco": 65.55,
+   "de": 144.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "481": {
+   "em": "2026-12-16T17:08:38",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Corporal Dove Niacinamida + Uniformizador 380ml",
+   "marca": "Dove",
+   "categoria": "corpo",
+   "preco": 19.46,
+   "de": 57.39,
+   "cupom": "",
+   "asin": ""
+  },
+  "482": {
+   "em": "2026-12-16T17:08:48",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Óleo de Tratamento Cadiveu Açaí Oil 110ml",
+   "marca": "Cadiveu",
+   "categoria": "cabelo",
+   "preco": 68.59,
+   "de": 178.61,
+   "cupom": "",
    "asin": ""
   }
  },
