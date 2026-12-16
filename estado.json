@@ -2675,6 +2675,10 @@
   "mercadolivre:MLB17413393": {
    "preco": 38.59,
    "em": "2026-12-16T07:11"
+  },
+  "mercadolivre:MLB7217603280": {
+   "preco": 139.0,
+   "em": "2026-12-16T09:36"
   }
  },
  "ultimo_post": "2026-12-16T08:42:21",
@@ -3405,9 +3409,10 @@
   "gelcremelarocheposayme": "2026-12-15T17:08",
   "leaveinkrastaseglossab": "2026-12-15T17:08",
   "macaquinhoshortsaiaemv": "2026-12-15T21:37",
-  "perfumejeanpaulgaultie": "2026-12-16T07:11"
+  "perfumejeanpaulgaultie": "2026-12-16T07:11",
+  "tintalabialmaclustregl": "2026-12-16T09:36"
  },
- "seq_posts": 478,
+ "seq_posts": 479,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9143,6 +9148,18 @@
    "preco": 38.59,
    "de": 83.99,
    "cupom": "",
+   "asin": ""
+  },
+  "479": {
+   "em": "2026-12-16T09:36:14",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Tinta Labial MAC Lustreglass Stainglass Trinket",
+   "marca": "MAC",
+   "categoria": "beleza",
+   "preco": 139.0,
+   "de": 159.0,
+   "cupom": "JMELIL18",
    "asin": ""
   }
  },
