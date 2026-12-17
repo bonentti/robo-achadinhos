@@ -2695,6 +2695,18 @@
   "shopee:56168665146": {
    "preco": 75.9,
    "em": "2026-12-16T17:26"
+  },
+  "shopee:22094906879": {
+   "preco": 229.9,
+   "em": "2026-12-17T07:10"
+  },
+  "mercadolivre:MLB68628448": {
+   "preco": 253.35,
+   "em": "2026-12-17T07:10"
+  },
+  "shopee:46602052121": {
+   "preco": 237.9,
+   "em": "2026-12-17T07:10"
   }
  },
  "ultimo_post": "2026-12-16T22:34:03",
@@ -3427,9 +3439,12 @@
   "kitcadiveuhairremedysh": "2026-12-16T17:08",
   "srumcorporaldoveniacin": "2026-12-16T17:08",
   "leodetratamentocadiveu": "2026-12-16T17:08",
-  "cadiveuprofessionalkit": "2026-12-16T17:26"
+  "cadiveuprofessionalkit": "2026-12-16T17:26",
+  "kitcadiveurepairsoluti": "2026-12-17T07:10",
+  "fonejbltune730btblueto": "2026-12-17T07:10",
+  "mscarasenscienceinnerr": "2026-12-17T07:10"
  },
- "seq_posts": 482,
+ "seq_posts": 485,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9212,6 +9227,42 @@
    "categoria": "cabelo",
    "preco": 68.59,
    "de": 178.61,
+   "cupom": "",
+   "asin": ""
+  },
+  "483": {
+   "em": "2026-12-17T07:10:03",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Kit Cadiveu Repair Solution Shampoo 980ml + Condicionador 980ml + Máscara 980ml",
+   "marca": "Cadiveu",
+   "categoria": "cabelo",
+   "preco": 229.9,
+   "de": null,
+   "cupom": "",
+   "asin": ""
+  },
+  "484": {
+   "em": "2026-12-17T07:10:12",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Fone JBL Tune 730BT Bluetooth Over-Ear Branco",
+   "marca": "JBL",
+   "categoria": "eletronicos",
+   "preco": 253.35,
+   "de": 359.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "485": {
+   "em": "2026-12-17T07:10:21",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Máscara Senscience Inner Restore 500ml",
+   "marca": "",
+   "categoria": "cabelo",
+   "preco": 237.9,
+   "de": null,
    "cupom": "",
    "asin": ""
   }
