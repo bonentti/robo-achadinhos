@@ -2707,6 +2707,18 @@
   "shopee:46602052121": {
    "preco": 237.9,
    "em": "2026-12-17T07:10"
+  },
+  "mercadolivre:MLB50382030": {
+   "preco": 158.35,
+   "em": "2026-12-17T17:13"
+  },
+  "mercadolivre:MLB18964459": {
+   "preco": 169.4,
+   "em": "2026-12-17T17:13"
+  },
+  "mercadolivre:MLBU4290818439": {
+   "preco": 193.9,
+   "em": "2026-12-17T17:13"
   }
  },
  "ultimo_post": "2026-12-17T14:10:00",
@@ -3211,7 +3223,7 @@
   "mscarawellainvigonutri": "2026-11-30T10:57",
   "mscarawellaultimatelux": "2026-11-27T22:18",
   "portafonedeouvidohavai": "2026-11-28T08:47",
-  "mscarawellaprofessiona": "2026-12-14T08:08",
+  "mscarawellaprofessiona": "2026-12-17T17:13",
   "perfumemywaygiorgioarm": "2026-11-28T09:16",
   "cremeantifrizzkrastase": "2026-11-28T09:16",
   "batomcliniquealmostlip": "2026-11-28T09:17",
@@ -3437,9 +3449,11 @@
   "cadiveuprofessionalkit": "2026-12-16T17:26",
   "kitcadiveurepairsoluti": "2026-12-17T07:10",
   "fonejbltune730btblueto": "2026-12-17T07:10",
-  "mscarasenscienceinnerr": "2026-12-17T07:10"
+  "mscarasenscienceinnerr": "2026-12-17T07:10",
+  "leowellaprofessionalsu": "2026-12-17T17:13",
+  "srumvichyminral8950ml": "2026-12-17T17:13"
  },
- "seq_posts": 485,
+ "seq_posts": 488,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9258,6 +9272,42 @@
    "categoria": "cabelo",
    "preco": 237.9,
    "de": null,
+   "cupom": "",
+   "asin": ""
+  },
+  "486": {
+   "em": "2026-12-17T17:13:01",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Óleo Wella Professionals Ultimate Luxe Oil 100ml",
+   "marca": "Wella",
+   "categoria": "cabelo",
+   "preco": 158.35,
+   "de": 239.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "487": {
+   "em": "2026-12-17T17:13:10",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Vichy Minéral 89 50ml",
+   "marca": "Vichy",
+   "categoria": "skincare",
+   "preco": 169.4,
+   "de": 247.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "488": {
+   "em": "2026-12-17T17:13:19",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Wella Professionals Oil Reflections 500ml",
+   "marca": "Wella",
+   "categoria": "cabelo",
+   "preco": 193.9,
+   "de": 399.9,
    "cupom": "",
    "asin": ""
   }
