@@ -2731,6 +2731,10 @@
   "mercadolivre:MLB22337296": {
    "preco": 208.13,
    "em": "2026-12-18T07:10"
+  },
+  "mercadolivre:MLB1321633081": {
+   "preco": 356.0,
+   "em": "2026-12-18T15:52"
   }
  },
  "ultimo_post": "2026-12-18T13:40:59",
@@ -3447,9 +3451,10 @@
   "srumvichyminral8950ml": "2026-12-17T17:13",
   "srumskinceuticalsptiox": "2026-12-18T07:10",
   "srumantimanchasvichyli": "2026-12-18T07:10",
-  "srumlarocheposaycicapl": "2026-12-18T07:10"
+  "srumlarocheposaycicapl": "2026-12-18T07:10",
+  "perfume212vipmencaroli": "2026-12-18T15:52"
  },
- "seq_posts": 492,
+ "seq_posts": 493,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9353,6 +9358,18 @@
    "preco": 208.13,
    "de": 296.9,
    "cupom": "",
+   "asin": ""
+  },
+  "493": {
+   "em": "2026-12-18T15:52:49",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume 212 VIP Men Carolina Herrera EDT 100ml",
+   "marca": "Carolina Herrera",
+   "categoria": "beleza",
+   "preco": 356.0,
+   "de": null,
+   "cupom": "VSUIKEN",
    "asin": ""
   }
  },
