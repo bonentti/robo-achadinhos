@@ -2318,7 +2318,7 @@
   },
   "mercadolivre:MLB19620491": {
    "preco": 82.81,
-   "em": "2026-12-09T07:11"
+   "em": "2026-12-18T07:10"
   },
   "shopee:23697146053": {
    "preco": 94.5,
@@ -2719,6 +2719,18 @@
   "mercadolivre:MLBU4290818439": {
    "preco": 193.9,
    "em": "2026-12-17T17:13"
+  },
+  "mercadolivre:MLB41112278": {
+   "preco": 213.19,
+   "em": "2026-12-18T07:10"
+  },
+  "mercadolivre:MLB47687785": {
+   "preco": 181.87,
+   "em": "2026-12-18T07:10"
+  },
+  "mercadolivre:MLB22337296": {
+   "preco": 208.13,
+   "em": "2026-12-18T07:10"
   }
  },
  "ultimo_post": "2026-12-17T21:40:36",
@@ -3355,7 +3367,7 @@
   "cremelarocheposayhyalu": "2026-12-08T17:10",
   "deocolnialunafeminino7": "2026-12-08T17:38",
   "amendessencialprotenac": "2026-12-08T19:41",
-  "geldelimpezalarochepos": "2026-12-09T07:11",
+  "geldelimpezalarochepos": "2026-12-18T07:10",
   "minibaghavaianassuperg": "2026-12-09T11:25",
   "geldelimpezaceravepele": "2026-12-09T17:12",
   "bicicletamountainbikea": "2026-12-09T17:45",
@@ -3438,9 +3450,12 @@
   "fonejbltune730btblueto": "2026-12-17T07:10",
   "mscarasenscienceinnerr": "2026-12-17T07:10",
   "leowellaprofessionalsu": "2026-12-17T17:13",
-  "srumvichyminral8950ml": "2026-12-17T17:13"
+  "srumvichyminral8950ml": "2026-12-17T17:13",
+  "srumskinceuticalsptiox": "2026-12-18T07:10",
+  "srumantimanchasvichyli": "2026-12-18T07:10",
+  "srumlarocheposaycicapl": "2026-12-18T07:10"
  },
- "seq_posts": 488,
+ "seq_posts": 492,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9295,6 +9310,54 @@
    "categoria": "cabelo",
    "preco": 193.9,
    "de": 399.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "489": {
+   "em": "2026-12-18T07:10:24",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum SkinCeuticals P-TIOX 30ml",
+   "marca": "",
+   "categoria": "skincare",
+   "preco": 213.19,
+   "de": 379.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "490": {
+   "em": "2026-12-18T07:10:33",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Antimanchas Vichy Liftactiv B3 Pigment Specialist 30ml",
+   "marca": "Vichy",
+   "categoria": "skincare",
+   "preco": 181.87,
+   "de": 312.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "491": {
+   "em": "2026-12-18T07:10:42",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Gel de Limpeza La Roche-Posay Effaclar Concentrado 300g",
+   "marca": "La Roche-Posay",
+   "categoria": "skincare",
+   "preco": 82.81,
+   "de": 133.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "492": {
+   "em": "2026-12-18T07:10:51",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum La Roche-Posay Cicaplast B5 30ml",
+   "marca": "La Roche-Posay",
+   "categoria": "skincare",
+   "preco": 208.13,
+   "de": 296.9,
    "cupom": "",
    "asin": ""
   }
