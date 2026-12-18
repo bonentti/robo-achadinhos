@@ -2735,6 +2735,10 @@
   "mercadolivre:MLB1321633081": {
    "preco": 356.0,
    "em": "2026-12-18T15:52"
+  },
+  "mercadolivre:MLB69763140": {
+   "preco": 648.0,
+   "em": "2026-12-18T17:10"
   }
  },
  "ultimo_post": "2026-12-18T13:40:59",
@@ -3452,9 +3456,10 @@
   "srumskinceuticalsptiox": "2026-12-18T07:10",
   "srumantimanchasvichyli": "2026-12-18T07:10",
   "srumlarocheposaycicapl": "2026-12-18T07:10",
-  "perfume212vipmencaroli": "2026-12-18T15:52"
+  "perfume212vipmencaroli": "2026-12-18T15:52",
+  "kitrabanneolympaedp80m": "2026-12-18T17:10"
  },
- "seq_posts": 493,
+ "seq_posts": 494,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9370,6 +9375,18 @@
    "preco": 356.0,
    "de": null,
    "cupom": "VSUIKEN",
+   "asin": ""
+  },
+  "494": {
+   "em": "2026-12-18T17:10:53",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Kit Rabanne Olympéa EDP 80ml + Hidratante",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 648.0,
+   "de": 869.0,
+   "cupom": "",
    "asin": ""
   }
  },
