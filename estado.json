@@ -2743,6 +2743,18 @@
   "shopee:58262782056": {
    "preco": 37.9,
    "em": "2026-12-18T20:56"
+  },
+  "mercadolivre:MLB41178466": {
+   "preco": 468.0,
+   "em": "2026-12-19T12:33"
+  },
+  "mercadolivre:MLB6093371": {
+   "preco": 529.99,
+   "em": "2026-12-19T12:33"
+  },
+  "mercadolivre:MLB5360656": {
+   "preco": 286.51,
+   "em": "2026-12-19T12:34"
   }
  },
  "ultimo_post": "2026-12-18T20:56:51",
@@ -2884,7 +2896,7 @@
   "miniprocessadordealime": "2026-11-19T11:23",
   "echodot5geraocomalexap": "2026-11-19T11:59",
   "fonedeouvidosemfiojblw": "2026-11-19T11:59",
-  "perfumelancmelavieestb": "2026-12-16T07:11",
+  "perfumelancmelavieestb": "2026-12-19T12:34",
   "perfumegabrielasabatin": "2026-12-01T17:05",
   "mscararedkenextremepar": "2026-11-19T12:01",
   "loralpariselsevebondre": "2026-11-19T12:01",
@@ -3359,7 +3371,7 @@
   "wheyblendmaxtitaniumre": "2026-12-10T18:30",
   "leocapilarwellaoilrefl": "2026-12-10T18:31",
   "cadiveuhydraupkitdelim": "2026-12-10T19:00",
-  "perfumerabanneladymill": "2026-12-11T18:09",
+  "perfumerabanneladymill": "2026-12-19T12:33",
   "mixereltricoporttil2em": "2026-12-11T18:50",
   "loohidratantecetaphilp": "2026-12-12T14:01",
   "srumnivealuminous630sk": "2026-12-12T07:18",
@@ -3430,9 +3442,10 @@
   "srumlarocheposaycicapl": "2026-12-18T07:10",
   "perfume212vipmencaroli": "2026-12-18T15:52",
   "kitrabanneolympaedp80m": "2026-12-18T17:10",
-  "srumleaveincomtecnolog": "2026-12-18T20:56"
+  "srumleaveincomtecnolog": "2026-12-18T20:56",
+  "perfumerabanneolympaed": "2026-12-19T12:33"
  },
- "seq_posts": 494,
+ "seq_posts": 497,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9359,6 +9372,42 @@
    "categoria": "perfume",
    "preco": 648.0,
    "de": 869.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "495": {
+   "em": "2026-12-19T12:33:43",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Rabanne Olympéa EDP 80ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 468.0,
+   "de": 868.85,
+   "cupom": "",
+   "asin": ""
+  },
+  "496": {
+   "em": "2026-12-19T12:33:53",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Rabanne Lady Million EDP 80ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 529.99,
+   "de": 868.85,
+   "cupom": "",
+   "asin": ""
+  },
+  "497": {
+   "em": "2026-12-19T12:34:02",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Lancôme La Vie Est Belle EDP 30ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 286.51,
+   "de": 599.0,
    "cupom": "",
    "asin": ""
   }
