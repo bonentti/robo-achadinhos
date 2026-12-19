@@ -2759,6 +2759,18 @@
   "shopee:58259668855": {
    "preco": 76.3,
    "em": "2026-12-19T16:20"
+  },
+  "mercadolivre:MLB37498323": {
+   "preco": 189.9,
+   "em": "2026-12-19T17:08"
+  },
+  "mercadolivre:MLB67293216": {
+   "preco": 56.2,
+   "em": "2026-12-19T17:08"
+  },
+  "shopee:23392424226": {
+   "preco": 35.6,
+   "em": "2026-12-19T17:08"
   }
  },
  "ultimo_post": "2026-12-19T16:20:52",
@@ -3417,9 +3429,12 @@
   "perfume212vipmencaroli": "2026-12-18T15:52",
   "kitrabanneolympaedp80m": "2026-12-18T17:10",
   "srumleaveincomtecnolog": "2026-12-18T20:56",
-  "perfumerabanneolympaed": "2026-12-19T12:33"
+  "perfumerabanneolympaed": "2026-12-19T12:33",
+  "kitbraessentialshampoo": "2026-12-19T17:08",
+  "firmadorprcolgenosallv": "2026-12-19T17:08",
+  "mscarareconstrutoraame": "2026-12-19T17:08"
  },
- "seq_posts": 497,
+ "seq_posts": 500,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9382,6 +9397,42 @@
    "categoria": "perfume",
    "preco": 286.51,
    "de": 599.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "498": {
+   "em": "2026-12-19T17:08:25",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Kit Braé Essential Shampoo 1L + Condicionador 1L",
+   "marca": "",
+   "categoria": "cabelo",
+   "preco": 189.9,
+   "de": 518.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "499": {
+   "em": "2026-12-19T17:08:34",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Firmador Pró-Colágeno Sallve 30g",
+   "marca": "Sallve",
+   "categoria": "skincare",
+   "preco": 56.2,
+   "de": 109.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "500": {
+   "em": "2026-12-19T17:08:44",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Máscara Reconstrutora Amend Expertise Complete Repair 300g",
+   "marca": "Amend",
+   "categoria": "cabelo",
+   "preco": 35.6,
+   "de": 55.4,
    "cupom": "",
    "asin": ""
   }
