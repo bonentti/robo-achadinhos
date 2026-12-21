@@ -2289,8 +2289,8 @@
    "em": "2026-12-08T17:10"
   },
   "mercadolivre:MLB36574973": {
-   "preco": 645.12,
-   "em": "2026-12-08T17:10"
+   "preco": 765.32,
+   "em": "2026-12-21T20:43"
   },
   "mercadolivre:MLB65261296": {
    "preco": 143.43,
@@ -2425,8 +2425,8 @@
    "em": "2026-12-11T22:57"
   },
   "mercadolivre:MLB55232692": {
-   "preco": 91.71,
-   "em": "2026-12-12T14:01"
+   "preco": 109.9,
+   "em": "2026-12-21T20:44"
   },
   "shopee:10414777496": {
    "preco": 136.21,
@@ -2783,6 +2783,10 @@
   "shopee:9496706107": {
    "preco": 15.0,
    "em": "2026-12-21T17:09"
+  },
+  "mercadolivre:MLB18390579": {
+   "preco": 67.04,
+   "em": "2026-12-21T20:44"
   }
  },
  "ultimo_post": "2026-12-21T17:09:12",
@@ -3092,7 +3096,7 @@
   "casaquetocurtoalfaiata": "2026-11-26T13:41",
   "jaquetaemtweedxadrezco": "2026-11-26T13:41",
   "shampookrastaseelixiru": "2026-11-26T13:42",
-  "cremehidratantecorpora": "2026-11-26T14:23",
+  "cremehidratantecorpora": "2026-12-21T20:44",
   "consoleplaystation5sli": "2026-11-26T14:31",
   "wheyintegralmdica100pu": "2026-11-26T14:53",
   "regataesportivacomtule": "2026-11-26T14:58",
@@ -3114,7 +3118,7 @@
   "packyoprobebidalcteaco": "2026-11-26T22:51",
   "kitniveasabonetelquido": "2026-11-27T00:19",
   "batommattemacmacximalc": "2026-11-27T00:26",
-  "perfumecarolinaherrera": "2026-12-08T17:10",
+  "perfumecarolinaherrera": "2026-12-21T20:43",
   "papabolinhasrecarregve": "2026-12-12T17:01",
   "srumfacialeucerinhyalu": "2026-12-12T14:01",
   "krastasebainglossabsol": "2026-11-27T08:57",
@@ -3384,9 +3388,10 @@
   "firmadorprcolgenosallv": "2026-12-19T17:08",
   "mscarareconstrutoraame": "2026-12-19T17:08",
   "cobertorsolteiromantad": "2026-12-20T13:01",
-  "regataavulsaemribanaca": "2026-12-20T20:17"
+  "regataavulsaemribanaca": "2026-12-20T20:17",
+  "loohidratantecetaphilc": "2026-12-21T20:44"
  },
- "seq_posts": 500,
+ "seq_posts": 503,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9385,6 +9390,42 @@
    "categoria": "cabelo",
    "preco": 35.6,
    "de": 55.4,
+   "cupom": "",
+   "asin": ""
+  },
+  "501": {
+   "em": "2026-12-21T20:43:56",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Carolina Herrera Good Girl Blush EDP 150ml",
+   "marca": "Carolina Herrera",
+   "categoria": "perfume",
+   "preco": 765.32,
+   "de": 1208.85,
+   "cupom": "",
+   "asin": ""
+  },
+  "502": {
+   "em": "2026-12-21T20:44:06",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Loção Hidratante Cetaphil Corporal e Facial 1L",
+   "marca": "",
+   "categoria": "skincare",
+   "preco": 109.9,
+   "de": 205.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "503": {
+   "em": "2026-12-21T20:44:16",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Creme Hidratante Corporal Cetaphil 453g",
+   "marca": "",
+   "categoria": "skincare",
+   "preco": 67.04,
+   "de": 134.9,
    "cupom": "",
    "asin": ""
   }
