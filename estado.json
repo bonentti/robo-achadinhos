@@ -2646,7 +2646,7 @@
   },
   "shopee:58255531005": {
    "preco": 41.73,
-   "em": "2026-12-15T17:03"
+   "em": "2026-12-22T17:13"
   },
   "mercadolivre:MLB19754991": {
    "preco": 175.5,
@@ -2799,6 +2799,22 @@
   "shopee:22798004758": {
    "preco": 32.21,
    "em": "2026-12-22T09:10"
+  },
+  "mercadolivre:MLB19749835": {
+   "preco": 654.4,
+   "em": "2026-12-22T17:12"
+  },
+  "mercadolivre:MLB34266246": {
+   "preco": 424.0,
+   "em": "2026-12-22T17:12"
+  },
+  "mercadolivre:MLB67373298": {
+   "preco": 571.69,
+   "em": "2026-12-22T17:12"
+  },
+  "shopee:22699563456": {
+   "preco": 69.9,
+   "em": "2026-12-22T17:13"
   }
  },
  "ultimo_post": "2026-12-22T14:55:21",
@@ -3365,7 +3381,7 @@
   "gelcremelarocheposayme": "2026-12-15T17:08",
   "leaveinkrastaseglossab": "2026-12-15T17:08",
   "macaquinhoshortsaiaemv": "2026-12-15T21:37",
-  "perfumejeanpaulgaultie": "2026-12-16T07:11",
+  "perfumejeanpaulgaultie": "2026-12-22T17:12",
   "tintalabialmaclustregl": "2026-12-16T09:36",
   "kitcadiveuhairremedysh": "2026-12-16T17:08",
   "srumcorporaldoveniacin": "2026-12-16T17:08",
@@ -3390,9 +3406,13 @@
   "regataavulsaemribanaca": "2026-12-20T20:17",
   "loohidratantecetaphilc": "2026-12-21T20:44",
   "leaveinamendessencials": "2026-12-22T09:10",
-  "leaveinelsevecollagenl": "2026-12-22T09:10"
+  "leaveinelsevecollagenl": "2026-12-22T09:10",
+  "perfumegiorgioarmanise": "2026-12-22T17:12",
+  "perfumeemporioarmanipo": "2026-12-22T17:12",
+  "cremefacialloralparisr": "2026-12-22T17:13",
+  "sprayprotetortrmicocad": "2026-12-22T17:13"
  },
- "seq_posts": 510,
+ "seq_posts": 515,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9511,6 +9531,66 @@
    "categoria": "cabelo",
    "preco": 32.21,
    "de": 61.39,
+   "cupom": "",
+   "asin": ""
+  },
+  "511": {
+   "em": "2026-12-22T17:12:37",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Giorgio Armani Sì EDP 100ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 654.4,
+   "de": 1249.0,
+   "cupom": "Ative o cupom na página",
+   "asin": ""
+  },
+  "512": {
+   "em": "2026-12-22T17:12:47",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Jean Paul Gaultier La Belle Paradise Garden EDP 50ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 424.0,
+   "de": 828.85,
+   "cupom": "",
+   "asin": ""
+  },
+  "513": {
+   "em": "2026-12-22T17:12:57",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Emporio Armani Power of You EDP 90ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 571.69,
+   "de": 1089.0,
+   "cupom": "Ative o cupom na página",
+   "asin": ""
+  },
+  "514": {
+   "em": "2026-12-22T17:13:06",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Creme Facial L'Oréal Paris Revitalift Pro-Retinol FPS 20 49g",
+   "marca": "L'Oréal",
+   "categoria": "skincare",
+   "preco": 69.9,
+   "de": 116.99,
+   "cupom": "",
+   "asin": ""
+  },
+  "515": {
+   "em": "2026-12-22T17:13:16",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Spray Protetor Térmico Cadiveu Bye Bye Frizz 200ml",
+   "marca": "Cadiveu",
+   "categoria": "cabelo",
+   "preco": 41.73,
+   "de": 98.9,
    "cupom": "",
    "asin": ""
   }
