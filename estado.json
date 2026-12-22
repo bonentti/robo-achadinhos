@@ -2350,7 +2350,7 @@
   },
   "mercadolivre:MLB19153854": {
    "preco": 202.37,
-   "em": "2026-12-10T07:13"
+   "em": "2026-12-22T07:13"
   },
   "shopee:58255728825": {
    "preco": 69.9,
@@ -2393,8 +2393,8 @@
    "em": "2026-12-10T17:43"
   },
   "mercadolivre:MLB38718453": {
-   "preco": 343.38,
-   "em": "2026-12-10T18:30"
+   "preco": 320.8,
+   "em": "2026-12-22T07:13"
   },
   "mercadolivre:MLB46208280": {
    "preco": 170.46,
@@ -2787,6 +2787,14 @@
   "mercadolivre:MLB18390579": {
    "preco": 67.04,
    "em": "2026-12-21T20:44"
+  },
+  "mercadolivre:MLB36251279": {
+   "preco": 670.0,
+   "em": "2026-12-22T07:14"
+  },
+  "shopee:45367385587": {
+   "preco": 65.9,
+   "em": "2026-12-22T07:14"
   }
  },
  "ultimo_post": "2026-12-21T17:09:12",
@@ -3111,7 +3119,7 @@
   "packyoprobebidalcteaco": "2026-11-26T22:51",
   "kitniveasabonetelquido": "2026-11-27T00:19",
   "batommattemacmacximalc": "2026-11-27T00:26",
-  "perfumecarolinaherrera": "2026-12-21T20:43",
+  "perfumecarolinaherrera": "2026-12-22T07:14",
   "papabolinhasrecarregve": "2026-12-12T17:01",
   "srumfacialeucerinhyalu": "2026-12-12T14:01",
   "krastasebainglossabsol": "2026-11-27T08:57",
@@ -3293,13 +3301,13 @@
   "srumhidratantecorporal": "2026-12-09T19:16",
   "vestidocurtoemviscoseh": "2026-12-09T21:37",
   "creatinagrowthmonohidr": "2026-12-10T07:13",
-  "srumkrastasersistancet": "2026-12-10T07:13",
+  "srumkrastasersistancet": "2026-12-22T07:13",
   "mscaracadiveurepairsol": "2026-12-10T07:13",
   "refilescovaeltricaphil": "2026-12-10T11:30",
   "mscarakrastasedensifiq": "2026-12-10T17:14",
   "kiteucerinantipigmentd": "2026-12-10T17:14",
-  "kitcadiveuquartzoshine": "2026-12-10T17:14",
-  "leocapilarkrastaseelix": "2026-12-10T18:30",
+  "kitcadiveuquartzoshine": "2026-12-22T07:14",
+  "leocapilarkrastaseelix": "2026-12-22T07:13",
   "srumeucerinantipigment": "2026-12-10T18:30",
   "wheyblendmaxtitaniumre": "2026-12-10T18:30",
   "leocapilarwellaoilrefl": "2026-12-10T18:31",
@@ -3384,7 +3392,7 @@
   "regataavulsaemribanaca": "2026-12-20T20:17",
   "loohidratantecetaphilc": "2026-12-21T20:44"
  },
- "seq_posts": 503,
+ "seq_posts": 507,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9419,6 +9427,54 @@
    "categoria": "skincare",
    "preco": 67.04,
    "de": 134.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "504": {
+   "em": "2026-12-22T07:13:44",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Óleo Capilar Kérastase Elixir Ultime L'Huile Originale 75ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 320.8,
+   "de": 524.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "505": {
+   "em": "2026-12-22T07:13:54",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Kérastase Résistance Thérapiste 30ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 202.37,
+   "de": 407.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "506": {
+   "em": "2026-12-22T07:14:03",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Carolina Herrera Good Girl Blush Elixir EDP 80ml",
+   "marca": "Carolina Herrera",
+   "categoria": "perfume",
+   "preco": 670.0,
+   "de": 1078.85,
+   "cupom": "",
+   "asin": ""
+  },
+  "507": {
+   "em": "2026-12-22T07:14:28",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Kit Cadiveu Quartzo Shine Shampoo + Condicionador + Óleo 65ml",
+   "marca": "Cadiveu",
+   "categoria": "cabelo",
+   "preco": 65.9,
+   "de": 190.9,
    "cupom": "",
    "asin": ""
   }
