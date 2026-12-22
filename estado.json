@@ -1045,8 +1045,8 @@
    "em": "2026-12-03T16:29"
   },
   "shopee:58262774075": {
-   "preco": 28.9,
-   "em": "2026-11-23T15:22"
+   "preco": 32.21,
+   "em": "2026-12-22T09:10"
   },
   "mercadolivre:MLB69358801": {
    "preco": 186.3,
@@ -2795,6 +2795,10 @@
   "shopee:45367385587": {
    "preco": 65.9,
    "em": "2026-12-22T07:14"
+  },
+  "shopee:22798004758": {
+   "preco": 32.21,
+   "em": "2026-12-22T09:10"
   }
  },
  "ultimo_post": "2026-12-21T17:09:12",
@@ -3390,9 +3394,11 @@
   "mscarareconstrutoraame": "2026-12-19T17:08",
   "cobertorsolteiromantad": "2026-12-20T13:01",
   "regataavulsaemribanaca": "2026-12-20T20:17",
-  "loohidratantecetaphilc": "2026-12-21T20:44"
+  "loohidratantecetaphilc": "2026-12-21T20:44",
+  "leaveinamendessencials": "2026-12-22T09:10",
+  "leaveinelsevecollagenl": "2026-12-22T09:10"
  },
- "seq_posts": 508,
+ "seq_posts": 510,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9487,6 +9493,30 @@
    "categoria": "mercado",
    "preco": 67.99,
    "de": 99.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "509": {
+   "em": "2026-12-22T09:10:25",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Leave-in Amend Essencial Seca Sem Frizz 180g",
+   "marca": "Amend",
+   "categoria": "cabelo",
+   "preco": 32.21,
+   "de": 62.76,
+   "cupom": "",
+   "asin": ""
+  },
+  "510": {
+   "em": "2026-12-22T09:10:32",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Leave-in Elseve Collagen Lifter Injeção de Massa 100ml",
+   "marca": "Elseve",
+   "categoria": "cabelo",
+   "preco": 32.21,
+   "de": 61.39,
    "cupom": "",
    "asin": ""
   }
