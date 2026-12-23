@@ -2855,6 +2855,10 @@
   "shopee:58208444702": {
    "preco": 49.9,
    "em": "2026-12-23T10:33"
+  },
+  "amazon:B08FM81QBZ": {
+   "preco": 130.74,
+   "em": "2026-12-23T14:14"
   }
  },
  "ultimo_post": "2026-12-22T19:54:02",
@@ -3453,9 +3457,10 @@
   "cremeloralrevitalifthi": "2026-12-23T09:19",
   "mscaradecliosmaybellin": "2026-12-23T09:19",
   "kitprincipiageldelimpe": "2026-12-23T09:19",
-  "kitprincipiaprotetorso": "2026-12-23T10:33"
+  "kitprincipiaprotetorso": "2026-12-23T10:33",
+  "cremehidratantefacialr": "2026-12-23T14:14"
  },
- "seq_posts": 527,
+ "seq_posts": 528,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9778,6 +9783,18 @@
    "categoria": "skincare",
    "preco": 49.9,
    "de": 69.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "528": {
+   "em": "2026-12-23T14:14:57",
+   "canal": "whatsapp",
+   "loja": "amazon",
+   "nome": "Creme Hidratante Facial Round Lab 1025 Dokdo Cream 80ml",
+   "marca": "",
+   "categoria": "skincare",
+   "preco": 130.74,
+   "de": null,
    "cupom": "",
    "asin": ""
   }
