@@ -2815,6 +2815,26 @@
   "shopee:22699563456": {
    "preco": 69.9,
    "em": "2026-12-22T17:13"
+  },
+  "mercadolivre:MLB6234314": {
+   "preco": 368.86,
+   "em": "2026-12-23T07:12"
+  },
+  "mercadolivre:MLB20570214": {
+   "preco": 134.89,
+   "em": "2026-12-23T07:12"
+  },
+  "shopee:18896902700": {
+   "preco": 189.91,
+   "em": "2026-12-23T07:13"
+  },
+  "mercadolivre:MLB66270410": {
+   "preco": 133.82,
+   "em": "2026-12-23T07:13"
+  },
+  "mercadolivre:MLB63094270": {
+   "preco": 109.61,
+   "em": "2026-12-23T07:13"
   }
  },
  "ultimo_post": "2026-12-22T19:54:02",
@@ -3202,7 +3222,7 @@
   "shampoowellaprofession": "2026-11-29T13:55",
   "fonebluetoothphilipstw": "2026-11-29T14:34",
   "bolsapetitejoliefervoc": "2026-11-29T18:23",
-  "perfumelancmelanuittrs": "2026-12-03T09:44",
+  "perfumelancmelanuittrs": "2026-12-23T07:12",
   "wheyintegralmedicanutr": "2026-12-04T17:07",
   "basemaybellinefitmefre": "2026-11-29T18:26",
   "protetorfacialniveasun": "2026-11-29T18:27",
@@ -3330,7 +3350,7 @@
   "kit2leosextraordinrioe": "2026-12-12T13:46",
   "cremereparadoravnecica": "2026-12-12T14:01",
   "shampooanticaspadarrow": "2026-12-12T14:01",
-  "cremecorporalantimanch": "2026-12-12T14:01",
+  "cremecorporalantimanch": "2026-12-23T07:13",
   "loohidratantecorporalc": "2026-12-12T14:05",
   "loohidratantefacialcer": "2026-12-12T14:05",
   "hidratantefacialcerave": "2026-12-12T14:06",
@@ -3404,9 +3424,12 @@
   "perfumegiorgioarmanise": "2026-12-22T17:12",
   "perfumeemporioarmanipo": "2026-12-22T17:12",
   "cremefacialloralparisr": "2026-12-22T17:13",
-  "sprayprotetortrmicocad": "2026-12-22T17:13"
+  "sprayprotetortrmicocad": "2026-12-22T17:13",
+  "escovasecadoragamaital": "2026-12-23T07:12",
+  "secadorgamaitalysespec": "2026-12-23T07:13",
+  "gelhidratantevichylift": "2026-12-23T07:13"
  },
- "seq_posts": 515,
+ "seq_posts": 520,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9585,6 +9608,66 @@
    "categoria": "cabelo",
    "preco": 41.73,
    "de": 98.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "516": {
+   "em": "2026-12-23T07:12:47",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Lancôme La Nuit Trésor EDP 30ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 368.86,
+   "de": 789.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "517": {
+   "em": "2026-12-23T07:12:57",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Escova Secadora GA.MA Italy Stylish Keration Brush 3D Bivolt",
+   "marca": "",
+   "categoria": "cabelo",
+   "preco": 134.89,
+   "de": 279.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "518": {
+   "em": "2026-12-23T07:13:06",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Secador GA.MA Italy Se Speciale Ultra Ion 2300W",
+   "marca": "",
+   "categoria": "cabelo",
+   "preco": 189.91,
+   "de": null,
+   "cupom": "",
+   "asin": ""
+  },
+  "519": {
+   "em": "2026-12-23T07:13:24",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Creme Corporal Antimanchas La Roche-Posay Mela B3 200ml",
+   "marca": "La Roche-Posay",
+   "categoria": "dermocosmético",
+   "preco": 133.82,
+   "de": 230.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "520": {
+   "em": "2026-12-23T07:13:33",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Gel Hidratante Vichy Liftactiv Collagel 50g",
+   "marca": "Vichy",
+   "categoria": "dermocosmético",
+   "preco": 109.61,
+   "de": 175.9,
    "cupom": "",
    "asin": ""
   }
