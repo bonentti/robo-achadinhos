@@ -2373,8 +2373,8 @@
    "em": "2026-12-10T17:13"
   },
   "mercadolivre:MLB6140723": {
-   "preco": 630.99,
-   "em": "2026-12-10T17:13"
+   "preco": 655.0,
+   "em": "2026-12-23T17:10"
   },
   "mercadolivre:MLB19769630": {
    "preco": 265.62,
@@ -2863,6 +2863,18 @@
   "mercadolivre:MLB7857451496": {
    "preco": 33.9,
    "em": "2026-12-23T16:27"
+  },
+  "mercadolivre:MLB19309318": {
+   "preco": 97.62,
+   "em": "2026-12-23T17:10"
+  },
+  "mercadolivre:MLB17932362": {
+   "preco": 214.5,
+   "em": "2026-12-23T17:10"
+  },
+  "mercadolivre:MLB19766897": {
+   "preco": 73.64,
+   "em": "2026-12-23T17:11"
   }
  },
  "ultimo_post": "2026-12-23T14:48:38",
@@ -2985,7 +2997,7 @@
   "shortsaiaembengalineco": "2026-12-18T17:51",
   "pranchadecabelobritnia": "2026-11-28T10:52",
   "mantacasalcobertorsolt": "2026-12-16T22:34",
-  "perfumelancmelavieestb": "2026-12-19T12:34",
+  "perfumelancmelavieestb": "2026-12-23T17:10",
   "perfumegabrielasabatin": "2026-12-01T17:05",
   "aparelhodejantaroxford": "2026-11-27T16:55",
   "shoulderbaghavaianasco": "2026-11-28T16:11",
@@ -3400,7 +3412,7 @@
   "larocheposaycicaplastb": "2026-12-14T17:04",
   "coffretarmanimywayedp9": "2026-12-14T17:08",
   "kitprincipiaprimeiraro": "2026-12-14T17:09",
-  "protetorsolareucerinpi": "2026-12-14T17:09",
+  "protetorsolareucerinpi": "2026-12-23T17:11",
   "srumskin1004madagascar": "2026-12-14T19:13",
   "calafemininaskinnyemsa": "2026-12-14T22:40",
   "spraydebrilhocadiveufi": "2026-12-15T07:11",
@@ -3452,9 +3464,11 @@
   "kitprincipiageldelimpe": "2026-12-23T09:19",
   "kitprincipiaprotetorso": "2026-12-23T10:33",
   "cremehidratantefacialr": "2026-12-23T14:14",
-  "kit3pijamasbabydollest": "2026-12-23T16:27"
+  "kit3pijamasbabydollest": "2026-12-23T16:27",
+  "cremehidratanteceravep": "2026-12-23T17:10",
+  "condicionadorkrastased": "2026-12-23T17:10"
  },
- "seq_posts": 529,
+ "seq_posts": 533,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9801,6 +9815,54 @@
    "categoria": "feminino",
    "preco": 33.9,
    "de": 59.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "530": {
+   "em": "2026-12-23T17:10:33",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Lancôme La Vie Est Belle EDP 100ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 655.0,
+   "de": 1249.0,
+   "cupom": "Ative o cupom na página",
+   "asin": ""
+  },
+  "531": {
+   "em": "2026-12-23T17:10:42",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Creme Hidratante CeraVe Pele Seca 454g",
+   "marca": "CeraVe",
+   "categoria": "dermocosmético",
+   "preco": 97.62,
+   "de": 143.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "532": {
+   "em": "2026-12-23T17:10:51",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Condicionador Kérastase Densifique Fondant Densité 200ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 214.5,
+   "de": 330.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "533": {
+   "em": "2026-12-23T17:11:00",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Protetor Solar Eucerin Pigment Control Antimanchas Cor Média FPS 70 50ml",
+   "marca": "Eucerin",
+   "categoria": "protetor solar",
+   "preco": 73.64,
+   "de": 129.9,
    "cupom": "",
    "asin": ""
   }
