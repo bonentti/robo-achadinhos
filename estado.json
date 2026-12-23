@@ -809,8 +809,8 @@
    "em": "2026-11-21T13:43"
   },
   "shopee:18860809452": {
-   "preco": 33.95,
-   "em": "2026-12-04T17:50"
+   "preco": 27.16,
+   "em": "2026-12-23T09:19"
   },
   "hardyn:2885": {
    "preco": 43.74,
@@ -937,8 +937,8 @@
    "em": "2026-11-22T14:51"
   },
   "shopee:58205043151": {
-   "preco": 44.77,
-   "em": "2026-12-07T17:15"
+   "preco": 30.45,
+   "em": "2026-12-23T09:19"
   },
   "shopee:22199155887": {
    "preco": 77.11,
@@ -2835,6 +2835,22 @@
   "mercadolivre:MLB63094270": {
    "preco": 109.61,
    "em": "2026-12-23T07:13"
+  },
+  "shopee:58205583012": {
+   "preco": 20.92,
+   "em": "2026-12-23T09:19"
+  },
+  "shopee:58212624057": {
+   "preco": 33.67,
+   "em": "2026-12-23T09:19"
+  },
+  "shopee:58262710542": {
+   "preco": 55.42,
+   "em": "2026-12-23T09:19"
+  },
+  "shopee:58205979239": {
+   "preco": 84.02,
+   "em": "2026-12-23T09:19"
   }
  },
  "ultimo_post": "2026-12-22T19:54:02",
@@ -2979,7 +2995,7 @@
   "calaleggingfemininaesp": "2026-12-07T14:45",
   "regatabsicafemininagol": "2026-12-13T14:44",
   "enxaguantebucalcolgate": "2026-12-15T20:35",
-  "batomhidratantepayot": "2026-12-04T17:50",
+  "batomhidratantepayot": "2026-12-23T09:19",
   "topnadadorempoliamidav": "2026-12-09T18:07",
   "calaalfaiatariafeminin": "2026-12-08T21:43",
   "blusacroppedemtriccomd": "2026-12-06T18:04",
@@ -3427,9 +3443,14 @@
   "sprayprotetortrmicocad": "2026-12-22T17:13",
   "escovasecadoragamaital": "2026-12-23T07:12",
   "secadorgamaitalysespec": "2026-12-23T07:13",
-  "gelhidratantevichylift": "2026-12-23T07:13"
+  "gelhidratantevichylift": "2026-12-23T07:13",
+  "leocadiveuaa60ml": "2026-12-23T09:19",
+  "quartzolquidocadiveu65": "2026-12-23T09:19",
+  "cremeloralrevitalifthi": "2026-12-23T09:19",
+  "mscaradecliosmaybellin": "2026-12-23T09:19",
+  "kitprincipiageldelimpe": "2026-12-23T09:19"
  },
- "seq_posts": 520,
+ "seq_posts": 526,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9669,6 +9690,78 @@
    "preco": 109.61,
    "de": 175.9,
    "cupom": "",
+   "asin": ""
+  },
+  "521": {
+   "em": "2026-12-23T09:19:43",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Óleo Cadiveu Açaí 60ml",
+   "marca": "Cadiveu",
+   "categoria": "cabelo",
+   "preco": 30.45,
+   "de": 40.6,
+   "cupom": "25% OFF Full",
+   "asin": ""
+  },
+  "522": {
+   "em": "2026-12-23T09:19:43",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Quartzo Líquido Cadiveu 65ml",
+   "marca": "Cadiveu",
+   "categoria": "cabelo",
+   "preco": 20.92,
+   "de": 27.9,
+   "cupom": "25% OFF Full",
+   "asin": ""
+  },
+  "523": {
+   "em": "2026-12-23T09:19:43",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Creme L'Oréal Revitalift Hialurônico FPS 20 49g",
+   "marca": "L'Oréal",
+   "categoria": "skincare",
+   "preco": 33.67,
+   "de": 44.9,
+   "cupom": "25% OFF Full",
+   "asin": ""
+  },
+  "524": {
+   "em": "2026-12-23T09:19:43",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Máscara de Cílios Maybelline Sky High",
+   "marca": "Maybelline",
+   "categoria": "maquiagem",
+   "preco": 55.42,
+   "de": 73.9,
+   "cupom": "25% OFF Full",
+   "asin": ""
+  },
+  "525": {
+   "em": "2026-12-23T09:19:43",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Kit Principia: gel de limpeza + hidratante + protetor com cor",
+   "marca": "Principia",
+   "categoria": "skincare",
+   "preco": 84.02,
+   "de": 108.44,
+   "cupom": "25% OFF Full",
+   "asin": ""
+  },
+  "526": {
+   "em": "2026-12-23T09:19:43",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Batom Hidratante Payot",
+   "marca": "Payot",
+   "categoria": "maquiagem",
+   "preco": 27.16,
+   "de": 33.95,
+   "cupom": "20% OFF Oficial",
    "asin": ""
   }
  },
