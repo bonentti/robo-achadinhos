@@ -2875,6 +2875,22 @@
   "mercadolivre:MLB19766897": {
    "preco": 73.64,
    "em": "2026-12-23T17:11"
+  },
+  "mercadolivre:MLB51970328": {
+   "preco": 63.38,
+   "em": "2026-12-24T07:13"
+  },
+  "mercadolivre:MLBU1097936524": {
+   "preco": 85.02,
+   "em": "2026-12-24T07:13"
+  },
+  "mercadolivre:MLB34811983": {
+   "preco": 480.0,
+   "em": "2026-12-24T07:13"
+  },
+  "mercadolivre:MLB44674937": {
+   "preco": 45.3,
+   "em": "2026-12-24T07:13"
   }
  },
  "ultimo_post": "2026-12-23T19:16:00",
@@ -3342,7 +3358,7 @@
   "wheyblendmaxtitaniumre": "2026-12-10T18:30",
   "leocapilarwellaoilrefl": "2026-12-10T18:31",
   "cadiveuhydraupkitdelim": "2026-12-10T19:00",
-  "perfumerabanneladymill": "2026-12-19T12:33",
+  "perfumerabanneladymill": "2026-12-24T07:13",
   "mixereltricoporttil2em": "2026-12-11T18:50",
   "loohidratantecetaphilp": "2026-12-12T14:01",
   "srumnivealuminous630sk": "2026-12-12T07:18",
@@ -3439,9 +3455,12 @@
   "cremehidratantefacialr": "2026-12-23T14:14",
   "kit3pijamasbabydollest": "2026-12-23T16:27",
   "cremehidratanteceravep": "2026-12-23T17:10",
-  "condicionadorkrastased": "2026-12-23T17:10"
+  "condicionadorkrastased": "2026-12-23T17:10",
+  "protetorsolarfacialeuc": "2026-12-24T07:13",
+  "loohidratanteceravecor": "2026-12-24T07:13",
+  "bastoantiolheirasantio": "2026-12-24T07:13"
  },
- "seq_posts": 533,
+ "seq_posts": 537,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9836,6 +9855,54 @@
    "categoria": "protetor solar",
    "preco": 73.64,
    "de": 129.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "534": {
+   "em": "2026-12-24T07:13:24",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Protetor Solar Facial Eucerin Hydro Fluid FPS 70 Cor Clara 50ml",
+   "marca": "Eucerin",
+   "categoria": "beleza",
+   "preco": 63.38,
+   "de": 114.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "535": {
+   "em": "2026-12-24T07:13:34",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Loção Hidratante CeraVe Corpo e Rosto 473ml",
+   "marca": "CeraVe",
+   "categoria": "beleza",
+   "preco": 85.02,
+   "de": 143.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "536": {
+   "em": "2026-12-24T07:13:42",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Rabanne Lady Million Fabulous EDP 80ml",
+   "marca": "",
+   "categoria": "perfume",
+   "preco": 480.0,
+   "de": 899.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "537": {
+   "em": "2026-12-24T07:13:51",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Bastão Antiolheiras Antioxidante Sallve 10g",
+   "marca": "Sallve",
+   "categoria": "beleza",
+   "preco": 45.3,
+   "de": 79.9,
    "cupom": "",
    "asin": ""
   }
