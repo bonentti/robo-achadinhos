@@ -2891,6 +2891,22 @@
   "mercadolivre:MLB44674937": {
    "preco": 45.3,
    "em": "2026-12-24T07:13"
+  },
+  "mercadolivre:MLB34729362": {
+   "preco": 513.0,
+   "em": "2026-12-24T17:14"
+  },
+  "mercadolivre:MLB41956532": {
+   "preco": 100.7,
+   "em": "2026-12-24T17:14"
+  },
+  "mercadolivre:MLB19513590": {
+   "preco": 248.35,
+   "em": "2026-12-24T17:14"
+  },
+  "mercadolivre:MLB51042937": {
+   "preco": 58.0,
+   "em": "2026-12-24T17:14"
   }
  },
  "ultimo_post": "2026-12-24T14:37:15",
@@ -3442,9 +3458,13 @@
   "condicionadorkrastased": "2026-12-23T17:10",
   "protetorsolarfacialeuc": "2026-12-24T07:13",
   "loohidratanteceravecor": "2026-12-24T07:13",
-  "bastoantiolheirasantio": "2026-12-24T07:13"
+  "bastoantiolheirasantio": "2026-12-24T07:13",
+  "refilperfumelancmelavi": "2026-12-24T17:14",
+  "mscaratrussusoobrigatr": "2026-12-24T17:14",
+  "srumtermoprotetorkrast": "2026-12-24T17:14",
+  "cremeretexturizadornot": "2026-12-24T17:14"
  },
- "seq_posts": 537,
+ "seq_posts": 541,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9887,6 +9907,54 @@
    "categoria": "beleza",
    "preco": 45.3,
    "de": 79.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "538": {
+   "em": "2026-12-24T17:14:18",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Refil Perfume Lancôme La Vie Est Belle EDP 100ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 513.0,
+   "de": 999.0,
+   "cupom": "Ative o cupom na página",
+   "asin": ""
+  },
+  "539": {
+   "em": "2026-12-24T17:14:27",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Truss Uso Obrigatório Reconstruction 180g",
+   "marca": "Truss",
+   "categoria": "beleza",
+   "preco": 100.7,
+   "de": 179.99,
+   "cupom": "",
+   "asin": ""
+  },
+  "540": {
+   "em": "2026-12-24T17:14:37",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Termoprotetor Kérastase Chroma Absolu 150ml",
+   "marca": "Kérastase",
+   "categoria": "beleza",
+   "preco": 248.35,
+   "de": 350.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "541": {
+   "em": "2026-12-24T17:14:46",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Creme Retexturizador Noturno Sallve 30g",
+   "marca": "Sallve",
+   "categoria": "beleza",
+   "preco": 58.0,
+   "de": 109.9,
    "cupom": "",
    "asin": ""
   }
