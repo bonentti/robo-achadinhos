@@ -2947,6 +2947,18 @@
   "mercadolivre:MLB53934585": {
    "preco": 217.53,
    "em": "2026-12-28T14:56"
+  },
+  "mercadolivre:MLB19508913": {
+   "preco": 43.68,
+   "em": "2026-12-28T17:15"
+  },
+  "mercadolivre:MLB80808559": {
+   "preco": 90.35,
+   "em": "2026-12-28T17:16"
+  },
+  "mercadolivre:MLB52171693": {
+   "preco": 117.92,
+   "em": "2026-12-28T17:16"
   }
  },
  "ultimo_post": "2026-12-27T22:33:16",
@@ -3422,9 +3434,12 @@
   "bolsatotepuffercarriek": "2026-12-28T14:08",
   "bolsadepalhatransversa": "2026-12-28T14:08",
   "kitfitnessdilytopshort": "2026-12-28T14:08",
-  "kitpresentezaadoboticr": "2026-12-28T14:56"
+  "kitpresentezaadoboticr": "2026-12-28T14:56",
+  "protetorsolarfacialdar": "2026-12-28T17:15",
+  "mscaralquidatrussfrizz": "2026-12-28T17:16",
+  "mscaratrussequilibrium": "2026-12-28T17:16"
  },
- "seq_posts": 550,
+ "seq_posts": 553,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -10023,6 +10038,42 @@
    "categoria": "perfume",
    "preco": 217.53,
    "de": 264.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "551": {
+   "em": "2026-12-28T17:15:59",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Protetor Solar Facial Darrow Actine FPS 60 Sem Cor 40g",
+   "marca": "Darrow",
+   "categoria": "beleza",
+   "preco": 43.68,
+   "de": 78.99,
+   "cupom": "",
+   "asin": ""
+  },
+  "552": {
+   "em": "2026-12-28T17:16:08",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Líquida Truss Frizz Zero em Spray 260ml",
+   "marca": "Truss",
+   "categoria": "beleza",
+   "preco": 90.35,
+   "de": 169.99,
+   "cupom": "",
+   "asin": ""
+  },
+  "553": {
+   "em": "2026-12-28T17:16:16",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Truss Equilibrium Scalp Controle da Oleosidade 250g",
+   "marca": "Truss",
+   "categoria": "beleza",
+   "preco": 117.92,
+   "de": 279.99,
    "cupom": "",
    "asin": ""
   }
