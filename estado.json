@@ -2911,6 +2911,26 @@
   "shopee:58205374033": {
    "preco": 59.19,
    "em": "2026-12-24T19:10"
+  },
+  "mercadolivre:MLB40330859": {
+   "preco": 497.23,
+   "em": "2026-12-28T07:47"
+  },
+  "mercadolivre:MLBU5183469391": {
+   "preco": 44.23,
+   "em": "2026-12-28T07:48"
+  },
+  "mercadolivre:MLB68406426": {
+   "preco": 447.2,
+   "em": "2026-12-28T07:48"
+  },
+  "mercadolivre:MLB24166946": {
+   "preco": 214.49,
+   "em": "2026-12-28T07:48"
+  },
+  "shopee:22593552852": {
+   "preco": 199.9,
+   "em": "2026-12-28T07:48"
   }
  },
  "ultimo_post": "2026-12-27T22:33:16",
@@ -3028,7 +3048,7 @@
   "shortsaiaembengalineco": "2026-12-27T14:19",
   "pranchadecabelobritnia": "2026-11-28T10:52",
   "mantacasalcobertorsolt": "2026-12-16T22:34",
-  "perfumelancmelavieestb": "2026-12-23T17:10",
+  "perfumelancmelavieestb": "2026-12-28T07:47",
   "perfumegabrielasabatin": "2026-12-01T17:05",
   "shoulderbaghavaianasco": "2026-11-28T16:11",
   "calaleggingfemininacan": "2026-12-08T13:39",
@@ -3097,7 +3117,7 @@
   "cremehidratantecorpora": "2026-12-21T20:44",
   "cadeiradeescritrioergo": "2026-12-08T18:27",
   "toplupolsportseamlessa": "2026-12-11T09:23",
-  "protetorsolarlarochepo": "2026-12-12T07:18",
+  "protetorsolarlarochepo": "2026-12-28T07:48",
   "escovadentalcolgatesli": "2026-12-13T15:40",
   "topseamlesspoliamidapr": "2026-12-19T19:19",
   "perfumecarolinaherrera": "2026-12-22T07:14",
@@ -3379,9 +3399,12 @@
   "srumtermoprotetorkrast": "2026-12-24T17:14",
   "cremeretexturizadornot": "2026-12-24T17:14",
   "cadiveumscaranutriglow": "2026-12-24T19:10",
-  "calawidelegfemininaemp": "2026-12-26T13:48"
+  "calawidelegfemininaemp": "2026-12-26T13:48",
+  "foneabertojblsoundgear": "2026-12-28T07:48",
+  "condicionadorkrastaseg": "2026-12-28T07:48",
+  "pranchagamaitalysquatt": "2026-12-28T07:48"
  },
- "seq_posts": 541,
+ "seq_posts": 546,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9872,6 +9895,66 @@
    "categoria": "beleza",
    "preco": 58.0,
    "de": 109.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "542": {
+   "em": "2026-12-28T07:47:54",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Lancôme La Vie Est Belle Rosa Extraordinária EDP 50ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 497.23,
+   "de": 919.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "543": {
+   "em": "2026-12-28T07:48:04",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Protetor Solar La Roche-Posay Anthelios Ultra Cover FPS 85 Cor 5.5 30g",
+   "marca": "La Roche-Posay",
+   "categoria": "beleza",
+   "preco": 44.23,
+   "de": 109.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "544": {
+   "em": "2026-12-28T07:48:13",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Fone Aberto JBL Soundgear Clips Bluetooth",
+   "marca": "JBL",
+   "categoria": "eletronicos",
+   "preco": 447.2,
+   "de": 799.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "545": {
+   "em": "2026-12-28T07:48:22",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Condicionador Kérastase Genesis Fondant Renforçateur 200ml",
+   "marca": "Kérastase",
+   "categoria": "beleza",
+   "preco": 214.49,
+   "de": 330.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "546": {
+   "em": "2026-12-28T07:48:31",
+   "canal": "whatsapp",
+   "loja": "shopee",
+   "nome": "Prancha GA.MA Italy S-Quattro Dual Plates Bivolt",
+   "marca": "",
+   "categoria": "beleza",
+   "preco": 199.9,
+   "de": 349.9,
    "cupom": "",
    "asin": ""
   }
