@@ -2943,6 +2943,10 @@
   "mercadolivre:MLB7246921076": {
    "preco": 175.43,
    "em": "2026-12-28T14:08"
+  },
+  "mercadolivre:MLB53934585": {
+   "preco": 217.53,
+   "em": "2026-12-28T14:56"
   }
  },
  "ultimo_post": "2026-12-27T22:33:16",
@@ -3417,9 +3421,10 @@
   "pranchagamaitalysquatt": "2026-12-28T07:48",
   "bolsatotepuffercarriek": "2026-12-28T14:08",
   "bolsadepalhatransversa": "2026-12-28T14:08",
-  "kitfitnessdilytopshort": "2026-12-28T14:08"
+  "kitfitnessdilytopshort": "2026-12-28T14:08",
+  "kitpresentezaadoboticr": "2026-12-28T14:56"
  },
- "seq_posts": 549,
+ "seq_posts": 550,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -10007,6 +10012,18 @@
    "preco": 175.43,
    "de": 269.9,
    "cupom": "MAISOFERTAS35",
+   "asin": ""
+  },
+  "550": {
+   "em": "2026-12-28T14:56:33",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Kit Presente Zaad O Boticário (perfume 50ml + balm pós-barba + desodorante)",
+   "marca": "O Boticário",
+   "categoria": "perfume",
+   "preco": 217.53,
+   "de": 264.9,
+   "cupom": "",
    "asin": ""
   }
  },
