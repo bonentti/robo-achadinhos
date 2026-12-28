@@ -2931,6 +2931,18 @@
   "shopee:22593552852": {
    "preco": 199.9,
    "em": "2026-12-28T07:48"
+  },
+  "mercadolivre:MLB4402096277": {
+   "preco": 37.49,
+   "em": "2026-12-28T14:08"
+  },
+  "mercadolivre:MLB4240247293": {
+   "preco": 38.08,
+   "em": "2026-12-28T14:08"
+  },
+  "mercadolivre:MLB7246921076": {
+   "preco": 175.43,
+   "em": "2026-12-28T14:08"
   }
  },
  "ultimo_post": "2026-12-27T22:33:16",
@@ -3402,9 +3414,12 @@
   "calawidelegfemininaemp": "2026-12-26T13:48",
   "foneabertojblsoundgear": "2026-12-28T07:48",
   "condicionadorkrastaseg": "2026-12-28T07:48",
-  "pranchagamaitalysquatt": "2026-12-28T07:48"
+  "pranchagamaitalysquatt": "2026-12-28T07:48",
+  "bolsatotepuffercarriek": "2026-12-28T14:08",
+  "bolsadepalhatransversa": "2026-12-28T14:08",
+  "kitfitnessdilytopshort": "2026-12-28T14:08"
  },
- "seq_posts": 546,
+ "seq_posts": 549,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -9956,6 +9971,42 @@
    "preco": 199.9,
    "de": 349.9,
    "cupom": "",
+   "asin": ""
+  },
+  "547": {
+   "em": "2026-12-28T14:08:26",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Bolsa Tote Puffer Carrie Koller",
+   "marca": "",
+   "categoria": "moda",
+   "preco": 37.49,
+   "de": 78.0,
+   "cupom": "MAISOFERTAS35",
+   "asin": ""
+  },
+  "548": {
+   "em": "2026-12-28T14:08:26",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Bolsa de Palha Transversal Carrie Koller",
+   "marca": "",
+   "categoria": "moda",
+   "preco": 38.08,
+   "de": 78.0,
+   "cupom": "MAISOFERTAS35",
+   "asin": ""
+  },
+  "549": {
+   "em": "2026-12-28T14:08:26",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Kit Fitness Dily: top + short + legging",
+   "marca": "",
+   "categoria": "fitness",
+   "preco": 175.43,
+   "de": 269.9,
+   "cupom": "MAISOFERTAS35",
    "asin": ""
   }
  },
