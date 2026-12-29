@@ -2959,6 +2959,22 @@
   "mercadolivre:MLB52171693": {
    "preco": 117.92,
    "em": "2026-12-28T17:16"
+  },
+  "mercadolivre:MLB25575456": {
+   "preco": 50.01,
+   "em": "2026-12-29T07:17"
+  },
+  "mercadolivre:MLB53973652": {
+   "preco": 152.56,
+   "em": "2026-12-29T07:17"
+  },
+  "mercadolivre:MLB20598111": {
+   "preco": 222.96,
+   "em": "2026-12-29T07:17"
+  },
+  "mercadolivre:MLB12754368": {
+   "preco": 222.47,
+   "em": "2026-12-29T07:17"
   }
  },
  "ultimo_post": "2026-12-28T18:26:27",
@@ -3302,7 +3318,7 @@
   "iphone18promax256gbbor": "2026-12-12T11:36",
   "panettonelindtgotasdec": "2026-12-22T09:00",
   "kit2leosextraordinrioe": "2026-12-12T13:46",
-  "cremereparadoravnecica": "2026-12-12T14:01",
+  "cremereparadoravnecica": "2026-12-29T07:17",
   "shampooanticaspadarrow": "2026-12-12T14:01",
   "cremecorporalantimanch": "2026-12-23T07:13",
   "loohidratantecorporalc": "2026-12-12T14:05",
@@ -3410,9 +3426,12 @@
   "kitpresentezaadoboticr": "2026-12-28T14:56",
   "protetorsolarfacialdar": "2026-12-28T17:15",
   "mscaralquidatrussfrizz": "2026-12-28T17:16",
-  "mscaratrussequilibrium": "2026-12-28T17:16"
+  "mscaratrussequilibrium": "2026-12-28T17:16",
+  "cremeparaolhosvichylif": "2026-12-29T07:17",
+  "condicionadorkrastaseb": "2026-12-29T07:17",
+  "srumpreenchedorlaroche": "2026-12-29T07:17"
  },
- "seq_posts": 553,
+ "seq_posts": 557,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -10047,6 +10066,54 @@
    "categoria": "beleza",
    "preco": 117.92,
    "de": 279.99,
+   "cupom": "",
+   "asin": ""
+  },
+  "554": {
+   "em": "2026-12-29T07:17:21",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Creme Reparador Avène Cicalfate+ Pele Sensível 40ml",
+   "marca": "Avène",
+   "categoria": "beleza",
+   "preco": 50.01,
+   "de": 101.99,
+   "cupom": "",
+   "asin": ""
+  },
+  "555": {
+   "em": "2026-12-29T07:17:30",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Creme para Olhos Vichy Liftactiv Collagen Specialist 15ml",
+   "marca": "Vichy",
+   "categoria": "beleza",
+   "preco": 152.56,
+   "de": 241.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "556": {
+   "em": "2026-12-29T07:17:38",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Condicionador Kérastase Blond Absolu Cicaflash 250ml",
+   "marca": "Kérastase",
+   "categoria": "beleza",
+   "preco": 222.96,
+   "de": 314.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "557": {
+   "em": "2026-12-29T07:17:47",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Preenchedor La Roche-Posay Hyalu B5 30ml",
+   "marca": "La Roche-Posay",
+   "categoria": "beleza",
+   "preco": 222.47,
+   "de": 329.9,
    "cupom": "",
    "asin": ""
   }
