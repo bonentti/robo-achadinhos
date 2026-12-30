@@ -2709,8 +2709,8 @@
    "em": "2026-12-17T07:10"
   },
   "mercadolivre:MLB50382030": {
-   "preco": 158.35,
-   "em": "2026-12-17T17:13"
+   "preco": 154.1,
+   "em": "2026-12-29T21:13"
   },
   "mercadolivre:MLB18964459": {
    "preco": 169.4,
@@ -2975,6 +2975,14 @@
   "mercadolivre:MLB12754368": {
    "preco": 222.47,
    "em": "2026-12-29T07:17"
+  },
+  "mercadolivre:MLB42521285": {
+   "preco": 280.11,
+   "em": "2026-12-29T21:13"
+  },
+  "mercadolivre:MLB58395030": {
+   "preco": 68.61,
+   "em": "2026-12-29T21:13"
   }
  },
  "ultimo_post": "2026-12-29T20:57:34",
@@ -3312,7 +3320,7 @@
   "kitdarklabwheyone900gc": "2026-12-12T17:16",
   "caixadesomjblflip7pret": "2026-12-12T17:16",
   "camisacroppedfemininam": "2026-12-29T20:57",
-  "leocapilarwellaprofess": "2026-12-14T20:43",
+  "leocapilarwellaprofess": "2026-12-29T21:13",
   "blushemcrememacglowpla": "2026-12-12T18:01",
   "macacocomcostasdrapead": "2026-12-12T19:51",
   "macaquinhocomdecotealt": "2026-12-12T19:51",
@@ -3384,7 +3392,7 @@
   "leocadiveuaa60ml": "2026-12-23T09:19",
   "quartzolquidocadiveu65": "2026-12-23T09:19",
   "cremeloralrevitalifthi": "2026-12-23T09:19",
-  "mscaradecliosmaybellin": "2026-12-23T09:19",
+  "mscaradecliosmaybellin": "2026-12-29T21:13",
   "kitprincipiageldelimpe": "2026-12-23T09:19",
   "kitprincipiaprotetorso": "2026-12-23T10:33",
   "cremehidratantefacialr": "2026-12-23T14:14",
@@ -3412,9 +3420,10 @@
   "mscaratrussequilibrium": "2026-12-28T17:16",
   "cremeparaolhosvichylif": "2026-12-29T07:17",
   "condicionadorkrastaseb": "2026-12-29T07:17",
-  "srumpreenchedorlaroche": "2026-12-29T07:17"
+  "srumpreenchedorlaroche": "2026-12-29T07:17",
+  "perfumelancmeidleedt25": "2026-12-29T21:13"
  },
- "seq_posts": 557,
+ "seq_posts": 560,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -10097,6 +10106,42 @@
    "categoria": "beleza",
    "preco": 222.47,
    "de": 329.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "558": {
+   "em": "2026-12-29T21:13:21",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Lancôme Idôle EDT 25ml",
+   "marca": "Lancôme",
+   "categoria": "perfume",
+   "preco": 280.11,
+   "de": 509.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "559": {
+   "em": "2026-12-29T21:13:29",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara de Cílios Maybelline Colossal Bubble Lavável Very Black",
+   "marca": "Maybelline",
+   "categoria": "maquiagem",
+   "preco": 68.61,
+   "de": 121.1,
+   "cupom": "",
+   "asin": ""
+  },
+  "560": {
+   "em": "2026-12-29T21:13:39",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Óleo Capilar Wella Professionals Ultimate Luxe Oil 100ml",
+   "marca": "Wella",
+   "categoria": "cabelo",
+   "preco": 154.1,
+   "de": 239.0,
    "cupom": "",
    "asin": ""
   }
