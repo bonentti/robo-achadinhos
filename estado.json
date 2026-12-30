@@ -2983,6 +2983,22 @@
   "mercadolivre:MLB58395030": {
    "preco": 68.61,
    "em": "2026-12-29T21:13"
+  },
+  "mercadolivre:MLB44964657": {
+   "preco": 101.49,
+   "em": "2026-12-30T07:13"
+  },
+  "mercadolivre:MLB29832789": {
+   "preco": 42.64,
+   "em": "2026-12-30T07:13"
+  },
+  "mercadolivre:MLB80807433": {
+   "preco": 106.67,
+   "em": "2026-12-30T07:14"
+  },
+  "mercadolivre:MLB17897135": {
+   "preco": 191.28,
+   "em": "2026-12-30T07:14"
   }
  },
  "ultimo_post": "2026-12-29T20:57:34",
@@ -3420,9 +3436,13 @@
   "cremeparaolhosvichylif": "2026-12-29T07:17",
   "condicionadorkrastaseb": "2026-12-29T07:17",
   "srumpreenchedorlaroche": "2026-12-29T07:17",
-  "perfumelancmeidleedt25": "2026-12-29T21:13"
+  "perfumelancmeidleedt25": "2026-12-29T21:13",
+  "condicionadortrussbasi": "2026-12-30T07:13",
+  "hidratantefacialsallve": "2026-12-30T07:13",
+  "mscaratrussstopdamagen": "2026-12-30T07:14",
+  "shampookrastaseblondab": "2026-12-30T07:14"
  },
- "seq_posts": 560,
+ "seq_posts": 564,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -10141,6 +10161,54 @@
    "categoria": "cabelo",
    "preco": 154.1,
    "de": 239.0,
+   "cupom": "",
+   "asin": ""
+  },
+  "561": {
+   "em": "2026-12-30T07:13:42",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Condicionador Truss Basic Hidratação e Brilho 1L",
+   "marca": "Truss",
+   "categoria": "cabelo",
+   "preco": 101.49,
+   "de": 179.99,
+   "cupom": "",
+   "asin": ""
+  },
+  "562": {
+   "em": "2026-12-30T07:13:51",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Hidratante Facial Sallve 40g",
+   "marca": "Sallve",
+   "categoria": "skincare",
+   "preco": 42.64,
+   "de": 69.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "563": {
+   "em": "2026-12-30T07:14:00",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Truss Stop Damage No Metal Reconstrução 180g",
+   "marca": "Truss",
+   "categoria": "cabelo",
+   "preco": 106.67,
+   "de": 179.99,
+   "cupom": "",
+   "asin": ""
+  },
+  "564": {
+   "em": "2026-12-30T07:14:09",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Shampoo Kérastase Blond Absolu Bain Lumière 250ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 191.28,
+   "de": 259.9,
    "cupom": "",
    "asin": ""
   }
