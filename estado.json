@@ -3003,6 +3003,18 @@
   "shopee:22838325624": {
    "preco": 66.99,
    "em": "2026-12-30T15:21"
+  },
+  "mercadolivre:MLB53658299": {
+   "preco": 74.54,
+   "em": "2026-12-30T17:09"
+  },
+  "mercadolivre:MLB53173424": {
+   "preco": 266.59,
+   "em": "2026-12-30T17:09"
+  },
+  "mercadolivre:MLBU2631505878": {
+   "preco": 39.0,
+   "em": "2026-12-30T17:09"
   }
  },
  "ultimo_post": "2026-12-30T15:21:57",
@@ -3430,9 +3442,12 @@
   "condicionadortrussbasi": "2026-12-30T07:13",
   "hidratantefacialsallve": "2026-12-30T07:13",
   "mscaratrussstopdamagen": "2026-12-30T07:14",
-  "shampookrastaseblondab": "2026-12-30T07:14"
+  "shampookrastaseblondab": "2026-12-30T07:14",
+  "protetorsolarfaciallar": "2026-12-30T17:09",
+  "leocapilarkrastaseglos": "2026-12-30T17:09",
+  "creatinamonohidratadai": "2026-12-30T17:09"
  },
- "seq_posts": 564,
+ "seq_posts": 567,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -10199,6 +10214,42 @@
    "categoria": "cabelo",
    "preco": 191.28,
    "de": 259.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "565": {
+   "em": "2026-12-30T17:09:22",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Protetor Solar Facial La Roche-Posay Anthelios FPS 60 Cor 2.0 45ml",
+   "marca": "La Roche-Posay",
+   "categoria": "skincare",
+   "preco": 74.54,
+   "de": 123.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "566": {
+   "em": "2026-12-30T17:09:30",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Óleo Capilar Kérastase Gloss Absolu Glaze Drops 45ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 266.59,
+   "de": 399.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "567": {
+   "em": "2026-12-30T17:09:40",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Creatina Monohidratada Integralmédica 100% Pura 300g",
+   "marca": "",
+   "categoria": "suplemento",
+   "preco": 39.0,
+   "de": 79.9,
    "cupom": "",
    "asin": ""
   }
