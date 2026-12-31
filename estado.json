@@ -2393,8 +2393,8 @@
    "em": "2026-12-10T17:43"
   },
   "mercadolivre:MLB38718453": {
-   "preco": 320.8,
-   "em": "2026-12-22T07:13"
+   "preco": 306.0,
+   "em": "2026-12-31T07:20"
   },
   "mercadolivre:MLB46208280": {
    "preco": 170.46,
@@ -2925,8 +2925,8 @@
    "em": "2026-12-28T07:48"
   },
   "mercadolivre:MLB24166946": {
-   "preco": 214.49,
-   "em": "2026-12-28T07:48"
+   "preco": 182.32,
+   "em": "2026-12-31T07:20"
   },
   "shopee:22593552852": {
    "preco": 199.9,
@@ -3015,6 +3015,10 @@
   "mercadolivre:MLBU2631505878": {
    "preco": 39.0,
    "em": "2026-12-30T17:09"
+  },
+  "mercadolivre:MLB45283206": {
+   "preco": 212.73,
+   "em": "2026-12-31T07:20"
   }
  },
  "ultimo_post": "2026-12-30T20:47:28",
@@ -3304,7 +3308,7 @@
   "mscarakrastasedensifiq": "2026-12-10T17:14",
   "kiteucerinantipigmentd": "2026-12-10T17:14",
   "kitcadiveuquartzoshine": "2026-12-22T07:14",
-  "leocapilarkrastaseelix": "2026-12-22T07:13",
+  "leocapilarkrastaseelix": "2026-12-31T07:20",
   "srumeucerinantipigment": "2026-12-10T18:30",
   "wheyblendmaxtitaniumre": "2026-12-10T18:30",
   "leocapilarwellaoilrefl": "2026-12-10T18:31",
@@ -3417,7 +3421,7 @@
   "cadiveumscaranutriglow": "2026-12-24T19:10",
   "calawidelegfemininaemp": "2026-12-26T13:48",
   "foneabertojblsoundgear": "2026-12-28T07:48",
-  "condicionadorkrastaseg": "2026-12-28T07:48",
+  "condicionadorkrastaseg": "2026-12-31T07:20",
   "pranchagamaitalysquatt": "2026-12-28T07:48",
   "bolsatotepuffercarriek": "2026-12-28T14:08",
   "bolsadepalhatransversa": "2026-12-28T14:08",
@@ -3436,9 +3440,10 @@
   "shampookrastaseblondab": "2026-12-30T07:14",
   "protetorsolarfaciallar": "2026-12-30T17:09",
   "leocapilarkrastaseglos": "2026-12-30T17:09",
-  "creatinamonohidratadai": "2026-12-30T17:09"
+  "creatinamonohidratadai": "2026-12-30T17:09",
+  "srumvitaminaclarochepo": "2026-12-31T07:20"
  },
- "seq_posts": 567,
+ "seq_posts": 570,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -10241,6 +10246,42 @@
    "categoria": "suplemento",
    "preco": 39.0,
    "de": 79.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "568": {
+   "em": "2026-12-31T07:20:13",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Condicionador Kérastase Genesis Fondant Renforçateur Antiqueda 200ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 182.32,
+   "de": 330.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "569": {
+   "em": "2026-12-31T07:20:24",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Vitamina C La Roche-Posay Pure Vitamin C12 Antioleosidade 30ml",
+   "marca": "La Roche-Posay",
+   "categoria": "skincare",
+   "preco": 212.73,
+   "de": 329.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "570": {
+   "em": "2026-12-31T07:20:35",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Óleo Capilar Kérastase Elixir Ultime L'Huile Originale Refilável 75ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 306.0,
+   "de": 524.9,
    "cupom": "",
    "asin": ""
   }
