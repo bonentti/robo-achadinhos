@@ -2377,8 +2377,8 @@
    "em": "2026-12-23T17:10"
   },
   "mercadolivre:MLB19769630": {
-   "preco": 265.62,
-   "em": "2026-12-10T17:14"
+   "preco": 246.5,
+   "em": "2026-12-31T17:18"
   },
   "mercadolivre:MLBU5145365068": {
    "preco": 219.88,
@@ -2789,8 +2789,8 @@
    "em": "2026-12-21T20:44"
   },
   "mercadolivre:MLB36251279": {
-   "preco": 670.0,
-   "em": "2026-12-22T07:14"
+   "preco": 637.0,
+   "em": "2026-12-31T17:18"
   },
   "shopee:45367385587": {
    "preco": 65.9,
@@ -3023,6 +3023,10 @@
   "shopee:58204253109": {
    "preco": 103.48,
    "em": "2026-12-31T15:34"
+  },
+  "mercadolivre:MLBU5332335532": {
+   "preco": 64.34,
+   "em": "2026-12-31T17:18"
   }
  },
  "ultimo_post": "2026-12-31T15:34:11",
@@ -3205,7 +3209,7 @@
   "protetorsolarlarochepo": "2026-12-28T07:48",
   "escovadentalcolgatesli": "2026-12-13T15:40",
   "topseamlesspoliamidapr": "2026-12-19T19:19",
-  "perfumecarolinaherrera": "2026-12-22T07:14",
+  "perfumecarolinaherrera": "2026-12-31T17:18",
   "papabolinhasrecarregve": "2026-12-12T17:01",
   "srumfacialeucerinhyalu": "2026-12-12T14:01",
   "bicicletaergomtricaspi": "2026-12-12T10:58",
@@ -3304,7 +3308,7 @@
   "srumkrastasersistancet": "2026-12-22T07:13",
   "mscaracadiveurepairsol": "2026-12-10T07:13",
   "refilescovaeltricaphil": "2026-12-10T11:30",
-  "mscarakrastasedensifiq": "2026-12-10T17:14",
+  "mscarakrastasedensifiq": "2026-12-31T17:18",
   "kiteucerinantipigmentd": "2026-12-10T17:14",
   "kitcadiveuquartzoshine": "2026-12-22T07:14",
   "leocapilarkrastaseelix": "2026-12-31T07:20",
@@ -3441,9 +3445,10 @@
   "leocapilarkrastaseglos": "2026-12-30T17:09",
   "creatinamonohidratadai": "2026-12-30T17:09",
   "srumvitaminaclarochepo": "2026-12-31T07:20",
-  "kitrotinabsicalimpador": "2026-12-31T15:34"
+  "kitrotinabsicalimpador": "2026-12-31T15:34",
+  "shampootrussfrizzzero3": "2026-12-31T17:18"
  },
- "seq_posts": 570,
+ "seq_posts": 573,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -10282,6 +10287,42 @@
    "categoria": "cabelo",
    "preco": 306.0,
    "de": 524.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "571": {
+   "em": "2026-12-31T17:18:13",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Máscara Kérastase Densifique Masque Densité 200ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 246.5,
+   "de": 429.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "572": {
+   "em": "2026-12-31T17:18:25",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Shampoo Truss Frizz Zero 300ml",
+   "marca": "Truss",
+   "categoria": "cabelo",
+   "preco": 64.34,
+   "de": 119.99,
+   "cupom": "",
+   "asin": ""
+  },
+  "573": {
+   "em": "2026-12-31T17:18:35",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Perfume Carolina Herrera Good Girl Blush Elixir EDP 80ml",
+   "marca": "Carolina Herrera",
+   "categoria": "perfume",
+   "preco": 637.0,
+   "de": 1078.85,
    "cupom": "",
    "asin": ""
   }
