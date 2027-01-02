@@ -3027,6 +3027,18 @@
   "mercadolivre:MLBU5332335532": {
    "preco": 64.34,
    "em": "2026-12-31T17:18"
+  },
+  "mercadolivre:MLB51970259": {
+   "preco": 63.77,
+   "em": "2027-01-02T10:43"
+  },
+  "mercadolivre:MLB19601146": {
+   "preco": 236.35,
+   "em": "2027-01-02T10:43"
+  },
+  "mercadolivre:MLB77364659": {
+   "preco": 102.68,
+   "em": "2027-01-02T10:43"
   }
  },
  "ultimo_post": "2027-01-01T21:15:19",
@@ -3400,12 +3412,12 @@
   "kit3pijamasbabydollest": "2026-12-23T16:27",
   "cremehidratanteceravep": "2026-12-23T17:10",
   "condicionadorkrastased": "2026-12-23T17:10",
-  "protetorsolarfacialeuc": "2026-12-24T07:13",
+  "protetorsolarfacialeuc": "2027-01-02T10:43",
   "loohidratanteceravecor": "2026-12-24T07:13",
   "bastoantiolheirasantio": "2026-12-24T07:13",
   "refilperfumelancmelavi": "2026-12-24T17:14",
   "mscaratrussusoobrigatr": "2026-12-24T17:14",
-  "srumtermoprotetorkrast": "2026-12-24T17:14",
+  "srumtermoprotetorkrast": "2027-01-02T10:43",
   "cremeretexturizadornot": "2026-12-24T17:14",
   "cadiveumscaranutriglow": "2026-12-24T19:10",
   "calawidelegfemininaemp": "2026-12-26T13:48",
@@ -3432,9 +3444,10 @@
   "creatinamonohidratadai": "2026-12-30T17:09",
   "srumvitaminaclarochepo": "2026-12-31T07:20",
   "kitrotinabsicalimpador": "2026-12-31T15:34",
-  "shampootrussfrizzzero3": "2026-12-31T17:18"
+  "shampootrussfrizzzero3": "2026-12-31T17:18",
+  "geldelimpezaesfoliante": "2027-01-02T10:43"
  },
- "seq_posts": 573,
+ "seq_posts": 576,
  "posts_rastreados": {
   "1": {
    "em": "2026-11-17T19:14:16",
@@ -10309,6 +10322,42 @@
    "categoria": "perfume",
    "preco": 637.0,
    "de": 1078.85,
+   "cupom": "",
+   "asin": ""
+  },
+  "574": {
+   "em": "2027-01-02T10:43:07",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Protetor Solar Facial Eucerin Hydro Fluid FPS 70 50ml",
+   "marca": "Eucerin",
+   "categoria": "beleza",
+   "preco": 63.77,
+   "de": 114.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "575": {
+   "em": "2027-01-02T10:43:16",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Sérum Termoprotetor Kérastase Blond Absolu Cicaplasme 150ml",
+   "marca": "Kérastase",
+   "categoria": "cabelo",
+   "preco": 236.35,
+   "de": 357.9,
+   "cupom": "",
+   "asin": ""
+  },
+  "576": {
+   "em": "2027-01-02T10:43:25",
+   "canal": "whatsapp",
+   "loja": "mercadolivre",
+   "nome": "Gel de Limpeza Esfoliante Eucerin Anti-Pigment 400ml",
+   "marca": "Eucerin",
+   "categoria": "beleza",
+   "preco": 102.68,
+   "de": 149.9,
    "cupom": "",
    "asin": ""
   }
